@@ -1,0 +1,51 @@
+{
+  "examples_projected": 5000,
+  "runs": [
+    {
+      "method": "divprune_random",
+      "seed": 0,
+      "accuracy_percent": 51.5,
+      "load_seconds": 2.7539223842322826,
+      "mean_inference_seconds": 0.12448094985447825,
+      "median_inference_seconds": 0.11852722428739071,
+      "mean_preprocessing_seconds": 0.026021788455545904,
+      "peak_allocated_gib": 13.755693912506104,
+      "projected_inference_hours": 0.17289020813121977
+    },
+    {
+      "method": "divprune_random",
+      "seed": 1,
+      "accuracy_percent": 46.5,
+      "load_seconds": 2.5697031235322356,
+      "mean_inference_seconds": 0.12451598802581429,
+      "median_inference_seconds": 0.1260250322520733,
+      "mean_preprocessing_seconds": 0.02169367577880621,
+      "peak_allocated_gib": 13.755693912506104,
+      "projected_inference_hours": 0.17293887225807542
+    },
+    {
+      "method": "divprune_random",
+      "seed": 2,
+      "accuracy_percent": 46.5,
+      "load_seconds": 2.55417122785002,
+      "mean_inference_seconds": 0.12313119499012828,
+      "median_inference_seconds": 0.12570123514160514,
+      "mean_preprocessing_seconds": 0.0256920603569597,
+      "peak_allocated_gib": 13.755693912506104,
+      "projected_inference_hours": 0.1710155485974004
+    },
+    {
+      "method": "full",
+      "seed": 0,
+      "accuracy_percent": 41.0,
+      "load_seconds": 81.709975653328,
+      "mean_inference_seconds": 0.12806576867587866,
+      "median_inference_seconds": 0.12900268007069826,
+      "mean_preprocessing_seconds": 0.04170534433797002,
+      "peak_allocated_gib": 14.181046962738037,
+      "projected_inference_hours": 0.17786912316094255
+    }
+  ],
+  "projected_total_inference_hours": 0.6947137521476381,
+  "caveat": "Linear estimate from 20 nonrepresentative examples; excludes queue, setup, warmup and I/O. Exclusive PBS allocation reserves two GPUs."
+}

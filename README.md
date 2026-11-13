@@ -40,3 +40,7 @@ are kept locally under `artifacts/` (ignored by Git).
 
 For step-by-step checkpoint and dataset downloads, see the
 [Data download guide](experiments/textvqa20/DATA_DOWNLOAD.md).
+
+The [versioned baseline evidence](experiments/textvqa20/results/2026-11-13/README.md)
+includes all 80 answers, individual measurements and provenance; no model weights
+or image files are included.

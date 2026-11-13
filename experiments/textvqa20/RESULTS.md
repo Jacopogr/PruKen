@@ -1,9 +1,10 @@
 # Verified baseline — 2026-11-13
 
 PBS job `514037.hpc3-head1.unitn.it` completed with exit status 0 on
-`hpc3-g06-n01.unitn.it`. All 80 answers are saved in
-`../../artifacts/run-514037.hpc3-head1.unitn.it/`. Git was initially clean;
-no commit or push was performed.
+`hpc3-g06-n01.unitn.it`. All 80 answers and measured results are available in the
+[versioned evidence bundle](results/2026-11-13/README.md). Original artifacts remain
+in `artifacts/run-514037.hpc3-head1.unitn.it/`. Git was initially clean at execution;
+no commit or push was performed during the experiment.
 
 ## Environment
 
@@ -99,5 +100,6 @@ Only upstream source change: initialize `K=None` for unpruned inference. Offsets
 are preserved and verified rather than silently changed. Training/UI dependencies
 from the large upstream environment are omitted; this environment is for inference.
 
-Artifacts are local and Git-ignored: keep `artifacts/run-514037.hpc3-head1.unitn.it/`,
+The lightweight evidence bundle is versioned. Complete original artifacts remain
+local and Git-ignored: keep `artifacts/run-514037.hpc3-head1.unitn.it/`,
 `artifacts/models.json`, source datasets and logs to reproduce and audit results.

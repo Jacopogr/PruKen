@@ -61,7 +61,9 @@ first diagnostic on g05-n01 failed before producing output (PBS exit -10).
 Outputs: `artifacts/run-<PBS_JOBID>/`, with answers, per-example score/timing,
 rendered prompts, kept indices, layer lengths, summaries, versions and job log.
 Output folders cannot overwrite previous runs. `artifacts/` and `.venv/` are
-ignored by Git. Keep the artifacts with the presentation evidence.
+ignored by Git. A lightweight export of the first run is available in the
+[versioned evidence bundle](results/2026-11-13/README.md), including all 80 answers.
+Keep the original artifacts with the presentation evidence.
 
 ## Data sources and licenses
 
