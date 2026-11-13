@@ -34,3 +34,11 @@ notices in changed upstream files where required by the upstream license.
 Import verification compares all tracked paths, bytes and executable permissions
 against the pinned upstream snapshot. It checks source integrity only. Model
 inference and dependency compatibility require validation on the project GPU.
+
+## Local baseline adaptation (2026-11-13)
+
+`llava/model/language_model/modeling_llama_self.py` initializes `K = None`
+before the optional pruning configuration, allowing full-model inference without
+an unbound-local error. The added comment identifies this local modification.
+The experiment harness in `experiments/textvqa20/` verifies the existing offset
+35 and retained token counts without changing the upstream pruning algorithms.

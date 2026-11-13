@@ -1,0 +1,17 @@
+# Inference-only subset; full upstream environment also includes training/UI tools.
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.37.2
+tokenizers==0.15.1
+accelerate==0.21.0
+numpy==1.26.4
+pillow==10.4.0
+sentencepiece==0.1.99
+protobuf==6.31.0
+einops==0.6.1
+huggingface-hub==0.32.0
+safetensors==0.5.3
+shortuuid==1.0.13
+tqdm==4.67.1
+packaging==25.0
+ninja==1.11.1.4

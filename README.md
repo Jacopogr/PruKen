@@ -24,8 +24,19 @@ cd third_party/information-horizon
 
 Before running evaluations on the UniTN HPC cluster, configure the environment,
 model and dataset locations. The upstream shell scripts contain absolute paths
-that need to be adapted to the cluster. GPU inference has not yet been validated
-for this project.
+that need to be adapted to the cluster. The first TextVQA GPU baseline is validated; see
+[`RESULTS.md`](experiments/textvqa20/RESULTS.md).
 
-The next milestone is to run the original model and one pruning baseline on a
-small set of examples, recording outputs, runtime and memory usage.
+The first milestone is complete: the full model and DivPrune + Random were run
+on 20 TextVQA examples, recording outputs, runtime and memory usage.
+
+## TextVQA smoke-test baseline
+
+See [`experiments/textvqa20/README.md`](experiments/textvqa20/README.md) for the
+20-example protocol, environment setup, PBS submission, provenance and runtime
+checks. The sample IDs and original OCR prompts are recorded in
+[`subset.json`](experiments/textvqa20/subset.json). Large assets and run artifacts
+are kept locally under `artifacts/` (ignored by Git).
+
+For step-by-step checkpoint and dataset downloads, see the
+[Data download guide](experiments/textvqa20/DATA_DOWNLOAD.md).

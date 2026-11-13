@@ -393,6 +393,8 @@ class PrunedLLM(LlamaModel):
         assert batch_size == 1, "batch_size > 1 requires changes to some implementation"
 
 
+        # PruKen modification (2026-11-13): allow the unpruned baseline.
+        K = None
         pruned_config = self.config.pruned_config
         
         if pruned_config is not None:

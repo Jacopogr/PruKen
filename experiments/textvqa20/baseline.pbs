@@ -1,0 +1,32 @@
+#!/bin/bash
+#PBS -N pruken-baseline
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=2:gpu_type=H100:host=hpc3-g06-n01
+#PBS -l place=excl
+#PBS -l walltime=01:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export CUDA_VISIBLE_DEVICES=0
+export OMP_NUM_THREADS=4
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+export PYTHONHASHSEED=0
+run="artifacts/run-${PBS_JOBID}"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+cp experiments/textvqa20/run.py experiments/textvqa20/subset.json "$run/"
+git rev-parse HEAD > "$run/git-head.txt"
+git diff > "$run/source.patch"
+sha256sum third_party/information-horizon/llava/model/language_model/modeling_llama_self.py > "$run/source.sha256"
+hostname
+nvidia-smi
+module list
+.venv/bin/python -m pip check
+.venv/bin/python experiments/textvqa20/run.py --method full --seed 0 --output "$run/full"
+for seed in 0 1 2; do
+  .venv/bin/python experiments/textvqa20/run.py --method divprune_random --seed "$seed" --output "$run/divprune_random-$seed"
+done
