@@ -1,0 +1,34 @@
+#!/bin/bash
+#PBS -N pruken-base400
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=00:30:00
+#PBS -r n
+#PBS -j oe
+# Full model only: the purpose is selecting score-1 examples, not comparing pruning methods.
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+export PYTHONHASHSEED=0
+run="artifacts/baseline400-${PBS_JOBID}"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+cp experiments/textvqa400/run.py experiments/textvqa400/subset.json "$run/"
+cp experiments/textvqa400/baseline.pbs experiments/textvqa400/prepare.py experiments/textvqa400/select_examples.py "$run/"
+git rev-parse HEAD > "$run/git-head.txt"
+git diff > "$run/source.patch"
+sha256sum third_party/information-horizon/llava/model/language_model/modeling_llama_self.py > "$run/source.sha256"
+cp experiments/textvqa200/gpu_guard.py "$run/"
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu-assignment.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+hostname
+nvidia-smi
+module list
+.venv/bin/python -m pip check
+.venv/bin/python experiments/textvqa400/run.py --method full --seed 0 --output "$run/full"
+.venv/bin/python experiments/textvqa400/select_examples.py "$run"
