@@ -3,6 +3,33 @@
 Advanced Computer Vision course project studying visual token pruning and the
 information horizon in vision-language models.
 
+## Research question
+
+The proposed final experiment treats each 2×2 window of visual patches as one
+unit and combines 2, 4 or 8 windows (8, 16 or 32 patches). Does the benefit
+of combining windows fade earlier in the decoder than the task utility of
+the individual windows?
+
+| Evidence from the completed patch-level studies | Implication for the window experiment |
+|---|---|
+| Across groups of 1–4 patches, mean first-token probability gain grew with group size at layer 0. Quartets gained 1.57 percentage points against an additive prediction of 1.76. The average gains were already small at layer 8. | Measure both group utility and its excess over the sum of individual window contributions. Sample early layers more densely. |
+| On 200 fresh images, choosing a quartet using score-weighted answer variants improved generated TextVQA score by 5.85 percentage points over first-token selection at layer 0 (paired 95% interval 2.85 to 9.30). | Use the metric comparison to motivate the readout and also evaluate generated answers. |
+| On 20 previously explored images, 8 of 120 quartets improved the generated score at layer 0 while no singleton improved it. The events occurred on four images and seven persisted in a targeted FP32 check. | Test whether complementarity also occurs **between windows**, and report how many independent images exhibit it. |
+
+### Results and figures
+
+| Study | Evidence to inspect |
+|---|---|
+| Group size and decoder depth | [Size–depth figure](experiments/group_interactions/analysis/size_depth.png) · [Matched subset analysis and data](experiments/group_interactions/analysis/README.md) |
+| Choice of measurement on new images | [Primary comparison and depth figure](experiments/measurement_confirmation/results200/oracle_comparison.png) · [Results and paired interval](experiments/measurement_confirmation/RESULTS.md) · [Ablations and precision checks](experiments/measurement_confirmation/STUDY_SUMMARY.md) |
+| Complementarity in generated answers | [Pilot design](experiments/joint_coding/PROTOCOL.md) · [Minimal successful subsets](experiments/joint_coding/case_followup/ORIGINAL_FINDINGS.md) · [FP32 comparison](experiments/joint_coding/case_followup/results/comparison.json) |
+| Deleting quartets with visual context | [V100 pilot outcomes](experiments/contextual_removal/RESULTS.md) · [Frozen protocol](experiments/contextual_removal/PROTOCOL.md) |
+
+The horizon for interactions between 2×2 windows remains an open question.
+The Italian [experiment inventory](EXPERIMENTS_SUMMARY.md) also describes earlier exploratory work.
+The links above lead to results that can be inspected without GPU access.
+Inference requires the model, images and OCR assets described in the baseline setup.
+
 ## Official baseline
 
 The official Information-Horizon implementation is vendored in

@@ -1,0 +1,7 @@
+{
+  "source_job": "530826.hpc3-head1.unitn.it",
+  "analysis_source_sha256": "70c9e11e47cd4fb247abcc7bf89008605ab66dc711a9ba2d30d7bed91707eab6",
+  "test_source_sha256": "ff73c160a3f0a6409f7a8a5610f4db791eee2a4eff27698d8104e9175e7e0261",
+  "copied_from": "artifacts/groups-noocr-explore-530826.hpc3-head1.unitn.it/size_analysis",
+  "note": "Compact numeric/figure export; full per-parent-size records remain local under artifacts. Pure CPU, no new model inference."
+}

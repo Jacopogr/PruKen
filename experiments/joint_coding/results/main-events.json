@@ -1,0 +1,3778 @@
+[
+  {
+    "question_id": 35890,
+    "image_id": "7de5f19060c96f5c",
+    "layer": 0,
+    "kind": "uniform",
+    "repeat": 0,
+    "tokens": [
+      123,
+      391,
+      549,
+      573
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": -6.269335438622789e-05,
+        "excess": 2.014633432854203e-05,
+        "four_way": 7.243757820201243e-06,
+        "single_gains": [
+          -1.8965613655549083e-05,
+          4.762639784906716e-05,
+          -3.1773950922622975e-05,
+          -7.972652198566502e-05
+        ],
+        "max_abs_single_gain": 7.972652198566502e-05,
+        "max_proper_gain": 4.762639784906716e-05,
+        "mean_gain_by_size": {
+          "1": -2.070992217869248e-05,
+          "2": -4.4431280907354176e-05,
+          "3": -6.342127723394606e-05,
+          "4": -6.269335438622789e-05
+        }
+      },
+      "first_log_probability": {
+        "gain": -0.2624187469482422,
+        "excess": 0.1202707290649414,
+        "four_way": 0.04204273223876953,
+        "single_gains": [
+          -0.07238101959228516,
+          0.1615581512451172,
+          -0.1244058609008789,
+          -0.3474607467651367
+        ],
+        "max_abs_single_gain": 0.3474607467651367,
+        "max_proper_gain": 0.1615581512451172,
+        "mean_gain_by_size": {
+          "1": -0.0956723690032959,
+          "2": -0.19376262029012045,
+          "3": -0.2710869312286377,
+          "4": -0.2624187469482422
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.5579173398633203,
+        "excess": 0.43532459189166756,
+        "four_way": -0.003651230175393927,
+        "single_gains": [
+          -0.00013132784842333212,
+          0.003476547294961935,
+          0.018674980857238337,
+          0.10057254766787577
+        ],
+        "max_abs_single_gain": 0.10057254766787577,
+        "max_proper_gain": 0.5634209061881773,
+        "mean_gain_by_size": {
+          "1": 0.030648186992913176,
+          "2": 0.1369107210232692,
+          "3": 0.3151100370516692,
+          "4": 0.5579173398633203
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 3.853654428814341,
+        "excess": 0.44514259529243594,
+        "four_way": 0.04166808608247485,
+        "single_gains": [
+          -0.01092625399762337,
+          0.25283314186464523,
+          0.9342364683462847,
+          2.2323684773085986
+        ],
+        "max_abs_single_gain": 2.2323684773085986,
+        "max_proper_gain": 3.8632634494328006,
+        "mean_gain_by_size": {
+          "1": 0.8521279583804763,
+          "2": 1.7807191618940907,
+          "3": 2.7719473701436264,
+          "4": 3.853654428814341
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.5579173398633203,
+        "excess": 0.43532459189166756,
+        "four_way": -0.003651230175393927,
+        "single_gains": [
+          -0.00013132784842333212,
+          0.003476547294961935,
+          0.018674980857238337,
+          0.10057254766787577
+        ],
+        "max_abs_single_gain": 0.10057254766787577,
+        "max_proper_gain": 0.5634209061881773,
+        "mean_gain_by_size": {
+          "1": 0.030648186992913176,
+          "2": 0.1369107210232692,
+          "3": 0.3151100370516692,
+          "4": 0.5579173398633203
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 3.853654428814341,
+        "excess": 0.44514259529243594,
+        "four_way": 0.04166808608247485,
+        "single_gains": [
+          -0.01092625399762337,
+          0.25283314186464523,
+          0.9342364683462847,
+          2.2323684773085986
+        ],
+        "max_abs_single_gain": 2.2323684773085986,
+        "max_proper_gain": 3.8632634494328006,
+        "mean_gain_by_size": {
+          "1": 0.8521279583804763,
+          "2": 1.7807191618940907,
+          "3": 2.7719473701436264,
+          "4": 3.853654428814341
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.5579173398633203,
+        "excess": 0.43532459189166756,
+        "four_way": -0.003651230175393927,
+        "single_gains": [
+          -0.00013132784842333212,
+          0.003476547294961935,
+          0.018674980857238337,
+          0.10057254766787577
+        ],
+        "max_abs_single_gain": 0.10057254766787577,
+        "max_proper_gain": 0.5634209061881773,
+        "mean_gain_by_size": {
+          "1": 0.030648186992913176,
+          "2": 0.1369107210232692,
+          "3": 0.3151100370516692,
+          "4": 0.5579173398633203
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 3.853654428814341,
+        "excess": 0.44514259529243594,
+        "four_way": 0.04166808608247485,
+        "single_gains": [
+          -0.01092625399762337,
+          0.25283314186464523,
+          0.9342364683462847,
+          2.2323684773085986
+        ],
+        "max_abs_single_gain": 2.2323684773085986,
+        "max_proper_gain": 3.8632634494328006,
+        "mean_gain_by_size": {
+          "1": 0.8521279583804763,
+          "2": 1.7807191618940907,
+          "3": 2.7719473701436264,
+          "4": 3.853654428814341
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "lufthansa",
+    "prompt": "What airline is this?\nReference OCR token: hdfbras.om, Lulthansa, D-AOU, skn\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Yes",
+        "metrics": {
+          "first_probability": 0.00027162187490550324,
+          "first_log_probability": -8.211099624633789,
+          "weighted_mass": 0.0120852595674789,
+          "weighted_log_mass": -4.41576878657337,
+          "unweighted_mass": 0.0120852595674789,
+          "unweighted_log_mass": -4.41576878657337,
+          "canonical_case_mass": 0.0120852595674789,
+          "canonical_case_log_mass": -4.41576878657337
+        }
+      },
+      {
+        "tokens": [
+          123
+        ],
+        "score": 0.0,
+        "generated_text": "Yes",
+        "metrics": {
+          "first_probability": 0.00025265626124995415,
+          "first_log_probability": -8.283480644226074,
+          "weighted_mass": 0.011953931719055568,
+          "weighted_log_mass": -4.426695040570993,
+          "unweighted_mass": 0.011953931719055568,
+          "unweighted_log_mass": -4.426695040570993,
+          "canonical_case_mass": 0.011953931719055568,
+          "canonical_case_log_mass": -4.426695040570993
+        }
+      },
+      {
+        "tokens": [
+          391
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.0003192482727545704,
+          "first_log_probability": -8.049541473388672,
+          "weighted_mass": 0.015561806862440835,
+          "weighted_log_mass": -4.162935644708725,
+          "unweighted_mass": 0.015561806862440835,
+          "unweighted_log_mass": -4.162935644708725,
+          "canonical_case_mass": 0.015561806862440835,
+          "canonical_case_log_mass": -4.162935644708725
+        }
+      },
+      {
+        "tokens": [
+          549
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00023984792398288026,
+          "first_log_probability": -8.335505485534668,
+          "weighted_mass": 0.030760240424717235,
+          "weighted_log_mass": -3.481532318227085,
+          "unweighted_mass": 0.030760240424717235,
+          "unweighted_log_mass": -3.481532318227085,
+          "canonical_case_mass": 0.030760240424717235,
+          "canonical_case_log_mass": -3.481532318227085
+        }
+      },
+      {
+        "tokens": [
+          573
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00019189535291983822,
+          "first_log_probability": -8.558560371398926,
+          "weighted_mass": 0.11265780723535467,
+          "weighted_log_mass": -2.1834003092647714,
+          "unweighted_mass": 0.11265780723535467,
+          "unweighted_log_mass": -2.1834003092647714,
+          "canonical_case_mass": 0.11265780723535467,
+          "canonical_case_log_mass": -2.1834003092647714
+        }
+      },
+      {
+        "tokens": [
+          123,
+          391
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00030050980539493186,
+          "first_log_probability": -8.110030174255371,
+          "weighted_mass": 0.01575840732390336,
+          "weighted_log_mass": -4.15038125778708,
+          "unweighted_mass": 0.01575840732390336,
+          "unweighted_log_mass": -4.15038125778708,
+          "canonical_case_mass": 0.01575840732390336,
+          "canonical_case_log_mass": -4.15038125778708
+        }
+      },
+      {
+        "tokens": [
+          123,
+          549
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00022417943579848334,
+          "first_log_probability": -8.403063774108887,
+          "weighted_mass": 0.030794806639257263,
+          "weighted_log_mass": -3.4804092188283486,
+          "unweighted_mass": 0.030794806639257263,
+          "unweighted_log_mass": -3.4804092188283486,
+          "canonical_case_mass": 0.030794806639257263,
+          "canonical_case_log_mass": -3.4804092188283486
+        }
+      },
+      {
+        "tokens": [
+          123,
+          573
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.0001895946010254737,
+          "first_log_probability": -8.570622444152832,
+          "weighted_mass": 0.12008004929871159,
+          "weighted_log_mass": -2.1195966811081175,
+          "unweighted_mass": 0.12008004929871159,
+          "unweighted_log_mass": -2.1195966811081175,
+          "canonical_case_mass": 0.12008004929871159,
+          "canonical_case_log_mass": -2.1195966811081175
+        }
+      },
+      {
+        "tokens": [
+          391,
+          549
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00025381741751379685,
+          "first_log_probability": -8.278895378112793,
+          "weighted_mass": 0.03271843432800804,
+          "weighted_log_mass": -3.419816619003469,
+          "unweighted_mass": 0.03271843432800804,
+          "unweighted_log_mass": -3.419816619003469,
+          "canonical_case_mass": 0.03271843432800804,
+          "canonical_case_log_mass": -3.419816619003469
+        }
+      },
+      {
+        "tokens": [
+          391,
+          573
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00021428818676947926,
+          "first_log_probability": -8.448188781738281,
+          "weighted_mass": 0.12534109043066577,
+          "weighted_log_mass": -2.0767165344415313,
+          "unweighted_mass": 0.12534109043066577,
+          "unweighted_log_mass": -2.0767165344415313,
+          "canonical_case_mass": 0.12534109043066577,
+          "canonical_case_log_mass": -2.0767165344415313
+        }
+      },
+      {
+        "tokens": [
+          549,
+          573
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.00018075411748672934,
+          "first_log_probability": -8.618372917175293,
+          "weighted_mass": 0.5692830955239426,
+          "weighted_log_mass": -0.5633774369071285,
+          "unweighted_mass": 0.5692830955239426,
+          "unweighted_log_mass": -0.5633774369071285,
+          "canonical_case_mass": 0.5692830955239426,
+          "canonical_case_log_mass": -0.5633774369071285
+        }
+      },
+      {
+        "tokens": [
+          123,
+          391,
+          549
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00023800796805282902,
+          "first_log_probability": -8.343206405639648,
+          "weighted_mass": 0.03324076322340036,
+          "weighted_log_mass": -3.4039783482656985,
+          "unweighted_mass": 0.03324076322340036,
+          "unweighted_log_mass": -3.4039783482656985,
+          "canonical_case_mass": 0.03324076322340036,
+          "canonical_case_log_mass": -3.4039783482656985
+        }
+      },
+      {
+        "tokens": [
+          123,
+          391,
+          573
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00020809314679288803,
+          "first_log_probability": -8.477524757385254,
+          "weighted_mass": 0.12725749133419859,
+          "weighted_log_mass": -2.0615427542886673,
+          "unweighted_mass": 0.12725749133419859,
+          "unweighted_log_mass": -2.0615427542886673,
+          "canonical_case_mass": 0.12725749133419859,
+          "canonical_case_log_mass": -2.0615427542886673
+        }
+      },
+      {
+        "tokens": [
+          123,
+          549,
+          573
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.0001783905107510607,
+          "first_log_probability": -8.631535530090332,
+          "weighted_mass": 0.5727767661633372,
+          "weighted_log_mass": -0.5572592260240383,
+          "unweighted_mass": 0.5727767661633372,
+          "unweighted_log_mass": -0.5572592260240383,
+          "canonical_case_mass": 0.5727767661633372,
+          "canonical_case_log_mass": -0.5572592260240383
+        }
+      },
+      {
+        "tokens": [
+          391,
+          549,
+          573
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.00020831076508945098,
+          "first_log_probability": -8.476479530334473,
+          "weighted_mass": 0.5755061657556562,
+          "weighted_log_mass": -0.5525053371405694,
+          "unweighted_mass": 0.5755061657556562,
+          "unweighted_log_mass": -0.5525053371405694,
+          "canonical_case_mass": 0.5755061657556562,
+          "canonical_case_log_mass": -0.5525053371405694
+        }
+      },
+      {
+        "tokens": [
+          123,
+          391,
+          549,
+          573
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.00020892852051927535,
+          "first_log_probability": -8.473518371582031,
+          "weighted_mass": 0.5700025994307991,
+          "weighted_log_mass": -0.5621143577590291,
+          "unweighted_mass": 0.5700025994307991,
+          "unweighted_log_mass": -0.5621143577590291,
+          "canonical_case_mass": 0.5700025994307991,
+          "canonical_case_log_mass": -0.5621143577590291
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 35890,
+    "image_id": "7de5f19060c96f5c",
+    "layer": 0,
+    "kind": "question_top",
+    "repeat": 0,
+    "tokens": [
+      5,
+      161,
+      526,
+      575
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": -0.0001746931101380281,
+        "excess": 0.00023846277008654048,
+        "four_way": 0.00017584209959940257,
+        "single_gains": [
+          -8.779580843212977e-05,
+          -9.789956339966184e-05,
+          -0.00014119730411027098,
+          -8.626320428250603e-05
+        ],
+        "max_abs_single_gain": 0.00014119730411027098,
+        "max_proper_gain": -8.626320428250603e-05,
+        "mean_gain_by_size": {
+          "1": -0.00010328897005614215,
+          "2": -0.0001345961765937697,
+          "3": -0.00018623909726887003,
+          "4": -0.0001746931101380281
+        }
+      },
+      "first_log_probability": {
+        "gain": -1.0304346084594727,
+        "excess": 0.922673225402832,
+        "four_way": 1.4009733200073242,
+        "single_gains": [
+          -0.39042091369628906,
+          -0.44695281982421875,
+          -0.7336158752441406,
+          -0.38211822509765625
+        ],
+        "max_abs_single_gain": 0.7336158752441406,
+        "max_proper_gain": -0.38211822509765625,
+        "mean_gain_by_size": {
+          "1": -0.48827695846557617,
+          "2": -0.6990666389465332,
+          "3": -1.1681749820709229,
+          "4": -1.0304346084594727
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.7494085831067183,
+        "excess": 0.5585299578131018,
+        "four_way": 0.19291889317821787,
+        "single_gains": [
+          0.0198393423467475,
+          0.014882376819477733,
+          0.029051540593599705,
+          0.12710536553379162
+        ],
+        "max_abs_single_gain": 0.12710536553379162,
+        "max_proper_gain": 0.7657189776899949,
+        "mean_gain_by_size": {
+          "1": 0.047719656323404136,
+          "2": 0.42691110026167406,
+          "3": 0.7317694165512322,
+          "4": 0.7494085831067183
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 4.14329559410807,
+        "excess": -1.2995203625609655,
+        "four_way": 2.9281932344149846,
+        "single_gains": [
+          0.9713904400264979,
+          0.8026510023023343,
+          1.2249166095270696,
+          2.4438579048131333
+        ],
+        "max_abs_single_gain": 2.4438579048131333,
+        "max_proper_gain": 4.164488377044857,
+        "mean_gain_by_size": {
+          "1": 1.3607039891672588,
+          "2": 3.44979799967534,
+          "3": 4.117768600269022,
+          "4": 4.14329559410807
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.7494085831067183,
+        "excess": 0.5585299578131018,
+        "four_way": 0.19291889317821787,
+        "single_gains": [
+          0.0198393423467475,
+          0.014882376819477733,
+          0.029051540593599705,
+          0.12710536553379162
+        ],
+        "max_abs_single_gain": 0.12710536553379162,
+        "max_proper_gain": 0.7657189776899949,
+        "mean_gain_by_size": {
+          "1": 0.047719656323404136,
+          "2": 0.42691110026167406,
+          "3": 0.7317694165512322,
+          "4": 0.7494085831067183
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 4.14329559410807,
+        "excess": -1.2995203625609655,
+        "four_way": 2.9281932344149846,
+        "single_gains": [
+          0.9713904400264979,
+          0.8026510023023343,
+          1.2249166095270696,
+          2.4438579048131333
+        ],
+        "max_abs_single_gain": 2.4438579048131333,
+        "max_proper_gain": 4.164488377044857,
+        "mean_gain_by_size": {
+          "1": 1.3607039891672588,
+          "2": 3.44979799967534,
+          "3": 4.117768600269022,
+          "4": 4.14329559410807
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.7494085831067183,
+        "excess": 0.5585299578131018,
+        "four_way": 0.19291889317821787,
+        "single_gains": [
+          0.0198393423467475,
+          0.014882376819477733,
+          0.029051540593599705,
+          0.12710536553379162
+        ],
+        "max_abs_single_gain": 0.12710536553379162,
+        "max_proper_gain": 0.7657189776899949,
+        "mean_gain_by_size": {
+          "1": 0.047719656323404136,
+          "2": 0.42691110026167406,
+          "3": 0.7317694165512322,
+          "4": 0.7494085831067183
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 4.14329559410807,
+        "excess": -1.2995203625609655,
+        "four_way": 2.9281932344149846,
+        "single_gains": [
+          0.9713904400264979,
+          0.8026510023023343,
+          1.2249166095270696,
+          2.4438579048131333
+        ],
+        "max_abs_single_gain": 2.4438579048131333,
+        "max_proper_gain": 4.164488377044857,
+        "mean_gain_by_size": {
+          "1": 1.3607039891672588,
+          "2": 3.44979799967534,
+          "3": 4.117768600269022,
+          "4": 4.14329559410807
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "lufthansa",
+    "prompt": "What airline is this?\nReference OCR token: hdfbras.om, Lulthansa, D-AOU, skn\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Yes",
+        "metrics": {
+          "first_probability": 0.00027162187490550324,
+          "first_log_probability": -8.211099624633789,
+          "weighted_mass": 0.0120852595674789,
+          "weighted_log_mass": -4.41576878657337,
+          "unweighted_mass": 0.0120852595674789,
+          "unweighted_log_mass": -4.41576878657337,
+          "canonical_case_mass": 0.0120852595674789,
+          "canonical_case_log_mass": -4.41576878657337
+        }
+      },
+      {
+        "tokens": [
+          5
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00018382606647337346,
+          "first_log_probability": -8.601520538330078,
+          "weighted_mass": 0.0319246019142264,
+          "weighted_log_mass": -3.444378346546872,
+          "unweighted_mass": 0.0319246019142264,
+          "unweighted_log_mass": -3.444378346546872,
+          "canonical_case_mass": 0.0319246019142264,
+          "canonical_case_log_mass": -3.444378346546872
+        }
+      },
+      {
+        "tokens": [
+          161
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.0001737223115058414,
+          "first_log_probability": -8.658052444458008,
+          "weighted_mass": 0.026967636386956633,
+          "weighted_log_mass": -3.6131177842710356,
+          "unweighted_mass": 0.026967636386956633,
+          "unweighted_log_mass": -3.6131177842710356,
+          "canonical_case_mass": 0.026967636386956633,
+          "canonical_case_log_mass": -3.6131177842710356
+        }
+      },
+      {
+        "tokens": [
+          526
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.00013042457079523226,
+          "first_log_probability": -8.94471549987793,
+          "weighted_mass": 0.0411368001610786,
+          "weighted_log_mass": -3.1908521770463003,
+          "unweighted_mass": 0.0411368001610786,
+          "unweighted_log_mass": -3.1908521770463003,
+          "canonical_case_mass": 0.0411368001610786,
+          "canonical_case_log_mass": -3.1908521770463003
+        }
+      },
+      {
+        "tokens": [
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.0001853586706229972,
+          "first_log_probability": -8.593217849731445,
+          "weighted_mass": 0.13919062510127053,
+          "weighted_log_mass": -1.9719108817602367,
+          "unweighted_mass": 0.13919062510127053,
+          "unweighted_log_mass": -1.9719108817602367,
+          "canonical_case_mass": 0.13919062510127053,
+          "canonical_case_log_mass": -1.9719108817602367
+        }
+      },
+      {
+        "tokens": [
+          5,
+          161
+        ],
+        "score": 0.0,
+        "generated_text": "Airline",
+        "metrics": {
+          "first_probability": 0.000151595851493175,
+          "first_log_probability": -8.794292449951172,
+          "weighted_mass": 0.137128115529824,
+          "weighted_log_mass": -1.986839640281499,
+          "unweighted_mass": 0.137128115529824,
+          "unweighted_log_mass": -1.986839640281499,
+          "canonical_case_mass": 0.137128115529824,
+          "canonical_case_log_mass": -1.986839640281499
+        }
+      },
+      {
+        "tokens": [
+          5,
+          526
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.00016010537225973282,
+          "first_log_probability": -8.739678382873535,
+          "weighted_mass": 0.3046804879366381,
+          "weighted_log_mass": -1.1884916320063426,
+          "unweighted_mass": 0.3046804879366381,
+          "unweighted_log_mass": -1.1884916320063426,
+          "canonical_case_mass": 0.3046804879366381,
+          "canonical_case_log_mass": -1.1884916320063426
+        }
+      },
+      {
+        "tokens": [
+          5,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.0001296696474227683,
+          "first_log_probability": -8.950520515441895,
+          "weighted_mass": 0.5952465503301715,
+          "weighted_log_mass": -0.5187795889613631,
+          "unweighted_mass": 0.5952465503301715,
+          "unweighted_log_mass": -0.5187795889613631,
+          "canonical_case_mass": 0.5952465503301715,
+          "canonical_case_log_mass": -0.5187795889613631
+        }
+      },
+      {
+        "tokens": [
+          161,
+          526
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.00015792259169300697,
+          "first_log_probability": -8.753405570983887,
+          "weighted_mass": 0.28677401479152853,
+          "weighted_log_mass": -1.2490607782961545,
+          "unweighted_mass": 0.28677401479152853,
+          "unweighted_log_mass": -1.2490607782961545,
+          "canonical_case_mass": 0.28677401479152853,
+          "canonical_case_log_mass": -1.2490607782961545
+        }
+      },
+      {
+        "tokens": [
+          161,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.000126669114862695,
+          "first_log_probability": -8.973932266235352,
+          "weighted_mass": 0.6017816610081037,
+          "weighted_log_mass": -0.5078605888163171,
+          "unweighted_mass": 0.6017816610081037,
+          "unweighted_log_mass": -0.5078605888163171,
+          "canonical_case_mass": 0.6017816610081037,
+          "canonical_case_log_mass": -0.5078605888163171
+        }
+      },
+      {
+        "tokens": [
+          526,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 9.619161213902321e-05,
+          "first_log_probability": -9.249168395996094,
+          "weighted_mass": 0.7083673293786519,
+          "weighted_log_mass": -0.34479249302650444,
+          "unweighted_mass": 0.7083673293786519,
+          "unweighted_log_mass": -0.34479249302650444,
+          "canonical_case_mass": 0.7083673293786519,
+          "canonical_case_log_mass": -0.34479249302650444
+        }
+      },
+      {
+        "tokens": [
+          5,
+          161,
+          526
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 0.00010835234528588872,
+          "first_log_probability": -9.130122184753418,
+          "weighted_mass": 0.6633879010452911,
+          "weighted_log_mass": -0.41039539043276557,
+          "unweighted_mass": 0.6633879010452911,
+          "unweighted_log_mass": -0.41039539043276557,
+          "canonical_case_mass": 0.6633879010452911,
+          "canonical_case_log_mass": -0.41039539043276557
+        }
+      },
+      {
+        "tokens": [
+          5,
+          161,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 7.731778761960749e-05,
+          "first_log_probability": -9.467586517333984,
+          "weighted_mass": 0.7601095177098126,
+          "weighted_log_mass": -0.2742927538337387,
+          "unweighted_mass": 0.7601095177098126,
+          "unweighted_log_mass": -0.2742927538337387,
+          "canonical_case_mass": 0.7601095177098126,
+          "canonical_case_log_mass": -0.2742927538337387
+        }
+      },
+      {
+        "tokens": [
+          5,
+          526,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 7.806835284368537e-05,
+          "first_log_probability": -9.457925796508789,
+          "weighted_mass": 0.7778042372574737,
+          "weighted_log_mass": -0.2512804095285128,
+          "unweighted_mass": 0.7778042372574737,
+          "unweighted_log_mass": -0.2512804095285128,
+          "canonical_case_mass": 0.7778042372574737,
+          "canonical_case_log_mass": -0.2512804095285128
+        }
+      },
+      {
+        "tokens": [
+          161,
+          526,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 7.77926247973512e-05,
+          "first_log_probability": -9.461463928222656,
+          "weighted_mass": 0.7741170484622666,
+          "weighted_log_mass": -0.2560321914223734,
+          "unweighted_mass": 0.7741170484622666,
+          "unweighted_log_mass": -0.2560321914223734,
+          "canonical_case_mass": 0.7741170484622666,
+          "canonical_case_log_mass": -0.2560321914223734
+        }
+      },
+      {
+        "tokens": [
+          5,
+          161,
+          526,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Lufthansa",
+        "metrics": {
+          "first_probability": 9.692876476747513e-05,
+          "first_log_probability": -9.241534233093262,
+          "weighted_mass": 0.7614938426741972,
+          "weighted_log_mass": -0.27247319246530055,
+          "unweighted_mass": 0.7614938426741972,
+          "unweighted_log_mass": -0.27247319246530055,
+          "canonical_case_mass": 0.7614938426741972,
+          "canonical_case_log_mass": -0.27247319246530055
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 36413,
+    "image_id": "cfce13331e46860e",
+    "layer": 0,
+    "kind": "diverse",
+    "repeat": 1,
+    "tokens": [
+      91,
+      246,
+      249,
+      340
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": 0.0008444562550621379,
+        "excess": 0.0006164038765923208,
+        "four_way": -2.1902052926887775e-06,
+        "single_gains": [
+          -1.4501170407707533e-07,
+          1.2042318697373241e-06,
+          0.000220303543537104,
+          6.68961476705284e-06
+        ],
+        "max_abs_single_gain": 0.000220303543537104,
+        "max_proper_gain": 0.0008353799334675571,
+        "mean_gain_by_size": {
+          "1": 5.701309461745428e-05,
+          "2": 0.00018462605757003892,
+          "3": 0.00043158760682631076,
+          "4": 0.0008444562550621379
+        }
+      },
+      "first_log_probability": {
+        "gain": 4.188910484313965,
+        "excess": 0.8091564178466797,
+        "four_way": -0.006165027618408203,
+        "single_gains": [
+          -0.011216163635253906,
+          0.08858108520507812,
+          2.8872852325439453,
+          0.4151039123535156
+        ],
+        "max_abs_single_gain": 2.8872852325439453,
+        "max_proper_gain": 4.178268909454346,
+        "mean_gain_by_size": {
+          "1": 0.8449385166168213,
+          "2": 1.8517167568206787,
+          "3": 2.98140549659729,
+          "4": 4.188910484313965
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.2568605799597147,
+        "excess": 0.252119347846551,
+        "four_way": -0.0011221564186151833,
+        "single_gains": [
+          -0.0003717118546589515,
+          -0.00513202000904131,
+          0.02472201322951155,
+          -0.014477049252647589
+        ],
+        "max_abs_single_gain": 0.02472201322951155,
+        "max_proper_gain": 0.25134896379457494,
+        "mean_gain_by_size": {
+          "1": 0.0011853080282909247,
+          "2": 0.02960153427351914,
+          "3": 0.10771267747657023,
+          "4": 0.2568605799597147
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 1.2006460156354228,
+        "excess": 1.190078654728725,
+        "four_way": -0.00618404043257148,
+        "single_gains": [
+          -0.0033662861486272178,
+          -0.047509212936712064,
+          0.20172407977424678,
+          -0.14028121978220964
+        ],
+        "max_abs_single_gain": 0.20172407977424678,
+        "max_proper_gain": 1.1855335135161489,
+        "mean_gain_by_size": {
+          "1": 0.0026418402266744634,
+          "2": 0.1872390914825619,
+          "3": 0.579924311014167,
+          "4": 1.2006460156354228
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.07970341796230357,
+        "excess": 0.22749549902393496,
+        "four_way": 0.0011075240987756807,
+        "single_gains": [
+          -0.0014096317997069896,
+          -0.01811260003959364,
+          -0.07108815950092023,
+          -0.05718168972141052
+        ],
+        "max_abs_single_gain": 0.07108815950092023,
+        "max_proper_gain": 0.07560783021567336,
+        "mean_gain_by_size": {
+          "1": -0.03694802026540785,
+          "2": -0.048068103397637674,
+          "3": -0.015505161365166692,
+          "4": 0.07970341796230357
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 0.19869110723764893,
+        "excess": 0.6436539247524824,
+        "four_way": -0.000611572149086359,
+        "single_gains": [
+          -0.003895041303210167,
+          -0.051241410011165556,
+          -0.218213304358303,
+          -0.17161306184215475
+        ],
+        "max_abs_single_gain": 0.218213304358303,
+        "max_proper_gain": 0.18938849087760345,
+        "mean_gain_by_size": {
+          "1": -0.11124070437870837,
+          "2": -0.14382255874424688,
+          "3": -0.054667463890978124,
+          "4": 0.19869110723764893
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.3327850779586052,
+        "excess": 0.26267242591338635,
+        "four_way": -0.0020777337832110776,
+        "single_gains": [
+          7.311097893306735e-05,
+          0.0004310857183382794,
+          0.06578351582826812,
+          0.0038249395196793845
+        ],
+        "max_abs_single_gain": 0.06578351582826812,
+        "max_proper_gain": 0.3266665924712469,
+        "mean_gain_by_size": {
+          "1": 0.017528163011304713,
+          "2": 0.06288852184687205,
+          "3": 0.16052032269445743,
+          "4": 0.3327850779586052
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 4.857012586546686,
+        "excess": 0.5063692138702747,
+        "four_way": -0.016043059989142572,
+        "single_gains": [
+          0.027655663029115374,
+          0.15301497056766067,
+          3.2669491911130235,
+          0.9030235479666118
+        ],
+        "max_abs_single_gain": 3.2669491911130235,
+        "max_proper_gain": 4.838601363103639,
+        "mean_gain_by_size": {
+          "1": 1.0876608431691028,
+          "2": 2.2884538881550465,
+          "3": 3.5632839006974235,
+          "4": 4.857012586546686
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.3,
+    "singleton_scores": [
+      0.3,
+      0.3,
+      0.0,
+      0.3
+    ],
+    "target_answer": "absinthe",
+    "prompt": "What is being sold here?\nReference OCR token: OF, KING, P, Abelara, Setlestine, Lasimnine, de, plkg, Thujone, Thuione, kg, ST, 5-4%, The, mg, Thujone, Thujone, thujone, 108, 10, mg, and, and, and, 55%, 75%, 80%, ROOF, EROOY, Abelard, TABLE, Provence, PROOF\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 1.3001456340264252e-05,
+          "first_log_probability": -11.250449180603027,
+          "weighted_mass": 0.11060790243895004,
+          "weighted_log_mass": -2.2017637418229588,
+          "unweighted_mass": 0.36260947162519286,
+          "unweighted_log_mass": -1.0144288595872306,
+          "canonical_case_mass": 0.002607229930560264,
+          "canonical_case_log_mass": -5.9494669505435365
+        }
+      },
+      {
+        "tokens": [
+          91
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 1.2856444636187176e-05,
+          "first_log_probability": -11.261665344238281,
+          "weighted_mass": 0.11023619058429109,
+          "weighted_log_mass": -2.205130027971586,
+          "unweighted_mass": 0.36119983982548587,
+          "unweighted_log_mass": -1.0183239008904408,
+          "canonical_case_mass": 0.002680340909493331,
+          "canonical_case_log_mass": -5.921811287514421
+        }
+      },
+      {
+        "tokens": [
+          246
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 1.4205688210001576e-05,
+          "first_log_probability": -11.16186809539795,
+          "weighted_mass": 0.10547588242990873,
+          "weighted_log_mass": -2.249272954759671,
+          "unweighted_mass": 0.3444968715855992,
+          "unweighted_log_mass": -1.0656702695983962,
+          "canonical_case_mass": 0.003038315648898543,
+          "canonical_case_log_mass": -5.796451979975876
+        }
+      },
+      {
+        "tokens": [
+          249
+        ],
+        "score": 0.0,
+        "generated_text": "Abelard",
+        "metrics": {
+          "first_probability": 0.00023330499987736825,
+          "first_log_probability": -8.363163948059082,
+          "weighted_mass": 0.1353299156684616,
+          "weighted_log_mass": -2.000039662048712,
+          "unweighted_mass": 0.2915213121242726,
+          "unweighted_log_mass": -1.2326421639455336,
+          "canonical_case_mass": 0.06839074575882839,
+          "canonical_case_log_mass": -2.682517759430513
+        }
+      },
+      {
+        "tokens": [
+          340
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 1.969107110731709e-05,
+          "first_log_probability": -10.835345268249512,
+          "weighted_mass": 0.09613085318630245,
+          "weighted_log_mass": -2.3420449616051684,
+          "unweighted_mass": 0.30542778190378234,
+          "unweighted_log_mass": -1.1860419214293854,
+          "canonical_case_mass": 0.006432169450239648,
+          "canonical_case_log_mass": -5.046443402576925
+        }
+      },
+      {
+        "tokens": [
+          91,
+          246
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 1.4186869521862572e-05,
+          "first_log_probability": -11.163193702697754,
+          "weighted_mass": 0.10593529460544093,
+          "weighted_log_mass": -2.244926799507806,
+          "unweighted_mass": 0.34582911881886225,
+          "unweighted_log_mass": -1.0618105021675182,
+          "canonical_case_mass": 0.0031236556568317807,
+          "canonical_case_log_mass": -5.768751278165786
+        }
+      },
+      {
+        "tokens": [
+          91,
+          249
+        ],
+        "score": 0.0,
+        "generated_text": "Abelard",
+        "metrics": {
+          "first_probability": 0.00023699596969374765,
+          "first_log_probability": -8.347467422485352,
+          "weighted_mass": 0.13757364282279216,
+          "weighted_log_mass": -1.9835959210837588,
+          "unweighted_mass": 0.29069673496214704,
+          "unweighted_log_mass": -1.2354747031207431,
+          "canonical_case_mass": 0.07194946047735438,
+          "canonical_case_log_mass": -2.631791344254298
+        }
+      },
+      {
+        "tokens": [
+          91,
+          340
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 1.965266825959448e-05,
+          "first_log_probability": -10.837297439575195,
+          "weighted_mass": 0.09607408193173164,
+          "weighted_log_mass": -2.3426356983225882,
+          "unweighted_mass": 0.3047923031973058,
+          "unweighted_log_mass": -1.1881247074658254,
+          "canonical_case_mass": 0.006623415675056975,
+          "canonical_case_log_mass": -5.017144079096817
+        }
+      },
+      {
+        "tokens": [
+          246,
+          249
+        ],
+        "score": 0.0,
+        "generated_text": "Abelard",
+        "metrics": {
+          "first_probability": 0.0005504887716958549,
+          "first_log_probability": -7.504703998565674,
+          "weighted_mass": 0.20817426872432762,
+          "weighted_log_mass": -1.569379719659374,
+          "unweighted_mass": 0.32873128385755784,
+          "unweighted_log_mass": -1.11251462834257,
+          "canonical_case_mass": 0.15650697652437182,
+          "canonical_case_log_mass": -1.854654691565027
+        }
+      },
+      {
+        "tokens": [
+          246,
+          340
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 2.6250367168184892e-05,
+          "first_log_probability": -10.547830581665039,
+          "weighted_mass": 0.09968190694681717,
+          "weighted_log_mass": -2.305771093439615,
+          "unweighted_mass": 0.31251856323532023,
+          "unweighted_log_mass": -1.163091409216906,
+          "canonical_case_mass": 0.008466197108887259,
+          "canonical_case_log_mass": -4.77167385474394
+        }
+      },
+      {
+        "tokens": [
+          249,
+          340
+        ],
+        "score": 0.0,
+        "generated_text": "Abelard",
+        "metrics": {
+          "first_probability": 0.00033819043712257456,
+          "first_log_probability": -7.991901397705078,
+          "weighted_mass": 0.19381742524370554,
+          "weighted_log_mass": -1.6408386700292388,
+          "unweighted_mass": 0.3046802052941379,
+          "unweighted_log_mass": -1.1884925596753022,
+          "canonical_case_mass": 0.14630480522209166,
+          "canonical_case_log_mass": -1.9220631265050696
+        }
+      },
+      {
+        "tokens": [
+          91,
+          246,
+          249
+        ],
+        "score": 0.0,
+        "generated_text": "Abelard",
+        "metrics": {
+          "first_probability": 0.0005640427366551187,
+          "first_log_probability": -7.480380535125732,
+          "weighted_mass": 0.2151129597069269,
+          "weighted_log_mass": -1.5365919948398639,
+          "unweighted_mass": 0.33403169712934716,
+          "unweighted_log_mass": -1.0965193889234355,
+          "canonical_case_mass": 0.1641477865258896,
+          "canonical_case_log_mass": -1.80698811958546
+        }
+      },
+      {
+        "tokens": [
+          91,
+          246,
+          340
+        ],
+        "score": 0.3,
+        "generated_text": "Thujone",
+        "metrics": {
+          "first_probability": 2.6586052412905036e-05,
+          "first_log_probability": -10.535123825073242,
+          "weighted_mass": 0.09931403490854025,
+          "weighted_log_mass": -2.309468379463764,
+          "unweighted_mass": 0.31048457533104207,
+          "unweighted_log_mass": -1.1696210557151907,
+          "canonical_case_mass": 0.008812374727468035,
+          "canonical_case_log_mass": -4.731598326267565
+        }
+      },
+      {
+        "tokens": [
+          91,
+          249,
+          340
+        ],
+        "score": 0.0,
+        "generated_text": "Abelard",
+        "metrics": {
+          "first_probability": 0.0003393460737904551,
+          "first_log_probability": -7.988490104675293,
+          "weighted_mass": 0.19689845881308898,
+          "weighted_log_mass": -1.6250671206247296,
+          "unweighted_mass": 0.3056836667388492,
+          "unweighted_log_mass": -1.1852044805645816,
+          "canonical_case_mass": 0.15027622684490596,
+          "canonical_case_log_mass": -1.8952801660915277
+        }
+      },
+      {
+        "tokens": [
+          246,
+          249,
+          340
+        ],
+        "score": 1.0,
+        "generated_text": "Absinthe",
+        "metrics": {
+          "first_probability": 0.0008483813898078214,
+          "first_log_probability": -7.072180271148682,
+          "weighted_mass": 0.36195686623352497,
+          "weighted_log_mass": -1.0162302283068099,
+          "unweighted_mass": 0.4382173018408662,
+          "unweighted_log_mass": -0.8250403687096272,
+          "canonical_case_mass": 0.3292738224018072,
+          "canonical_case_log_mass": -1.110865587439897
+        }
+      },
+      {
+        "tokens": [
+          91,
+          246,
+          249,
+          340
+        ],
+        "score": 1.0,
+        "generated_text": "Absinthe",
+        "metrics": {
+          "first_probability": 0.0008574577114024022,
+          "first_log_probability": -7.0615386962890625,
+          "weighted_mass": 0.3674684823986647,
+          "weighted_log_mass": -1.001117726187536,
+          "unweighted_mass": 0.4423128895874964,
+          "unweighted_log_mass": -0.8157377523495817,
+          "canonical_case_mass": 0.33539230788916546,
+          "canonical_case_log_mass": -1.0924543639968505
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 37951,
+    "image_id": "c04710d84715558a",
+    "layer": 0,
+    "kind": "question_top",
+    "repeat": 0,
+    "tokens": [
+      2,
+      13,
+      38,
+      559
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": -0.00021614370353204438,
+        "excess": 0.0012730109347526934,
+        "four_way": 0.00018465987883832524,
+        "single_gains": [
+          -0.00038074194528864183,
+          -0.0003730395452500374,
+          -0.00036940433155744354,
+          -0.0003659688161886152
+        ],
+        "max_abs_single_gain": 0.00038074194528864183,
+        "max_proper_gain": -0.0002161234614023493,
+        "mean_gain_by_size": {
+          "1": -0.0003722886595711845,
+          "2": -0.00035035781213737187,
+          "3": -0.0002534489542274658,
+          "4": -0.00021614370353204438
+        }
+      },
+      "first_log_probability": {
+        "gain": -0.27435779571533203,
+        "excess": 1.8586583137512207,
+        "four_way": 0.22058820724487305,
+        "single_gains": [
+          -0.5493230819702148,
+          -0.5346217155456543,
+          -0.5277576446533203,
+          -0.5213136672973633
+        ],
+        "max_abs_single_gain": 0.5493230819702148,
+        "max_proper_gain": -0.27432823181152344,
+        "mean_gain_by_size": {
+          "1": -0.5332540273666382,
+          "2": -0.4945027828216553,
+          "3": -0.332236647605896,
+          "4": -0.27435779571533203
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.2666068800394729,
+        "excess": 0.08805065846532606,
+        "four_way": -0.008806148082709353,
+        "single_gains": [
+          0.045651648816906226,
+          0.01642977152438755,
+          0.027744078055853327,
+          0.08873072317699977
+        ],
+        "max_abs_single_gain": 0.08873072317699977,
+        "max_proper_gain": 0.2441421337145555,
+        "mean_gain_by_size": {
+          "1": 0.044639055393536714,
+          "2": 0.127022192760304,
+          "3": 0.21474749077746486,
+          "4": 0.2666068800394729
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 2.0382383470206493,
+        "excess": -0.7664209652539551,
+        "four_way": 0.27542639043138073,
+        "single_gains": [
+          0.7623602478836311,
+          0.3446371619976354,
+          0.5275885808397986,
+          1.1700733215535393
+        ],
+        "max_abs_single_gain": 1.1700733215535393,
+        "max_proper_gain": 1.9621281364315208,
+        "mean_gain_by_size": {
+          "1": 0.7011648280686511,
+          "2": 1.4038866274845023,
+          "3": 1.8453681023054198,
+          "4": 2.0382383470206493
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.25528514762873267,
+        "excess": 0.047966260651795656,
+        "four_way": 0.009581992580557197,
+        "single_gains": [
+          0.05480354654373795,
+          0.01985200302628301,
+          0.03350559046904471,
+          0.09915774693787133
+        ],
+        "max_abs_single_gain": 0.09915774693787133,
+        "max_proper_gain": 0.2381868073333094,
+        "mean_gain_by_size": {
+          "1": 0.05182972174423425,
+          "2": 0.13589392682403179,
+          "3": 0.21343695725385733,
+          "4": 0.25528514762873267
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 1.5262227904469088,
+        "excess": -0.5552295375800933,
+        "four_way": 0.2410066938910469,
+        "single_gains": [
+          0.5726715306528547,
+          0.24686795598379963,
+          0.38702429759809,
+          0.8748885437922578
+        ],
+        "max_abs_single_gain": 0.8748885437922578,
+        "max_proper_gain": 1.472379368914852,
+        "mean_gain_by_size": {
+          "1": 0.5203630820067505,
+          "2": 1.0558982041772882,
+          "3": 1.3847882483981473,
+          "4": 1.5262227904469088
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.2714590510726474,
+        "excess": 0.10522968609969624,
+        "four_way": -0.016686779795537898,
+        "single_gains": [
+          0.04172940693397835,
+          0.014963100880718106,
+          0.025274858450199878,
+          0.08426199870805481
+        ],
+        "max_abs_single_gain": 0.08426199870805481,
+        "max_proper_gain": 0.24669441644937526,
+        "mean_gain_by_size": {
+          "1": 0.04155734124323779,
+          "2": 0.12322002101870638,
+          "3": 0.2153091480018681,
+          "4": 0.2714590510726474
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 2.414452125542528,
+        "excess": -1.0658819710749294,
+        "four_way": 0.2956171431612469,
+        "single_gains": [
+          0.9421364097045752,
+          0.44553978028797125,
+          0.666891921921648,
+          1.425765984703263
+        ],
+        "max_abs_single_gain": 1.425765984703263,
+        "max_proper_gain": 2.3277273014848623,
+        "mean_gain_by_size": {
+          "1": 0.8700835241543644,
+          "2": 1.6909795119635334,
+          "3": 2.196094489386256,
+          "4": 2.414452125542528
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "borosilicate",
+    "prompt": "What kind of glass is this?\nReference OCR token: a, 400, ALPHA, BOROSILICATE, GLASS, 300, 600, 10, 200, 100\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0009008242724272054,
+          "first_log_probability": -7.012200355529785,
+          "weighted_mass": 0.039928705647012105,
+          "weighted_log_mass": -3.2206597739843157,
+          "unweighted_mass": 0.07089745750037599,
+          "unweighted_log_mass": -2.646520706448464,
+          "canonical_case_mass": 0.026656383424141863,
+          "canonical_case_log_mass": -3.6247266289421725
+        }
+      },
+      {
+        "tokens": [
+          2
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005200823271385636,
+          "first_log_probability": -7.5615234375,
+          "weighted_mass": 0.08558035446391833,
+          "weighted_log_mass": -2.4582995261006846,
+          "unweighted_mass": 0.12570100404411394,
+          "unweighted_log_mass": -2.0738491757956092,
+          "canonical_case_mass": 0.06838579035812022,
+          "canonical_case_log_mass": -2.682590219237597
+        }
+      },
+      {
+        "tokens": [
+          13
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.000527784727177168,
+          "first_log_probability": -7.5468220710754395,
+          "weighted_mass": 0.056358477171399655,
+          "weighted_log_mass": -2.8760226119866803,
+          "unweighted_mass": 0.090749460526659,
+          "unweighted_log_mass": -2.3996527504646643,
+          "canonical_case_mass": 0.04161948430485997,
+          "canonical_case_log_mass": -3.179186848654201
+        }
+      },
+      {
+        "tokens": [
+          38
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005314199408697619,
+          "first_log_probability": -7.5399580001831055,
+          "weighted_mass": 0.06767278370286543,
+          "weighted_log_mass": -2.693071193144517,
+          "unweighted_mass": 0.1044030479694207,
+          "unweighted_log_mass": -2.259496408850374,
+          "canonical_case_mass": 0.05193124187434174,
+          "canonical_case_log_mass": -2.9578347070205244
+        }
+      },
+      {
+        "tokens": [
+          559
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005348554562385902,
+          "first_log_probability": -7.533514022827148,
+          "weighted_mass": 0.12865942882401188,
+          "weighted_log_mass": -2.0505864524307764,
+          "unweighted_mass": 0.17005520443824731,
+          "unweighted_log_mass": -1.7716321626562062,
+          "canonical_case_mass": 0.11091838213219668,
+          "canonical_case_log_mass": -2.1989606442389094
+        }
+      },
+      {
+        "tokens": [
+          2,
+          13
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005120856110641575,
+          "first_log_probability": -7.577018737792969,
+          "weighted_mass": 0.1321967818907665,
+          "weighted_log_mass": -2.0234636945933175,
+          "unweighted_mass": 0.17531243354340523,
+          "unweighted_log_mass": -1.741185562340244,
+          "canonical_case_mass": 0.11371864546820697,
+          "canonical_case_log_mass": -2.1740279033834753
+        }
+      },
+      {
+        "tokens": [
+          2,
+          38
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005372938141299646,
+          "first_log_probability": -7.528965473175049,
+          "weighted_mass": 0.1479701709996883,
+          "weighted_log_mass": -1.910744572830812,
+          "unweighted_mass": 0.19127408324618406,
+          "unweighted_log_mass": -1.6540478887331949,
+          "canonical_case_mass": 0.12941135146547575,
+          "canonical_case_log_mass": -2.044759176918368
+        }
+      },
+      {
+        "tokens": [
+          2,
+          559
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0006048427740801139,
+          "first_log_probability": -7.410542011260986,
+          "weighted_mass": 0.22018732046570239,
+          "weighted_log_mass": -1.5132766382510845,
+          "unweighted_mass": 0.2547522273187953,
+          "unweighted_log_mass": -1.3674638637622922,
+          "canonical_case_mass": 0.20537378895723404,
+          "canonical_case_log_mass": -1.5829235993810606
+        }
+      },
+      {
+        "tokens": [
+          13,
+          38
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005107307344762992,
+          "first_log_probability": -7.579668045043945,
+          "weighted_mass": 0.11503592490867576,
+          "weighted_log_mass": -2.162510808892419,
+          "unweighted_mass": 0.15732072466698246,
+          "unweighted_log_mass": -1.8494687251045603,
+          "canonical_case_mass": 0.0969138678694015,
+          "canonical_case_log_mass": -2.333932655058128
+        }
+      },
+      {
+        "tokens": [
+          13,
+          559
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005562879242728397,
+          "first_log_probability": -7.494224548339844,
+          "weighted_mass": 0.1842155505652384,
+          "weighted_log_mass": -1.6916487365460064,
+          "unweighted_mass": 0.22278620610797614,
+          "unweighted_log_mass": -1.5015426843896995,
+          "canonical_case_mass": 0.16768526961835079,
+          "canonical_case_log_mass": -1.7856664517071092
+        }
+      },
+      {
+        "tokens": [
+          38,
+          559
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.000581557903715626,
+          "first_log_probability": -7.44980001449585,
+          "weighted_mass": 0.20209964161382532,
+          "weighted_log_mass": -1.5989944278852408,
+          "unweighted_mass": 0.23930263106310345,
+          "unweighted_log_mass": -1.4300262892970634,
+          "canonical_case_mass": 0.18615550327842043,
+          "canonical_case_log_mass": -1.6811729154236934
+        }
+      },
+      {
+        "tokens": [
+          2,
+          13,
+          38
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0005833203682086265,
+          "first_log_probability": -7.446774005889893,
+          "weighted_mass": 0.20506211016460058,
+          "weighted_log_mass": -1.584442369319128,
+          "unweighted_mass": 0.24281459141671696,
+          "unweighted_log_mass": -1.4154571251580443,
+          "canonical_case_mass": 0.18888247534226496,
+          "canonical_case_log_mass": -1.6666302809208635
+        }
+      },
+      {
+        "tokens": [
+          2,
+          13,
+          559
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0006687038844452061,
+          "first_log_probability": -7.310169219970703,
+          "weighted_mass": 0.270854487304226,
+          "weighted_log_mass": -1.3061735495270947,
+          "unweighted_mass": 0.2973452177085244,
+          "unweighted_log_mass": -1.2128614659972925,
+          "canonical_case_mass": 0.25950131713095537,
+          "canonical_case_log_mass": -1.3489935007399212
+        }
+      },
+      {
+        "tokens": [
+          2,
+          38,
+          559
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0006847008110248561,
+          "first_log_probability": -7.286528587341309,
+          "weighted_mass": 0.28407083936156763,
+          "weighted_log_mass": -1.2585316375527948,
+          "unweighted_mass": 0.3090842648336854,
+          "unweighted_log_mass": -1.1741413375336118,
+          "canonical_case_mass": 0.2733507998735171,
+          "canonical_case_log_mass": -1.2969993274573102
+        }
+      },
+      {
+        "tokens": [
+          13,
+          38,
+          559
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0006527762091202699,
+          "first_log_probability": -7.33427619934082,
+          "weighted_mass": 0.2587173488675136,
+          "weighted_log_mass": -1.352019130316566,
+          "unweighted_mass": 0.28809358505800653,
+          "unweighted_log_mass": -1.2444699035123181,
+          "canonical_case_mass": 0.24612753335730236,
+          "canonical_case_log_mass": -1.4019054491055714
+        }
+      },
+      {
+        "tokens": [
+          2,
+          13,
+          38,
+          559
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.000684680568895161,
+          "first_log_probability": -7.286558151245117,
+          "weighted_mass": 0.30653558568648503,
+          "weighted_log_mass": -1.1824214269636666,
+          "unweighted_mass": 0.3261826051291087,
+          "unweighted_log_mass": -1.1202979160015551,
+          "canonical_case_mass": 0.29811543449678923,
+          "canonical_case_log_mass": -1.2102745033996445
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 37951,
+    "image_id": "c04710d84715558a",
+    "layer": 0,
+    "kind": "question_top",
+    "repeat": 1,
+    "tokens": [
+      10,
+      460,
+      499,
+      575
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": -0.00029224517069943365,
+        "excess": 0.0012428014678547501,
+        "four_way": 0.0002460806064915465,
+        "single_gains": [
+          -0.00036720992378314467,
+          -0.00037657915257946126,
+          -0.000330933086295105,
+          -0.00046032447589647313
+        ],
+        "max_abs_single_gain": 0.00046032447589647313,
+        "max_proper_gain": -0.00025657202217069827,
+        "mean_gain_by_size": {
+          "1": -0.000383761659638546,
+          "2": -0.00038113840519873166,
+          "3": -0.0003225273924572966,
+          "4": -0.00029224517069943365
+        }
+      },
+      "first_log_probability": {
+        "gain": -0.3921833038330078,
+        "excess": 1.8460693359375,
+        "four_way": 0.31484460830688477,
+        "single_gains": [
+          -0.5236368179321289,
+          -0.5413508415222168,
+          -0.45786476135253906,
+          -0.715400218963623
+        ],
+        "max_abs_single_gain": 0.715400218963623,
+        "max_proper_gain": -0.3352198600769043,
+        "mean_gain_by_size": {
+          "1": -0.559563159942627,
+          "2": -0.5525461832682291,
+          "3": -0.44601309299468994,
+          "4": -0.3921833038330078
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.23939566869030893,
+        "excess": 0.08373943325867028,
+        "four_way": -0.009829614323364155,
+        "single_gains": [
+          0.023822815695901514,
+          0.020119962677295093,
+          0.03370429301017526,
+          0.07800916404826676
+        ],
+        "max_abs_single_gain": 0.07800916404826676,
+        "max_proper_gain": 0.24727067087706145,
+        "mean_gain_by_size": {
+          "1": 0.03891405885790966,
+          "2": 0.11296979910156764,
+          "3": 0.19284696054786002,
+          "4": 0.23939566869030893
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 1.9452782335237224,
+        "excess": -0.6257394009775601,
+        "four_way": 0.22578618800847772,
+        "single_gains": [
+          0.46789754295853525,
+          0.4080598671674931,
+          0.6119977715780687,
+          1.0830624527971855
+        ],
+        "max_abs_single_gain": 1.0830624527971855,
+        "max_proper_gain": 1.9730811612967103,
+        "mean_gain_by_size": {
+          "1": 0.6427544086253206,
+          "2": 1.3027763192726811,
+          "3": 1.741283081662512,
+          "4": 1.9452782335237224
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.23263030945564697,
+        "excess": 0.046246161647717915,
+        "four_way": 0.007439921841857322,
+        "single_gains": [
+          0.02871011866999619,
+          0.024115109474976068,
+          0.040845053153011776,
+          0.09271386650994501
+        ],
+        "max_abs_single_gain": 0.09271386650994501,
+        "max_proper_gain": 0.2452418718620649,
+        "mean_gain_by_size": {
+          "1": 0.046596036951982264,
+          "2": 0.12449427787235436,
+          "3": 0.19644297675999667,
+          "4": 0.23263030945564697
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 1.4542385229277015,
+        "excess": -0.4697614333321498,
+        "four_way": 0.21333128303585935,
+        "single_gains": [
+          0.3400036551316026,
+          0.2927745942691917,
+          0.45496263995251685,
+          0.8362590669065402
+        ],
+        "max_abs_single_gain": 0.8362590669065402,
+        "max_proper_gain": 1.4949484595823996,
+        "mean_gain_by_size": {
+          "1": 0.48099998906496283,
+          "2": 0.98969958467011,
+          "3": 1.3137761979131628,
+          "4": 1.4542385229277015
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.24229510836230692,
+        "excess": 0.09980797823479273,
+        "four_way": -0.017230844108459098,
+        "single_gains": [
+          0.021728257278432365,
+          0.01840775690686038,
+          0.030643967234673875,
+          0.07170714870754756
+        ],
+        "max_abs_single_gain": 0.07170714870754756,
+        "max_proper_gain": 0.2481401561692028,
+        "mean_gain_by_size": {
+          "1": 0.035621782531878546,
+          "2": 0.10803073677123044,
+          "3": 0.19130581074265862,
+          "4": 0.24229510836230692
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 2.3115023853694208,
+        "excess": -0.8806291229497787,
+        "four_way": 0.2291592618724625,
+        "single_gains": [
+          0.5961537724634525,
+          0.5250581655854623,
+          0.7652780933621042,
+          1.3056414769081806
+        ],
+        "max_abs_single_gain": 1.3056414769081806,
+        "max_proper_gain": 2.3330023177738664,
+        "mean_gain_by_size": {
+          "1": 0.7980328770797999,
+          "2": 1.5678748177597661,
+          "3": 2.074365130434089,
+          "4": 2.3115023853694208
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "borosilicate",
+    "prompt": "What kind of glass is this?\nReference OCR token: a, 400, ALPHA, BOROSILICATE, GLASS, 300, 600, 10, 200, 100\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0009008242724272054,
+          "first_log_probability": -7.012200355529785,
+          "weighted_mass": 0.039928705647012105,
+          "weighted_log_mass": -3.2206597739843157,
+          "unweighted_mass": 0.07089745750037599,
+          "unweighted_log_mass": -2.646520706448464,
+          "canonical_case_mass": 0.026656383424141863,
+          "canonical_case_log_mass": -3.6247266289421725
+        }
+      },
+      {
+        "tokens": [
+          10
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005336143486440607,
+          "first_log_probability": -7.535837173461914,
+          "weighted_mass": 0.06375152134291362,
+          "weighted_log_mass": -2.7527622310257804,
+          "unweighted_mass": 0.09960757617037218,
+          "unweighted_log_mass": -2.3065170513168614,
+          "canonical_case_mass": 0.04838464070257423,
+          "canonical_case_log_mass": -3.02857285647872
+        }
+      },
+      {
+        "tokens": [
+          460
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005242451198477441,
+          "first_log_probability": -7.553551197052002,
+          "weighted_mass": 0.0600486683243072,
+          "weighted_log_mass": -2.8125999068168226,
+          "unweighted_mass": 0.09501256697535206,
+          "unweighted_log_mass": -2.353746112179272,
+          "canonical_case_mass": 0.04506414033100224,
+          "canonical_case_log_mass": -3.09966846335671
+        }
+      },
+      {
+        "tokens": [
+          499
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005698911861321004,
+          "first_log_probability": -7.470065116882324,
+          "weighted_mass": 0.07363299865718737,
+          "weighted_log_mass": -2.608662002406247,
+          "unweighted_mass": 0.11174251065338776,
+          "unweighted_log_mass": -2.191558066495947,
+          "canonical_case_mass": 0.05730035065881574,
+          "canonical_case_log_mass": -2.8594485355800683
+        }
+      },
+      {
+        "tokens": [
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0004404997965307323,
+          "first_log_probability": -7.727600574493408,
+          "weighted_mass": 0.11793786969527886,
+          "weighted_log_mass": -2.13759732118713,
+          "unweighted_mass": 0.163611324010321,
+          "unweighted_log_mass": -1.8102616395419238,
+          "canonical_case_mass": 0.09836353213168943,
+          "canonical_case_log_mass": -2.319085152033992
+        }
+      },
+      {
+        "tokens": [
+          10,
+          460
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.00047796082321390425,
+          "first_log_probability": -7.645981788635254,
+          "weighted_mass": 0.10085623858386819,
+          "weighted_log_mass": -2.2940591564667288,
+          "unweighted_mass": 0.1435813844823905,
+          "unweighted_log_mass": -1.9408532652950374,
+          "canonical_case_mass": 0.08254546177021577,
+          "canonical_case_log_mass": -2.4944060856545778
+        }
+      },
+      {
+        "tokens": [
+          10,
+          499
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005499354511710586,
+          "first_log_probability": -7.505709648132324,
+          "weighted_mass": 0.1275683349866098,
+          "weighted_log_mass": -2.05910309727999,
+          "unweighted_mass": 0.1697573691871021,
+          "unweighted_log_mass": -1.7733851014850037,
+          "canonical_case_mass": 0.10948732032925594,
+          "canonical_case_log_mass": -2.2119465325103196
+        }
+      },
+      {
+        "tokens": [
+          10,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0005241203948899477,
+          "first_log_probability": -7.553789138793945,
+          "weighted_mass": 0.19597363741854332,
+          "weighted_log_mass": -1.6297751317645708,
+          "unweighted_mass": 0.23878122596115203,
+          "unweighted_log_mass": -1.432207518807399,
+          "canonical_case_mass": 0.17762752804313953,
+          "canonical_case_log_mass": -1.7280664601924611
+        }
+      },
+      {
+        "tokens": [
+          460,
+          499
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.00048411422443527826,
+          "first_log_probability": -7.633189678192139,
+          "weighted_mass": 0.11064864424210964,
+          "weighted_log_mass": -2.201395465229735,
+          "unweighted_mass": 0.1518558115935466,
+          "unweighted_log_mass": -1.8848238162863031,
+          "canonical_case_mass": 0.09298842966292238,
+          "canonical_case_log_mass": -2.3752802057953653
+        }
+      },
+      {
+        "tokens": [
+          460,
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005005739153127917,
+          "first_log_probability": -7.59975528717041,
+          "weighted_mass": 0.16878742526544738,
+          "weighted_log_mass": -1.7791151944681032,
+          "unweighted_mass": 0.2154982837280274,
+          "unweighted_log_mass": -1.5348023336091325,
+          "canonical_case_mass": 0.14876848592434166,
+          "canonical_case_log_mass": -1.9053639671562865
+        }
+      },
+      {
+        "tokens": [
+          499,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0005814103943478616,
+          "first_log_probability": -7.450053691864014,
+          "weighted_mass": 0.21355674799490004,
+          "weighted_log_mass": -1.5438526830606794,
+          "unweighted_mass": 0.2528763372841634,
+          "unweighted_log_mass": -1.374854695187248,
+          "canonical_case_mass": 0.19670549544235855,
+          "canonical_case_log_mass": -1.6260476157854276
+        }
+      },
+      {
+        "tokens": [
+          10,
+          460,
+          499
+        ],
+        "score": 0.0,
+        "generated_text": "Glass",
+        "metrics": {
+          "first_probability": 0.0005287510066707478,
+          "first_log_probability": -7.544992923736572,
+          "weighted_mass": 0.16050185149281646,
+          "weighted_log_mass": -1.8294498006978153,
+          "unweighted_mass": 0.2003021896939505,
+          "unweighted_log_mass": -1.607928104298474,
+          "canonical_case_mass": 0.14344456369233044,
+          "canonical_case_log_mass": -1.9418066341544964
+        }
+      },
+      {
+        "tokens": [
+          10,
+          460,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0005519296434854837,
+          "first_log_probability": -7.502089977264404,
+          "weighted_mass": 0.23706252044208376,
+          "weighted_log_mass": -1.4394313733022452,
+          "unweighted_mass": 0.27369276468669784,
+          "unweighted_log_mass": -1.295749098481493,
+          "canonical_case_mass": 0.2213638443372492,
+          "canonical_case_log_mass": -1.5079475767530715
+        }
+      },
+      {
+        "tokens": [
+          10,
+          499,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0006442522502565071,
+          "first_log_probability": -7.3474202156066895,
+          "weighted_mass": 0.28719937652407357,
+          "weighted_log_mass": -1.2475786126876054,
+          "unweighted_mass": 0.3161393293624409,
+          "unweighted_log_mass": -1.1515722468660643,
+          "canonical_case_mass": 0.27479653959334466,
+          "canonical_case_log_mass": -1.291724311168306
+        }
+      },
+      {
+        "tokens": [
+          460,
+          499,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0005882546194668966,
+          "first_log_probability": -7.438350677490234,
+          "weighted_mass": 0.24633891632051472,
+          "weighted_log_mass": -1.4010469825995486,
+          "unweighted_mass": 0.2792274532984014,
+          "unweighted_log_mass": -1.2757285844951733,
+          "canonical_case_mass": 0.2322438290442776,
+          "canonical_case_log_mass": -1.4599674719564604
+        }
+      },
+      {
+        "tokens": [
+          10,
+          460,
+          499,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Borosilicate",
+        "metrics": {
+          "first_probability": 0.0006085791017277718,
+          "first_log_probability": -7.404383659362793,
+          "weighted_mass": 0.27932437433732105,
+          "weighted_log_mass": -1.2753815404605933,
+          "unweighted_mass": 0.30352776695602296,
+          "unweighted_log_mass": -1.1922821835207624,
+          "canonical_case_mass": 0.2689514917864488,
+          "canonical_case_log_mass": -1.3132242435727515
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 37906,
+    "image_id": "14b934a7021b311a",
+    "layer": 0,
+    "kind": "diverse",
+    "repeat": 0,
+    "tokens": [
+      23,
+      65,
+      252,
+      496
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": -0.00018433472021204763,
+        "excess": 0.0001035901959595005,
+        "four_way": 1.5925363976292486e-05,
+        "single_gains": [
+          -2.77674458847273e-05,
+          -0.00013838564958554636,
+          0.00010623596559234348,
+          -0.00022800778629361796
+        ],
+        "max_abs_single_gain": 0.00022800778629361796,
+        "max_proper_gain": 0.00010623596559234348,
+        "mean_gain_by_size": {
+          "1": -7.198122904288703e-05,
+          "2": -0.0001238904934678092,
+          "3": -0.00016391953220591172,
+          "4": -0.00018433472021204763
+        }
+      },
+      "first_log_probability": {
+        "gain": -0.367368221282959,
+        "excess": 0.25783586502075195,
+        "four_way": 0.025778770446777344,
+        "single_gains": [
+          -0.047419071197509766,
+          -0.26241540908813477,
+          0.16312789916992188,
+          -0.4784975051879883
+        ],
+        "max_abs_single_gain": 0.4784975051879883,
+        "max_proper_gain": 0.16312789916992188,
+        "mean_gain_by_size": {
+          "1": -0.15630102157592773,
+          "2": -0.26081116994222003,
+          "3": -0.3332024812698364,
+          "4": -0.367368221282959
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.11179388994659198,
+        "excess": 0.0697683928165514,
+        "four_way": -0.0014686615622347132,
+        "single_gains": [
+          0.0019785153723732764,
+          0.007361926955891374,
+          0.002261884785754136,
+          0.030423170016021794
+        ],
+        "max_abs_single_gain": 0.030423170016021794,
+        "max_proper_gain": 0.09533319414627534,
+        "mean_gain_by_size": {
+          "1": 0.010506374282510146,
+          "2": 0.02984613514131526,
+          "3": 0.06257846630666941,
+          "4": 0.11179388994659198
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 2.663871326932853,
+        "excess": 0.048439705628531726,
+        "four_way": -0.08531945036392807,
+        "single_gains": [
+          0.21212109850084193,
+          0.630871673104644,
+          0.23912783916619595,
+          1.5333110105326395
+        ],
+        "max_abs_single_gain": 1.5333110105326395,
+        "max_proper_gain": 2.5165516213457733,
+        "mean_gain_by_size": {
+          "1": 0.6538579053260803,
+          "2": 1.2936604841130608,
+          "3": 1.9739305151677065,
+          "4": 2.663871326932853
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.11179388994659198,
+        "excess": 0.0697683928165514,
+        "four_way": -0.0014686615622347132,
+        "single_gains": [
+          0.0019785153723732764,
+          0.007361926955891374,
+          0.002261884785754136,
+          0.030423170016021794
+        ],
+        "max_abs_single_gain": 0.030423170016021794,
+        "max_proper_gain": 0.09533319414627534,
+        "mean_gain_by_size": {
+          "1": 0.010506374282510146,
+          "2": 0.02984613514131526,
+          "3": 0.06257846630666941,
+          "4": 0.11179388994659198
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 2.663871326932853,
+        "excess": 0.048439705628531726,
+        "four_way": -0.08531945036392807,
+        "single_gains": [
+          0.21212109850084193,
+          0.630871673104644,
+          0.23912783916619595,
+          1.5333110105326395
+        ],
+        "max_abs_single_gain": 1.5333110105326395,
+        "max_proper_gain": 2.5165516213457733,
+        "mean_gain_by_size": {
+          "1": 0.6538579053260803,
+          "2": 1.2936604841130608,
+          "3": 1.9739305151677065,
+          "4": 2.663871326932853
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.11179388994659198,
+        "excess": 0.0697683928165514,
+        "four_way": -0.0014686615622347132,
+        "single_gains": [
+          0.0019785153723732764,
+          0.007361926955891374,
+          0.002261884785754136,
+          0.030423170016021794
+        ],
+        "max_abs_single_gain": 0.030423170016021794,
+        "max_proper_gain": 0.09533319414627534,
+        "mean_gain_by_size": {
+          "1": 0.010506374282510146,
+          "2": 0.02984613514131526,
+          "3": 0.06257846630666941,
+          "4": 0.11179388994659198
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 2.663871326932853,
+        "excess": 0.048439705628531726,
+        "four_way": -0.08531945036392807,
+        "single_gains": [
+          0.21212109850084193,
+          0.630871673104644,
+          0.23912783916619595,
+          1.5333110105326395
+        ],
+        "max_abs_single_gain": 1.5333110105326395,
+        "max_proper_gain": 2.5165516213457733,
+        "mean_gain_by_size": {
+          "1": 0.6538579053260803,
+          "2": 1.2936604841130608,
+          "3": 1.9739305151677065,
+          "4": 2.663871326932853
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "toronto star",
+    "prompt": "What newspaper is quoted on the sign?\nReference OCR token: PUPPETRY, THE, \"INHIBITION, PENIS, TORONTO, STAR, SHATTERINGLY, SHAT, OUTRAGEOUS!, LIVE, ON, STA, TICKETS, AT, PUPPETRYOF, PUPPETRYOFTHEPENIS.COM, THEPENIS, UT, FRONT, E\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005995689350654371,
+          "first_log_probability": -7.419299602508545,
+          "weighted_mass": 0.008372981603664141,
+          "weighted_log_mass": -4.782745232864353,
+          "unweighted_mass": 0.008372981603664141,
+          "unweighted_log_mass": -4.782745232864353,
+          "canonical_case_mass": 0.008372981603664141,
+          "canonical_case_log_mass": -4.782745232864353
+        }
+      },
+      {
+        "tokens": [
+          23
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005718014891807098,
+          "first_log_probability": -7.466718673706055,
+          "weighted_mass": 0.010351496976037418,
+          "weighted_log_mass": -4.570624134363511,
+          "unweighted_mass": 0.010351496976037418,
+          "unweighted_log_mass": -4.570624134363511,
+          "canonical_case_mass": 0.010351496976037418,
+          "canonical_case_log_mass": -4.570624134363511
+        }
+      },
+      {
+        "tokens": [
+          65
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0004611832854798907,
+          "first_log_probability": -7.68171501159668,
+          "weighted_mass": 0.015734908559555515,
+          "weighted_log_mass": -4.151873559759709,
+          "unweighted_mass": 0.015734908559555515,
+          "unweighted_log_mass": -4.151873559759709,
+          "canonical_case_mass": 0.015734908559555515,
+          "canonical_case_log_mass": -4.151873559759709
+        }
+      },
+      {
+        "tokens": [
+          252
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0007058049006577805,
+          "first_log_probability": -7.256171703338623,
+          "weighted_mass": 0.010634866389418277,
+          "weighted_log_mass": -4.543617393698157,
+          "unweighted_mass": 0.010634866389418277,
+          "unweighted_log_mass": -4.543617393698157,
+          "canonical_case_mass": 0.010634866389418277,
+          "canonical_case_log_mass": -4.543617393698157
+        }
+      },
+      {
+        "tokens": [
+          496
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0003715611487718191,
+          "first_log_probability": -7.897797107696533,
+          "weighted_mass": 0.038796151619685935,
+          "weighted_log_mass": -3.2494342223317134,
+          "unweighted_mass": 0.038796151619685935,
+          "unweighted_log_mass": -3.2494342223317134,
+          "canonical_case_mass": 0.038796151619685935,
+          "canonical_case_log_mass": -3.2494342223317134
+        }
+      },
+      {
+        "tokens": [
+          23,
+          65
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.000441636563056075,
+          "first_log_probability": -7.72502326965332,
+          "weighted_mass": 0.01831821318890419,
+          "weighted_log_mass": -3.999859457849598,
+          "unweighted_mass": 0.01831821318890419,
+          "unweighted_log_mass": -3.999859457849598,
+          "canonical_case_mass": 0.01831821318890419,
+          "canonical_case_log_mass": -3.999859457849598
+        }
+      },
+      {
+        "tokens": [
+          23,
+          252
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0006876839070926349,
+          "first_log_probability": -7.282181262969971,
+          "weighted_mass": 0.012832771799565696,
+          "weighted_log_mass": -4.355753083191822,
+          "unweighted_mass": 0.012832771799565696,
+          "unweighted_log_mass": -4.355753083191822,
+          "canonical_case_mass": 0.012832771799565696,
+          "canonical_case_log_mass": -4.355753083191822
+        }
+      },
+      {
+        "tokens": [
+          23,
+          496
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0003678981761480063,
+          "first_log_probability": -7.9077043533325195,
+          "weighted_mass": 0.04603498405366022,
+          "weighted_log_mass": -3.078353648638386,
+          "unweighted_mass": 0.04603498405366022,
+          "unweighted_log_mass": -3.078353648638386,
+          "canonical_case_mass": 0.04603498405366022,
+          "canonical_case_log_mass": -3.078353648638386
+        }
+      },
+      {
+        "tokens": [
+          65,
+          252
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005586385598707509,
+          "first_log_probability": -7.4900078773498535,
+          "weighted_mass": 0.018544644401091534,
+          "weighted_log_mass": -3.9875742431453443,
+          "unweighted_mass": 0.018544644401091534,
+          "unweighted_log_mass": -3.9875742431453443,
+          "canonical_case_mass": 0.018544644401091534,
+          "canonical_case_log_mass": -3.9875742431453443
+        }
+      },
+      {
+        "tokens": [
+          65,
+          496
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto Star",
+        "metrics": {
+          "first_probability": 0.0003386874882746825,
+          "first_log_probability": -7.9904327392578125,
+          "weighted_mass": 0.08745749723284228,
+          "weighted_log_mass": -2.4366023495417046,
+          "unweighted_mass": 0.08745749723284228,
+          "unweighted_log_mass": -2.4366023495417046,
+          "canonical_case_mass": 0.08745749723284228,
+          "canonical_case_log_mass": -2.4366023495417046
+        }
+      },
+      {
+        "tokens": [
+          252,
+          496
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0004595259551436177,
+          "first_log_probability": -7.685315132141113,
+          "weighted_mass": 0.04612658979381246,
+          "weighted_log_mass": -3.0763657101408968,
+          "unweighted_mass": 0.04612658979381246,
+          "unweighted_log_mass": -3.0763657101408968,
+          "canonical_case_mass": 0.04612658979381246,
+          "canonical_case_log_mass": -3.0763657101408968
+        }
+      },
+      {
+        "tokens": [
+          23,
+          65,
+          252
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.000534258488398844,
+          "first_log_probability": -7.53463077545166,
+          "weighted_mass": 0.022468262877681475,
+          "weighted_log_mass": -3.7956515042877546,
+          "unweighted_mass": 0.022468262877681475,
+          "unweighted_log_mass": -3.7956515042877546,
+          "canonical_case_mass": 0.022468262877681475,
+          "canonical_case_log_mass": -3.7956515042877546
+        }
+      },
+      {
+        "tokens": [
+          23,
+          65,
+          496
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00033495114288610003,
+          "first_log_probability": -8.00152587890625,
+          "weighted_mass": 0.10219760721402968,
+          "weighted_log_mass": -2.280847014265191,
+          "unweighted_mass": 0.10219760721402968,
+          "unweighted_log_mass": -2.280847014265191,
+          "canonical_case_mass": 0.10219760721402968,
+          "canonical_case_log_mass": -2.280847014265191
+        }
+      },
+      {
+        "tokens": [
+          23,
+          252,
+          496
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0004524096473320187,
+          "first_log_probability": -7.70092248916626,
+          "weighted_mass": 0.05543374579968362,
+          "weighted_log_mass": -2.8925667407150613,
+          "unweighted_mass": 0.05543374579968362,
+          "unweighted_log_mass": -2.8925667407150613,
+          "canonical_case_mass": 0.05543374579968362,
+          "canonical_case_log_mass": -2.8925667407150613
+        }
+      },
+      {
+        "tokens": [
+          65,
+          252,
+          496
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto Star",
+        "metrics": {
+          "first_probability": 0.0004209783328211386,
+          "first_log_probability": -7.7729291915893555,
+          "weighted_mass": 0.10370617574993947,
+          "weighted_log_mass": -2.2661936115185797,
+          "unweighted_mass": 0.10370617574993947,
+          "unweighted_log_mass": -2.2661936115185797,
+          "canonical_case_mass": 0.10370617574993947,
+          "canonical_case_log_mass": -2.2661936115185797
+        }
+      },
+      {
+        "tokens": [
+          23,
+          65,
+          252,
+          496
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0004152342148533894,
+          "first_log_probability": -7.786667823791504,
+          "weighted_mass": 0.12016687155025613,
+          "weighted_log_mass": -2.1188739059315,
+          "unweighted_mass": 0.12016687155025613,
+          "unweighted_log_mass": -2.1188739059315,
+          "canonical_case_mass": 0.12016687155025613,
+          "canonical_case_log_mass": -2.1188739059315
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 37906,
+    "image_id": "14b934a7021b311a",
+    "layer": 0,
+    "kind": "question_top",
+    "repeat": 0,
+    "tokens": [
+      24,
+      380,
+      496,
+      541
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": 0.00012667409509981324,
+        "excess": 0.0007346491794300826,
+        "four_way": -0.00012304459287644672,
+        "single_gains": [
+          -8.123055128692698e-05,
+          -9.195176908157376e-05,
+          -0.00022800778629361796,
+          -0.0002067849776681507
+        ],
+        "max_abs_single_gain": 0.00022800778629361796,
+        "max_proper_gain": 1.2369393279111564e-05,
+        "mean_gain_by_size": {
+          "1": -0.00015199377108256735,
+          "2": -0.00020290168631188028,
+          "3": -8.992908639118812e-05,
+          "4": 0.00012667409509981324
+        }
+      },
+      "first_log_probability": {
+        "gain": 0.19167375564575195,
+        "excess": 1.4051885604858398,
+        "four_way": -0.37924766540527344,
+        "single_gains": [
+          -0.1455826759338379,
+          -0.16648340225219727,
+          -0.4784975051879883,
+          -0.42295122146606445
+        ],
+        "max_abs_single_gain": 0.4784975051879883,
+        "max_proper_gain": 0.020420551300048828,
+        "mean_gain_by_size": {
+          "1": -0.303378701210022,
+          "2": -0.4163101514180501,
+          "3": -0.17835617065429688,
+          "4": 0.19167375564575195
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.48274682500644334,
+        "excess": 0.4179755267704408,
+        "four_way": -0.12085704302189137,
+        "single_gains": [
+          0.0061983452090979396,
+          0.0063464697119899865,
+          0.030423170016021794,
+          0.021803313298892825
+        ],
+        "max_abs_single_gain": 0.030423170016021794,
+        "max_proper_gain": 0.3611250184320579,
+        "mean_gain_by_size": {
+          "1": 0.01619282455900064,
+          "2": 0.07605522185938014,
+          "3": 0.24879097523715327,
+          "4": 0.48274682500644334
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 4.0716780572281825,
+        "excess": 0.1381149872729175,
+        "four_way": -0.3937932785834094,
+        "single_gains": [
+          0.5540456346488929,
+          0.5641597917364676,
+          1.5333110105326395,
+          1.282046633037265
+        ],
+        "max_abs_single_gain": 1.5333110105326395,
+        "max_proper_gain": 3.787135281632609,
+        "mean_gain_by_size": {
+          "1": 0.9833907674888163,
+          "2": 2.134022367534144,
+          "3": 3.3340106177652977,
+          "4": 4.0716780572281825
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.48274682500644334,
+        "excess": 0.4179755267704408,
+        "four_way": -0.12085704302189137,
+        "single_gains": [
+          0.0061983452090979396,
+          0.0063464697119899865,
+          0.030423170016021794,
+          0.021803313298892825
+        ],
+        "max_abs_single_gain": 0.030423170016021794,
+        "max_proper_gain": 0.3611250184320579,
+        "mean_gain_by_size": {
+          "1": 0.01619282455900064,
+          "2": 0.07605522185938014,
+          "3": 0.24879097523715327,
+          "4": 0.48274682500644334
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 4.0716780572281825,
+        "excess": 0.1381149872729175,
+        "four_way": -0.3937932785834094,
+        "single_gains": [
+          0.5540456346488929,
+          0.5641597917364676,
+          1.5333110105326395,
+          1.282046633037265
+        ],
+        "max_abs_single_gain": 1.5333110105326395,
+        "max_proper_gain": 3.787135281632609,
+        "mean_gain_by_size": {
+          "1": 0.9833907674888163,
+          "2": 2.134022367534144,
+          "3": 3.3340106177652977,
+          "4": 4.0716780572281825
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.48274682500644334,
+        "excess": 0.4179755267704408,
+        "four_way": -0.12085704302189137,
+        "single_gains": [
+          0.0061983452090979396,
+          0.0063464697119899865,
+          0.030423170016021794,
+          0.021803313298892825
+        ],
+        "max_abs_single_gain": 0.030423170016021794,
+        "max_proper_gain": 0.3611250184320579,
+        "mean_gain_by_size": {
+          "1": 0.01619282455900064,
+          "2": 0.07605522185938014,
+          "3": 0.24879097523715327,
+          "4": 0.48274682500644334
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 4.0716780572281825,
+        "excess": 0.1381149872729175,
+        "four_way": -0.3937932785834094,
+        "single_gains": [
+          0.5540456346488929,
+          0.5641597917364676,
+          1.5333110105326395,
+          1.282046633037265
+        ],
+        "max_abs_single_gain": 1.5333110105326395,
+        "max_proper_gain": 3.787135281632609,
+        "mean_gain_by_size": {
+          "1": 0.9833907674888163,
+          "2": 2.134022367534144,
+          "3": 3.3340106177652977,
+          "4": 4.0716780572281825
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "toronto star",
+    "prompt": "What newspaper is quoted on the sign?\nReference OCR token: PUPPETRY, THE, \"INHIBITION, PENIS, TORONTO, STAR, SHATTERINGLY, SHAT, OUTRAGEOUS!, LIVE, ON, STA, TICKETS, AT, PUPPETRYOF, PUPPETRYOFTHEPENIS.COM, THEPENIS, UT, FRONT, E\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005995689350654371,
+          "first_log_probability": -7.419299602508545,
+          "weighted_mass": 0.008372981603664141,
+          "weighted_log_mass": -4.782745232864353,
+          "unweighted_mass": 0.008372981603664141,
+          "unweighted_log_mass": -4.782745232864353,
+          "canonical_case_mass": 0.008372981603664141,
+          "canonical_case_log_mass": -4.782745232864353
+        }
+      },
+      {
+        "tokens": [
+          24
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005183383837785101,
+          "first_log_probability": -7.564882278442383,
+          "weighted_mass": 0.01457132681276208,
+          "weighted_log_mass": -4.22869959821546,
+          "unweighted_mass": 0.01457132681276208,
+          "unweighted_log_mass": -4.22869959821546,
+          "canonical_case_mass": 0.01457132681276208,
+          "canonical_case_log_mass": -4.22869959821546
+        }
+      },
+      {
+        "tokens": [
+          380
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005076171659838633,
+          "first_log_probability": -7.585783004760742,
+          "weighted_mass": 0.014719451315654128,
+          "weighted_log_mass": -4.218585441127885,
+          "unweighted_mass": 0.014719451315654128,
+          "unweighted_log_mass": -4.218585441127885,
+          "canonical_case_mass": 0.014719451315654128,
+          "canonical_case_log_mass": -4.218585441127885
+        }
+      },
+      {
+        "tokens": [
+          496
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0003715611487718191,
+          "first_log_probability": -7.897797107696533,
+          "weighted_mass": 0.038796151619685935,
+          "weighted_log_mass": -3.2494342223317134,
+          "unweighted_mass": 0.038796151619685935,
+          "unweighted_log_mass": -3.2494342223317134,
+          "canonical_case_mass": 0.038796151619685935,
+          "canonical_case_log_mass": -3.2494342223317134
+        }
+      },
+      {
+        "tokens": [
+          541
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00039278395739728635,
+          "first_log_probability": -7.842250823974609,
+          "weighted_mass": 0.030176294902556966,
+          "weighted_log_mass": -3.500698599827088,
+          "unweighted_mass": 0.030176294902556966,
+          "unweighted_log_mass": -3.500698599827088,
+          "canonical_case_mass": 0.030176294902556966,
+          "canonical_case_log_mass": -3.500698599827088
+        }
+      },
+      {
+        "tokens": [
+          24,
+          380
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00042929899077699224,
+          "first_log_probability": -7.75335693359375,
+          "weighted_mass": 0.025315124460874146,
+          "weighted_log_mass": -3.6763532570851236,
+          "unweighted_mass": 0.025315124460874146,
+          "unweighted_log_mass": -3.6763532570851236,
+          "canonical_case_mass": 0.025315124460874146,
+          "canonical_case_log_mass": -3.6763532570851236
+        }
+      },
+      {
+        "tokens": [
+          24,
+          496
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto Star",
+        "metrics": {
+          "first_probability": 0.00037395090766080785,
+          "first_log_probability": -7.891386032104492,
+          "weighted_mass": 0.0793958970839241,
+          "weighted_log_mass": -2.5333085860701883,
+          "unweighted_mass": 0.0793958970839241,
+          "unweighted_log_mass": -2.5333085860701883,
+          "canonical_case_mass": 0.0793958970839241,
+          "canonical_case_log_mass": -2.5333085860701883
+        }
+      },
+      {
+        "tokens": [
+          24,
+          541
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00037382183083249686,
+          "first_log_probability": -7.891731262207031,
+          "weighted_mass": 0.06354760017192092,
+          "weighted_log_mass": -2.7559660448933676,
+          "unweighted_mass": 0.06354760017192092,
+          "unweighted_log_mass": -2.7559660448933676,
+          "canonical_case_mass": 0.06354760017192092,
+          "canonical_case_log_mass": -2.7559660448933676
+        }
+      },
+      {
+        "tokens": [
+          380,
+          496
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto Star",
+        "metrics": {
+          "first_probability": 0.00037199689817629016,
+          "first_log_probability": -7.89662504196167,
+          "weighted_mass": 0.0801376019536671,
+          "weighted_log_mass": -2.5240100974353843,
+          "unweighted_mass": 0.0801376019536671,
+          "unweighted_log_mass": -2.5240100974353843,
+          "canonical_case_mass": 0.0801376019536671,
+          "canonical_case_log_mass": -2.5240100974353843
+        }
+      },
+      {
+        "tokens": [
+          380,
+          541
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0003775895118374629,
+          "first_log_probability": -7.881702899932861,
+          "weighted_mass": 0.0626103479652402,
+          "weighted_log_mass": -2.7708247115780043,
+          "unweighted_mass": 0.0626103479652402,
+          "unweighted_log_mass": -2.7708247115780043,
+          "canonical_case_mass": 0.0626103479652402,
+          "canonical_case_log_mass": -2.7708247115780043
+        }
+      },
+      {
+        "tokens": [
+          496,
+          541
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0004533453532372906,
+          "first_log_probability": -7.698856353759766,
+          "weighted_mass": 0.1955626491426392,
+          "weighted_log_mass": -1.631874494919186,
+          "unweighted_mass": 0.1955626491426392,
+          "unweighted_log_mass": -1.631874494919186,
+          "canonical_case_mass": 0.1955626491426392,
+          "canonical_case_log_mass": -1.631874494919186
+        }
+      },
+      {
+        "tokens": [
+          24,
+          380,
+          496
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0004254427684879665,
+          "first_log_probability": -7.762380123138428,
+          "weighted_mass": 0.17073166595236286,
+          "weighted_log_mass": -1.7676621599280413,
+          "unweighted_mass": 0.17073166595236286,
+          "unweighted_log_mass": -1.7676621599280413,
+          "canonical_case_mass": 0.17073166595236286,
+          "canonical_case_log_mass": -1.7676621599280413
+        }
+      },
+      {
+        "tokens": [
+          24,
+          380,
+          541
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto Star",
+        "metrics": {
+          "first_probability": 0.0004146521098922347,
+          "first_log_probability": -7.7880706787109375,
+          "weighted_mass": 0.13741966170821057,
+          "weighted_log_mass": -1.9847158111184433,
+          "unweighted_mass": 0.13741966170821057,
+          "unweighted_log_mass": -1.9847158111184433,
+          "canonical_case_mass": 0.13741966170821057,
+          "canonical_case_log_mass": -1.9847158111184433
+        }
+      },
+      {
+        "tokens": [
+          24,
+          496,
+          541
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0006119383283445486,
+          "first_log_probability": -7.398879051208496,
+          "weighted_mass": 0.36949800003572203,
+          "weighted_log_mass": -0.995609951231744,
+          "unweighted_mass": 0.36949800003572203,
+          "unweighted_log_mass": -0.995609951231744,
+          "canonical_case_mass": 0.36949800003572203,
+          "canonical_case_log_mass": -0.995609951231744
+        }
+      },
+      {
+        "tokens": [
+          380,
+          496,
+          541
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0005865261879722459,
+          "first_log_probability": -7.441293239593506,
+          "weighted_mass": 0.35100649966697406,
+          "weighted_log_mass": -1.0469505381179927,
+          "unweighted_mass": 0.35100649966697406,
+          "unweighted_log_mass": -1.0469505381179927,
+          "canonical_case_mass": 0.35100649966697406,
+          "canonical_case_log_mass": -1.0469505381179927
+        }
+      },
+      {
+        "tokens": [
+          24,
+          380,
+          496,
+          541
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0007262430301652503,
+          "first_log_probability": -7.227625846862793,
+          "weighted_mass": 0.49111980661010746,
+          "weighted_log_mass": -0.7110671756361707,
+          "unweighted_mass": 0.49111980661010746,
+          "unweighted_log_mass": -0.7110671756361707,
+          "canonical_case_mass": 0.49111980661010746,
+          "canonical_case_log_mass": -0.7110671756361707
+        }
+      }
+    ]
+  },
+  {
+    "question_id": 37906,
+    "image_id": "14b934a7021b311a",
+    "layer": 0,
+    "kind": "question_top",
+    "repeat": 1,
+    "tokens": [
+      50,
+      462,
+      525,
+      575
+    ],
+    "effects": {
+      "first_probability": {
+        "gain": -6.0812528206855465e-05,
+        "excess": 0.0004629918201620474,
+        "four_way": 7.372047631297804e-05,
+        "single_gains": [
+          -5.381501546911007e-05,
+          -0.0001289697398557247,
+          -0.00015080709341825624,
+          -0.0001902124996258118
+        ],
+        "max_abs_single_gain": 0.0001902124996258118,
+        "max_proper_gain": -5.381501546911007e-05,
+        "mean_gain_by_size": {
+          "1": -0.0001309510870922257,
+          "2": -0.00022978774702216305,
+          "3": -0.0002473637845709772,
+          "4": -6.0812528206855465e-05
+        }
+      },
+      "first_log_probability": {
+        "gain": -0.10694742202758789,
+        "excess": 0.9006428718566895,
+        "four_way": 0.09803485870361328,
+        "single_gains": [
+          -0.09404277801513672,
+          -0.2422041893005371,
+          -0.2897186279296875,
+          -0.381624698638916
+        ],
+        "max_abs_single_gain": 0.381624698638916,
+        "max_proper_gain": -0.09404277801513672,
+        "mean_gain_by_size": {
+          "1": -0.25189757347106934,
+          "2": -0.4913383324940999,
+          "3": -0.5363554954528809,
+          "4": -0.10694742202758789
+        }
+      },
+      "weighted_mass": {
+        "gain": 0.42505258807857527,
+        "excess": 0.36673575147616083,
+        "four_way": 0.08328724470233978,
+        "single_gains": [
+          0.004354220914364796,
+          0.008984455159886311,
+          0.010838405126314232,
+          0.034139755401849076
+        ],
+        "max_abs_single_gain": 0.034139755401849076,
+        "max_proper_gain": 0.23716034701283226,
+        "mean_gain_by_size": {
+          "1": 0.014579209150603603,
+          "2": 0.051870250036943955,
+          "3": 0.1486675017488712,
+          "4": 0.42505258807857527
+        }
+      },
+      "weighted_log_mass": {
+        "gain": 3.9467100391265846,
+        "excess": 0.34368065640594203,
+        "four_way": -0.013063820299002993,
+        "single_gains": [
+          0.4187315872373505,
+          0.7290110003435961,
+          0.8304931159790896,
+          1.6247936791606064
+        ],
+        "max_abs_single_gain": 1.6247936791606064,
+        "max_proper_gain": 3.3784226500144943,
+        "mean_gain_by_size": {
+          "1": 0.9007573456801606,
+          "2": 1.8520243785780084,
+          "3": 2.8672226870432493,
+          "4": 3.9467100391265846
+        }
+      },
+      "unweighted_mass": {
+        "gain": 0.42505258807857527,
+        "excess": 0.36673575147616083,
+        "four_way": 0.08328724470233978,
+        "single_gains": [
+          0.004354220914364796,
+          0.008984455159886311,
+          0.010838405126314232,
+          0.034139755401849076
+        ],
+        "max_abs_single_gain": 0.034139755401849076,
+        "max_proper_gain": 0.23716034701283226,
+        "mean_gain_by_size": {
+          "1": 0.014579209150603603,
+          "2": 0.051870250036943955,
+          "3": 0.1486675017488712,
+          "4": 0.42505258807857527
+        }
+      },
+      "unweighted_log_mass": {
+        "gain": 3.9467100391265846,
+        "excess": 0.34368065640594203,
+        "four_way": -0.013063820299002993,
+        "single_gains": [
+          0.4187315872373505,
+          0.7290110003435961,
+          0.8304931159790896,
+          1.6247936791606064
+        ],
+        "max_abs_single_gain": 1.6247936791606064,
+        "max_proper_gain": 3.3784226500144943,
+        "mean_gain_by_size": {
+          "1": 0.9007573456801606,
+          "2": 1.8520243785780084,
+          "3": 2.8672226870432493,
+          "4": 3.9467100391265846
+        }
+      },
+      "canonical_case_mass": {
+        "gain": 0.42505258807857527,
+        "excess": 0.36673575147616083,
+        "four_way": 0.08328724470233978,
+        "single_gains": [
+          0.004354220914364796,
+          0.008984455159886311,
+          0.010838405126314232,
+          0.034139755401849076
+        ],
+        "max_abs_single_gain": 0.034139755401849076,
+        "max_proper_gain": 0.23716034701283226,
+        "mean_gain_by_size": {
+          "1": 0.014579209150603603,
+          "2": 0.051870250036943955,
+          "3": 0.1486675017488712,
+          "4": 0.42505258807857527
+        }
+      },
+      "canonical_case_log_mass": {
+        "gain": 3.9467100391265846,
+        "excess": 0.34368065640594203,
+        "four_way": -0.013063820299002993,
+        "single_gains": [
+          0.4187315872373505,
+          0.7290110003435961,
+          0.8304931159790896,
+          1.6247936791606064
+        ],
+        "max_abs_single_gain": 1.6247936791606064,
+        "max_proper_gain": 3.3784226500144943,
+        "mean_gain_by_size": {
+          "1": 0.9007573456801606,
+          "2": 1.8520243785780084,
+          "3": 2.8672226870432493,
+          "4": 3.9467100391265846
+        }
+      }
+    },
+    "no_single_improves": true,
+    "joint_improves": true,
+    "decoded_complementarity": true,
+    "joint_beats_every_proper": false,
+    "historical_first_event": false,
+    "joint_score": 1.0,
+    "empty_score": 0.0,
+    "singleton_scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_answer": "toronto star",
+    "prompt": "What newspaper is quoted on the sign?\nReference OCR token: PUPPETRY, THE, \"INHIBITION, PENIS, TORONTO, STAR, SHATTERINGLY, SHAT, OUTRAGEOUS!, LIVE, ON, STA, TICKETS, AT, PUPPETRYOF, PUPPETRYOFTHEPENIS.COM, THEPENIS, UT, FRONT, E\nAnswer the question using a single word or phrase.",
+    "numerically_prespecified": false,
+    "conditions": [
+      {
+        "tokens": [],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0005995689350654371,
+          "first_log_probability": -7.419299602508545,
+          "weighted_mass": 0.008372981603664141,
+          "weighted_log_mass": -4.782745232864353,
+          "unweighted_mass": 0.008372981603664141,
+          "unweighted_log_mass": -4.782745232864353,
+          "canonical_case_mass": 0.008372981603664141,
+          "canonical_case_log_mass": -4.782745232864353
+        }
+      },
+      {
+        "tokens": [
+          50
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.000545753919596327,
+          "first_log_probability": -7.513342380523682,
+          "weighted_mass": 0.012727202518028937,
+          "weighted_log_mass": -4.3640136456270024,
+          "unweighted_mass": 0.012727202518028937,
+          "unweighted_log_mass": -4.3640136456270024,
+          "canonical_case_mass": 0.012727202518028937,
+          "canonical_case_log_mass": -4.3640136456270024
+        }
+      },
+      {
+        "tokens": [
+          462
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00047059919520971237,
+          "first_log_probability": -7.661503791809082,
+          "weighted_mass": 0.017357436763550452,
+          "weighted_log_mass": -4.053734232520757,
+          "unweighted_mass": 0.017357436763550452,
+          "unweighted_log_mass": -4.053734232520757,
+          "canonical_case_mass": 0.017357436763550452,
+          "canonical_case_log_mass": -4.053734232520757
+        }
+      },
+      {
+        "tokens": [
+          525
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0004487618416471808,
+          "first_log_probability": -7.709018230438232,
+          "weighted_mass": 0.019211386729978373,
+          "weighted_log_mass": -3.9522521168852633,
+          "unweighted_mass": 0.019211386729978373,
+          "unweighted_log_mass": -3.9522521168852633,
+          "canonical_case_mass": 0.019211386729978373,
+          "canonical_case_log_mass": -3.9522521168852633
+        }
+      },
+      {
+        "tokens": [
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00040935643543962526,
+          "first_log_probability": -7.800924301147461,
+          "weighted_mass": 0.04251273700551322,
+          "weighted_log_mass": -3.1579515537037466,
+          "unweighted_mass": 0.04251273700551322,
+          "unweighted_log_mass": -3.1579515537037466,
+          "canonical_case_mass": 0.04251273700551322,
+          "canonical_case_log_mass": -3.1579515537037466
+        }
+      },
+      {
+        "tokens": [
+          50,
+          462
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00043294277633534715,
+          "first_log_probability": -7.7449049949646,
+          "weighted_mass": 0.02607256084755342,
+          "weighted_log_mass": -3.646871826188777,
+          "unweighted_mass": 0.02607256084755342,
+          "unweighted_log_mass": -3.646871826188777,
+          "canonical_case_mass": 0.02607256084755342,
+          "canonical_case_log_mass": -3.646871826188777
+        }
+      },
+      {
+        "tokens": [
+          50,
+          525
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0004081820651321827,
+          "first_log_probability": -7.803797245025635,
+          "weighted_mass": 0.029709342379303758,
+          "weighted_log_mass": -3.5162937244108337,
+          "unweighted_mass": 0.029709342379303758,
+          "unweighted_log_mass": -3.5162937244108337,
+          "canonical_case_mass": 0.029709342379303758,
+          "canonical_case_log_mass": -3.5162937244108337
+        }
+      },
+      {
+        "tokens": [
+          50,
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00037307409891767287,
+          "first_log_probability": -7.893733501434326,
+          "weighted_mass": 0.06488278338051998,
+          "weighted_log_mass": -2.7351729696555966,
+          "unweighted_mass": 0.06488278338051998,
+          "unweighted_log_mass": -2.7351729696555966,
+          "canonical_case_mass": 0.06488278338051998,
+          "canonical_case_log_mass": -2.7351729696555966
+        }
+      },
+      {
+        "tokens": [
+          462,
+          525
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00038295035088119466,
+          "first_log_probability": -7.867605209350586,
+          "weighted_mass": 0.05119038830922183,
+          "weighted_log_mass": -2.9722034928953556,
+          "unweighted_mass": 0.05119038830922183,
+          "unweighted_log_mass": -2.9722034928953556,
+          "canonical_case_mass": 0.05119038830922183,
+          "canonical_case_log_mass": -2.9722034928953556
+        }
+      },
+      {
+        "tokens": [
+          462,
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.00031990566647747113,
+          "first_log_probability": -8.047484397888184,
+          "weighted_mass": 0.0907188735152152,
+          "weighted_log_mass": -2.399989856240115,
+          "unweighted_mass": 0.0907188735152152,
+          "unweighted_log_mass": -2.399989856240115,
+          "canonical_case_mass": 0.0907188735152152,
+          "canonical_case_log_mass": -2.399989856240115
+        }
+      },
+      {
+        "tokens": [
+          525,
+          575
+        ],
+        "score": 0.0,
+        "generated_text": "Puppetry of the Penis",
+        "metrics": {
+          "first_probability": 0.0003016321705157757,
+          "first_log_probability": -8.106302261352539,
+          "weighted_mass": 0.09888544141183435,
+          "weighted_log_mass": -2.313793256327387,
+          "unweighted_mass": 0.09888544141183435,
+          "unweighted_log_mass": -2.313793256327387,
+          "canonical_case_mass": 0.09888544141183435,
+          "canonical_case_log_mass": -2.313793256327387
+        }
+      },
+      {
+        "tokens": [
+          50,
+          462,
+          525
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto Star",
+        "metrics": {
+          "first_probability": 0.0003959216106722761,
+          "first_log_probability": -7.834294319152832,
+          "weighted_mass": 0.0898398330072062,
+          "weighted_log_mass": -2.409726827333661,
+          "unweighted_mass": 0.0898398330072062,
+          "unweighted_log_mass": -2.409726827333661,
+          "canonical_case_mass": 0.0898398330072062,
+          "canonical_case_log_mass": -2.409726827333661
+        }
+      },
+      {
+        "tokens": [
+          50,
+          462,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0003221540812382553,
+          "first_log_probability": -8.040480613708496,
+          "weighted_mass": 0.13591359002294265,
+          "weighted_log_mass": -1.9957359626559026,
+          "unweighted_mass": 0.13591359002294265,
+          "unweighted_log_mass": -1.9957359626559026,
+          "canonical_case_mass": 0.13591359002294265,
+          "canonical_case_log_mass": -1.9957359626559026
+        }
+      },
+      {
+        "tokens": [
+          50,
+          525,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.00031850261175515697,
+          "first_log_probability": -8.0518798828125,
+          "weighted_mass": 0.15687518176349605,
+          "weighted_log_mass": -1.8523048104449924,
+          "unweighted_mass": 0.15687518176349605,
+          "unweighted_log_mass": -1.8523048104449924,
+          "canonical_case_mass": 0.15687518176349605,
+          "canonical_case_log_mass": -1.8523048104449924
+        }
+      },
+      {
+        "tokens": [
+          462,
+          525,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.00037224229831215087,
+          "first_log_probability": -7.895965576171875,
+          "weighted_mass": 0.2455333286164964,
+          "weighted_log_mass": -1.4043225828498587,
+          "unweighted_mass": 0.2455333286164964,
+          "unweighted_log_mass": -1.4043225828498587,
+          "canonical_case_mass": 0.2455333286164964,
+          "canonical_case_log_mass": -1.4043225828498587
+        }
+      },
+      {
+        "tokens": [
+          50,
+          462,
+          525,
+          575
+        ],
+        "score": 1.0,
+        "generated_text": "Toronto star",
+        "metrics": {
+          "first_probability": 0.0005387564068585816,
+          "first_log_probability": -7.526247024536133,
+          "weighted_mass": 0.4334255696822394,
+          "weighted_log_mass": -0.8360351937377684,
+          "unweighted_mass": 0.4334255696822394,
+          "unweighted_log_mass": -0.8360351937377684,
+          "canonical_case_mass": 0.4334255696822394,
+          "canonical_case_log_mass": -0.8360351937377684
+        }
+      }
+    ]
+  }
+]

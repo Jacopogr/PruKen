@@ -1,0 +1,12 @@
+{
+  "experiments/measurement_confirmation/PROTOCOL.md": "d63bd6efad56b03f608ed255888d0ba9b59acef1d7700c4f808e556c0317d4d9",
+  "experiments/measurement_confirmation/variants.py": "ec7b70d48d7c7ebd6c8b86fa5ed63f70a83dc7b03e5e4b7bf2725f5c3b81e1c4",
+  "experiments/measurement_confirmation/analyze.py": "d2d74327f79566594120021506ddcdba0fd4b003d028ff7b72b090bd5aed7550",
+  "experiments/measurement_validity/run.py": "da30be1d71d01e6916b2618b2ad829d0150a6431413b4b38e5330336d61c763f",
+  "experiments/measurement_validity/engine.py": "ee54ffbbd3fcaccc6d36b4be20337cf2df6621aec1fd0453ac14d59718c95277",
+  "experiments/measurement_validity/protocol.py": "85f90f3ba9e233618e23052747c54f32893fea083c841ad6db2b909184e2c7c4",
+  "experiments/measurement_validity/verify.py": "56db65085543b53d50f5ea06548b48ca2cd6854915eafb213214ca65acd8afc0",
+  "experiments/semantic_groups/build_manifest.py": "ea96031a9c41668828a90ef0acda35dbd89700fe24aa0df9d2e89a148e0ffb55",
+  "experiments/semantic_groups/policies.py": "9367e76fca1bd4862d8fba4aba1586391de487f8e39bd99fe591723438682c48",
+  "experiments/representation_groups/selection.py": "f266c2729db6e337e8881c22e2479f265dc13beb65d22081a9faf9ab32b25420"
+}

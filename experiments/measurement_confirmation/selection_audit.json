@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "images": 200,
+  "groups": 1200,
+  "max_attention_sdpa_error": 8.642673492431641e-07,
+  "manifest_sha256": "e89479a49371fb3d8a6d2b81e9eacb2267bf3eeae3d7a42eadd5542682aff9b5",
+  "checks": "All frozen input fields retained, exactly two quartets per policy, valid sorted token IDs, question-top ranks recomputed from saved scores, independent attention checks"
+}

@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N pruken-confirm200
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=07:55:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+bash experiments/measurement_confirmation/launch.sh 200

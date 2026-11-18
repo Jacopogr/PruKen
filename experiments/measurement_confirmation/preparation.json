@@ -1,0 +1,21 @@
+{
+  "seed": 2026111702,
+  "eligible_images": 2947,
+  "excluded_images": 214,
+  "empty_reference_exclusions": 5,
+  "sample500": 500,
+  "sample200": 200,
+  "initial_boundary500": 99,
+  "initial_boundary200": 39,
+  "variants500": {
+    "mean": 5.748,
+    "max": 27
+  },
+  "variants_probe": [
+    1,
+    2,
+    1,
+    4,
+    1
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "pbs_exit_status": 1,
+  "gpu_measurements": "complete; all three audits passed",
+  "cpu_export": "repaired and rerun successfully",
+  "change": "Cast NumPy sign-change count to Python int for JSON serialization",
+  "corrected_script_sha256": "7771c2b29c000a80521ffd4eaad8ddcac343fde3d433e6a94123907685f29bd2"
+}

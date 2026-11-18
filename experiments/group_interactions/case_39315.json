@@ -1,0 +1,538 @@
+{
+  "note": "Selected post hoc from top positive fourth-order cases; exploratory, not held-out evidence",
+  "group": {
+    "question_id": 39315,
+    "image_id": "ca279fcde178427f",
+    "layer": 0,
+    "kind": "local_2x2",
+    "tokens": [
+      539,
+      540,
+      563,
+      564
+    ],
+    "singleton_gains": [
+      0.006467926781624556,
+      0.01482946751639247,
+      0.00564616871997714,
+      0.018928931560367346
+    ],
+    "joint_gain": 0.12356670526787639,
+    "additive_excess": 0.07769421068951488,
+    "pure_four_way": 0.04033685615286231,
+    "interactions_by_order": {
+      "2": [
+        {
+          "tokens": [
+            539,
+            540
+          ],
+          "effect": 0.002479834947735071
+        },
+        {
+          "tokens": [
+            539,
+            563
+          ],
+          "effect": -0.0027371798641979694
+        },
+        {
+          "tokens": [
+            539,
+            564
+          ],
+          "effect": 0.0011634700931608677
+        },
+        {
+          "tokens": [
+            540,
+            563
+          ],
+          "effect": -0.007479238789528608
+        },
+        {
+          "tokens": [
+            540,
+            564
+          ],
+          "effect": 0.020616105291992426
+        },
+        {
+          "tokens": [
+            563,
+            564
+          ],
+          "effect": -0.0025624088011682034
+        }
+      ],
+      "3": [
+        {
+          "tokens": [
+            539,
+            540,
+            563
+          ],
+          "effect": -0.00150585500523448
+        },
+        {
+          "tokens": [
+            539,
+            540,
+            564
+          ],
+          "effect": 0.002052116673439741
+        },
+        {
+          "tokens": [
+            539,
+            563,
+            564
+          ],
+          "effect": 0.0014217966236174107
+        },
+        {
+          "tokens": [
+            540,
+            563,
+            564
+          ],
+          "effect": 0.02390871336683631
+        }
+      ],
+      "4": [
+        {
+          "tokens": [
+            539,
+            540,
+            563,
+            564
+          ],
+          "effect": 0.04033685615286231
+        }
+      ]
+    },
+    "max_abs_proper_subset_gain": 0.07388773886486888,
+    "low_singletons_high_joint": false,
+    "low_all_proper_high_joint": false,
+    "log_probability_four_way": 0.04890799522399902,
+    "empty_probability": 0.006045084912329912,
+    "full_probability": 0.941737949848175
+  },
+  "conditions": [
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.006045084912329912,
+      "log_probability": -5.1085100173950195,
+      "argmax_token_id": 3869,
+      "entropy": 1.0282295942306519,
+      "seconds": 0.036668308079242706,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14423374848,
+      "visual_offset": 35,
+      "sequence_length": 59,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.012513011693954468,
+      "log_probability": -4.380986213684082,
+      "argmax_token_id": 3869,
+      "entropy": 1.0712265968322754,
+      "seconds": 0.02587627712637186,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422487040,
+      "visual_offset": 35,
+      "sequence_length": 60,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        540
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.02087455242872238,
+      "log_probability": -3.8692245483398438,
+      "argmax_token_id": 3869,
+      "entropy": 1.2427595853805542,
+      "seconds": 0.025926307076588273,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422487040,
+      "visual_offset": 35,
+      "sequence_length": 60,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        563
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.011691253632307053,
+      "log_probability": -4.448914527893066,
+      "argmax_token_id": 3869,
+      "entropy": 1.2170050144195557,
+      "seconds": 0.025941831059753895,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422487040,
+      "visual_offset": 35,
+      "sequence_length": 60,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.024974016472697258,
+      "log_probability": -3.6899192333221436,
+      "argmax_token_id": 3869,
+      "entropy": 1.3389005661010742,
+      "seconds": 0.025968183064833283,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422487040,
+      "visual_offset": 35,
+      "sequence_length": 60,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        540
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.02982231415808201,
+      "log_probability": -3.512498378753662,
+      "argmax_token_id": 3869,
+      "entropy": 1.1910464763641357,
+      "seconds": 0.025943351909518242,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422623232,
+      "visual_offset": 35,
+      "sequence_length": 61,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        563
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.015422000549733639,
+      "log_probability": -4.171960353851318,
+      "argmax_token_id": 3869,
+      "entropy": 1.1683377027511597,
+      "seconds": 0.025914730969816446,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422623232,
+      "visual_offset": 35,
+      "sequence_length": 61,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.03260541334748268,
+      "log_probability": -3.423276901245117,
+      "argmax_token_id": 3869,
+      "entropy": 1.2859745025634766,
+      "seconds": 0.025827693985775113,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422623232,
+      "visual_offset": 35,
+      "sequence_length": 61,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        540,
+        563
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.019041482359170914,
+      "log_probability": -3.9611353874206543,
+      "argmax_token_id": 3869,
+      "entropy": 1.2240824699401855,
+      "seconds": 0.02586801303550601,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422623232,
+      "visual_offset": 35,
+      "sequence_length": 61,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        540,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.06041958928108215,
+      "log_probability": -2.8064420223236084,
+      "argmax_token_id": 3869,
+      "entropy": 1.7873375415802002,
+      "seconds": 0.025926469825208187,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422623232,
+      "visual_offset": 35,
+      "sequence_length": 61,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        563,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.028057776391506195,
+      "log_probability": -3.5734894275665283,
+      "argmax_token_id": 3869,
+      "entropy": 1.5155819654464722,
+      "seconds": 0.025828334968537092,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422623232,
+      "visual_offset": 35,
+      "sequence_length": 61,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        540,
+        563
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.02374620921909809,
+      "log_probability": -3.7403323650360107,
+      "argmax_token_id": 3869,
+      "entropy": 1.195805549621582,
+      "seconds": 0.02584419585764408,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422759424,
+      "visual_offset": 35,
+      "sequence_length": 62,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        540,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.07258293777704239,
+      "log_probability": -2.623025417327881,
+      "argmax_token_id": 3869,
+      "entropy": 1.8334589004516602,
+      "seconds": 0.025852266931906343,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422759424,
+      "visual_offset": 35,
+      "sequence_length": 62,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        563,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.03437379002571106,
+      "log_probability": -3.3704609870910645,
+      "argmax_token_id": 3869,
+      "entropy": 1.5348374843597412,
+      "seconds": 0.025915034115314484,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422759424,
+      "visual_offset": 35,
+      "sequence_length": 62,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        540,
+        563,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.07993282377719879,
+      "log_probability": -2.526568651199341,
+      "argmax_token_id": 3869,
+      "entropy": 2.4232702255249023,
+      "seconds": 0.025944188935682178,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422759424,
+      "visual_offset": 35,
+      "sequence_length": 62,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kept_visual_tokens": [
+        539,
+        540,
+        563,
+        564
+      ],
+      "target_answer": "2nd",
+      "target_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "target_token_id": 29871,
+      "probability": 0.1296117901802063,
+      "log_probability": -2.0432114601135254,
+      "argmax_token_id": 3869,
+      "entropy": 3.076396942138672,
+      "seconds": 0.02582980296574533,
+      "prefix_seconds": 0.00013214396312832832,
+      "peak_allocated_bytes": 14422895616,
+      "visual_offset": 35,
+      "sequence_length": 63,
+      "rendered_prompt": "A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions. USER: <image>\nWhat edition is this book?\nAnswer the question using a single word or phrase. ASSISTANT:"
+    }
+  ]
+}

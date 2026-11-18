@@ -1,0 +1,636 @@
+{
+  "status": "passed",
+  "manifest_sha256": "dfbd727e534e9ff1210d0e7ab6fac67f9a885f99b1a4c9618ee9aa459d148730",
+  "summaries": [
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 0,
+      "profile": "original",
+      "first_score": 0.35,
+      "weighted_score": 0.35,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 0,
+      "profile": "fp16-flash",
+      "first_score": 0.35,
+      "weighted_score": 0.35,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 0,
+      "profile": "fp16-eager",
+      "first_score": 0.35,
+      "weighted_score": 0.35,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 0,
+      "profile": "fp32-eager",
+      "first_score": 0.35,
+      "weighted_score": 0.35,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 24,
+      "profile": "original",
+      "first_score": 0.5599999999999999,
+      "weighted_score": 0.5599999999999999,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 24,
+      "profile": "fp16-flash",
+      "first_score": 0.5599999999999999,
+      "weighted_score": 0.5599999999999999,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 24,
+      "profile": "fp16-eager",
+      "first_score": 0.5599999999999999,
+      "weighted_score": 0.5599999999999999,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "random20",
+      "images": 20,
+      "layer": 24,
+      "profile": "fp32-eager",
+      "first_score": 0.5599999999999999,
+      "weighted_score": 0.5599999999999999,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 20,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 0,
+      "profile": "original",
+      "first_score": 0.04615384615384615,
+      "weighted_score": 0.9461538461538462,
+      "mean_difference": 0.9000000000000001,
+      "improved": 13,
+      "same": 0,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.9000000000000001
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 0,
+      "profile": "fp16-flash",
+      "first_score": 0.04615384615384615,
+      "weighted_score": 0.9461538461538462,
+      "mean_difference": 0.9000000000000001,
+      "improved": 13,
+      "same": 0,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.9000000000000001
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 0,
+      "profile": "fp16-eager",
+      "first_score": 0.04615384615384615,
+      "weighted_score": 0.9461538461538462,
+      "mean_difference": 0.9000000000000001,
+      "improved": 13,
+      "same": 0,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.9000000000000001
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 0,
+      "profile": "fp32-eager",
+      "first_score": 0.12307692307692308,
+      "weighted_score": 0.9461538461538462,
+      "mean_difference": 0.8230769230769232,
+      "improved": 12,
+      "same": 1,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.8230769230769232
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 24,
+      "profile": "original",
+      "first_score": 0.8923076923076922,
+      "weighted_score": 0.8923076923076922,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 13,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 24,
+      "profile": "fp16-flash",
+      "first_score": 0.8923076923076922,
+      "weighted_score": 0.8923076923076922,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 13,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 24,
+      "profile": "fp16-eager",
+      "first_score": 0.8923076923076922,
+      "weighted_score": 0.8923076923076922,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 13,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    },
+    {
+      "scope": "diagnostic13",
+      "images": 13,
+      "layer": 24,
+      "profile": "fp32-eager",
+      "first_score": 0.8923076923076922,
+      "weighted_score": 0.8923076923076922,
+      "mean_difference": 0.0,
+      "improved": 0,
+      "same": 13,
+      "worse": 0,
+      "frozen_original_answers_rank_only_gain": 0.0
+    }
+  ],
+  "contrasts": [
+    {
+      "scope": "random20",
+      "layer": 0,
+      "left": "original",
+      "right": "fp16-flash",
+      "conditions": 160,
+      "max_abs_first_difference": 0.0,
+      "max_abs_weighted_logmass_difference": 0.0,
+      "selected_group_changes": {
+        "first_probability": 0,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "random20",
+      "layer": 0,
+      "left": "fp16-flash",
+      "right": "fp16-eager",
+      "conditions": 160,
+      "max_abs_first_difference": 0.0026332496258134608,
+      "max_abs_weighted_logmass_difference": 0.044801533667540916,
+      "selected_group_changes": {
+        "first_probability": 1,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "random20",
+      "layer": 0,
+      "left": "fp16-eager",
+      "right": "fp32-eager",
+      "conditions": 160,
+      "max_abs_first_difference": 0.025689575473284598,
+      "max_abs_weighted_logmass_difference": 0.5172619066072139,
+      "selected_group_changes": {
+        "first_probability": 0,
+        "variant_log_weighted_mass": 2
+      },
+      "quartet_answer_token_changes": 3,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "random20",
+      "layer": 24,
+      "left": "original",
+      "right": "fp16-flash",
+      "conditions": 160,
+      "max_abs_first_difference": 0.0,
+      "max_abs_weighted_logmass_difference": 0.0,
+      "selected_group_changes": {
+        "first_probability": 0,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "random20",
+      "layer": 24,
+      "left": "fp16-flash",
+      "right": "fp16-eager",
+      "conditions": 160,
+      "max_abs_first_difference": 0.0011108173731392834,
+      "max_abs_weighted_logmass_difference": 0.017283519992014718,
+      "selected_group_changes": {
+        "first_probability": 5,
+        "variant_log_weighted_mass": 4
+      },
+      "quartet_answer_token_changes": 1,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "random20",
+      "layer": 24,
+      "left": "fp16-eager",
+      "right": "fp32-eager",
+      "conditions": 160,
+      "max_abs_first_difference": 0.002369638704505156,
+      "max_abs_weighted_logmass_difference": 0.035817159127924825,
+      "selected_group_changes": {
+        "first_probability": 5,
+        "variant_log_weighted_mass": 1
+      },
+      "quartet_answer_token_changes": 12,
+      "quartet_score_changes": 1
+    },
+    {
+      "scope": "diagnostic13",
+      "layer": 0,
+      "left": "original",
+      "right": "fp16-flash",
+      "conditions": 104,
+      "max_abs_first_difference": 0.0,
+      "max_abs_weighted_logmass_difference": 0.0,
+      "selected_group_changes": {
+        "first_probability": 0,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "diagnostic13",
+      "layer": 0,
+      "left": "fp16-flash",
+      "right": "fp16-eager",
+      "conditions": 104,
+      "max_abs_first_difference": 0.002247200648744674,
+      "max_abs_weighted_logmass_difference": 0.03302531485330018,
+      "selected_group_changes": {
+        "first_probability": 0,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 1,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "diagnostic13",
+      "layer": 0,
+      "left": "fp16-eager",
+      "right": "fp32-eager",
+      "conditions": 104,
+      "max_abs_first_difference": 0.009556192784178186,
+      "max_abs_weighted_logmass_difference": 0.6295126015251324,
+      "selected_group_changes": {
+        "first_probability": 1,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 3,
+      "quartet_score_changes": 1
+    },
+    {
+      "scope": "diagnostic13",
+      "layer": 24,
+      "left": "original",
+      "right": "fp16-flash",
+      "conditions": 104,
+      "max_abs_first_difference": 0.0,
+      "max_abs_weighted_logmass_difference": 0.0,
+      "selected_group_changes": {
+        "first_probability": 0,
+        "variant_log_weighted_mass": 0
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "diagnostic13",
+      "layer": 24,
+      "left": "fp16-flash",
+      "right": "fp16-eager",
+      "conditions": 104,
+      "max_abs_first_difference": 0.00024235787928861274,
+      "max_abs_weighted_logmass_difference": 0.01423025668140876,
+      "selected_group_changes": {
+        "first_probability": 3,
+        "variant_log_weighted_mass": 8
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    },
+    {
+      "scope": "diagnostic13",
+      "layer": 24,
+      "left": "fp16-eager",
+      "right": "fp32-eager",
+      "conditions": 104,
+      "max_abs_first_difference": 0.00011899238064483342,
+      "max_abs_weighted_logmass_difference": 0.020231897013636813,
+      "selected_group_changes": {
+        "first_probability": 3,
+        "variant_log_weighted_mass": 5
+      },
+      "quartet_answer_token_changes": 0,
+      "quartet_score_changes": 0
+    }
+  ],
+  "configs": {
+    "fp16-flash": {
+      "mode": "calibration",
+      "dtype": "fp16",
+      "backend": "flash_attention_2",
+      "models": {
+        "liuhaotian/llava-v1.5-7b": {
+          "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+          "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+        },
+        "openai/clip-vit-large-patch14-336": {
+          "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+          "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+        }
+      },
+      "manifest_sha256": "dfbd727e534e9ff1210d0e7ab6fac67f9a885f99b1a4c9618ee9aa459d148730",
+      "pbs_job": "539989.hpc3-head1.unitn.it",
+      "host": "hpc3-g05-n01.unitn.it",
+      "gpu": "NVIDIA H100 NVL",
+      "cuda": "12.1",
+      "versions": {
+        "torch": "2.1.2",
+        "transformers": "4.37.2",
+        "flash-attn": "2.5.9.post1"
+      },
+      "load_seconds": 3.367612182162702,
+      "ocr": true,
+      "quantization": false,
+      "layers": [
+        0,
+        24
+      ],
+      "variants": true,
+      "variant_scope": "Empty, full and six complete quartets; numerical check only",
+      "question_ids": [
+        37951,
+        37939,
+        38367,
+        37953,
+        34918,
+        35158,
+        35715,
+        35508,
+        37607,
+        34781,
+        35044,
+        35890,
+        38902,
+        39322,
+        39283,
+        38506,
+        34890,
+        36805,
+        37009,
+        39400,
+        38308,
+        35949,
+        35081,
+        38401,
+        34821,
+        35809,
+        37906,
+        37158,
+        36712,
+        35858,
+        37716,
+        38095,
+        39279
+      ],
+      "max_new_tokens": 128,
+      "primary": "Official first target token",
+      "appendix12_exact_replication": false,
+      "free_running_metric": "Reference-token probability along generated prefix, averaged only over covered reference positions; coverage reported. Not claimed as exact Appendix 12 replication.",
+      "teacher_forcing": "Prompt + reference[:-1], causal intervention at boundary; no unpruned answer-prefix cache; EOS excluded from likelihood",
+      "tolerances": {
+        "max_abs_logit": 0.0625,
+        "max_abs_target_probability": 0.002
+      },
+      "numerical_policy": "FP16 cache-vs-parallel probability differences are recorded as sensitivity diagnostics, not required <=0.002; logit bound retained. FP32 cache-vs-parallel requires both strict bounds. Primary uses prompt-prefill logits, not parallel teacher first position."
+    },
+    "fp16-eager": {
+      "mode": "calibration",
+      "dtype": "fp16",
+      "backend": "eager",
+      "models": {
+        "liuhaotian/llava-v1.5-7b": {
+          "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+          "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+        },
+        "openai/clip-vit-large-patch14-336": {
+          "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+          "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+        }
+      },
+      "manifest_sha256": "dfbd727e534e9ff1210d0e7ab6fac67f9a885f99b1a4c9618ee9aa459d148730",
+      "pbs_job": "539989.hpc3-head1.unitn.it",
+      "host": "hpc3-g05-n01.unitn.it",
+      "gpu": "NVIDIA H100 NVL",
+      "cuda": "12.1",
+      "versions": {
+        "torch": "2.1.2",
+        "transformers": "4.37.2",
+        "flash-attn": "2.5.9.post1"
+      },
+      "load_seconds": 2.6746650971472263,
+      "ocr": true,
+      "quantization": false,
+      "layers": [
+        0,
+        24
+      ],
+      "variants": true,
+      "variant_scope": "Empty, full and six complete quartets; numerical check only",
+      "question_ids": [
+        37951,
+        37939,
+        38367,
+        37953,
+        34918,
+        35158,
+        35715,
+        35508,
+        37607,
+        34781,
+        35044,
+        35890,
+        38902,
+        39322,
+        39283,
+        38506,
+        34890,
+        36805,
+        37009,
+        39400,
+        38308,
+        35949,
+        35081,
+        38401,
+        34821,
+        35809,
+        37906,
+        37158,
+        36712,
+        35858,
+        37716,
+        38095,
+        39279
+      ],
+      "max_new_tokens": 128,
+      "primary": "Official first target token",
+      "appendix12_exact_replication": false,
+      "free_running_metric": "Reference-token probability along generated prefix, averaged only over covered reference positions; coverage reported. Not claimed as exact Appendix 12 replication.",
+      "teacher_forcing": "Prompt + reference[:-1], causal intervention at boundary; no unpruned answer-prefix cache; EOS excluded from likelihood",
+      "tolerances": {
+        "max_abs_logit": 0.0625,
+        "max_abs_target_probability": 0.002
+      },
+      "numerical_policy": "FP16 cache-vs-parallel probability differences are recorded as sensitivity diagnostics, not required <=0.002; logit bound retained. FP32 cache-vs-parallel requires both strict bounds. Primary uses prompt-prefill logits, not parallel teacher first position."
+    },
+    "fp32-eager": {
+      "mode": "calibration",
+      "dtype": "fp32",
+      "backend": "eager",
+      "models": {
+        "liuhaotian/llava-v1.5-7b": {
+          "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+          "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+        },
+        "openai/clip-vit-large-patch14-336": {
+          "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+          "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+        }
+      },
+      "manifest_sha256": "dfbd727e534e9ff1210d0e7ab6fac67f9a885f99b1a4c9618ee9aa459d148730",
+      "pbs_job": "539989.hpc3-head1.unitn.it",
+      "host": "hpc3-g05-n01.unitn.it",
+      "gpu": "NVIDIA H100 NVL",
+      "cuda": "12.1",
+      "versions": {
+        "torch": "2.1.2",
+        "transformers": "4.37.2",
+        "flash-attn": "2.5.9.post1"
+      },
+      "load_seconds": 2.6814043885096908,
+      "ocr": true,
+      "quantization": false,
+      "layers": [
+        0,
+        24
+      ],
+      "variants": true,
+      "variant_scope": "Empty, full and six complete quartets; numerical check only",
+      "question_ids": [
+        37951,
+        37939,
+        38367,
+        37953,
+        34918,
+        35158,
+        35715,
+        35508,
+        37607,
+        34781,
+        35044,
+        35890,
+        38902,
+        39322,
+        39283,
+        38506,
+        34890,
+        36805,
+        37009,
+        39400,
+        38308,
+        35949,
+        35081,
+        38401,
+        34821,
+        35809,
+        37906,
+        37158,
+        36712,
+        35858,
+        37716,
+        38095,
+        39279
+      ],
+      "max_new_tokens": 128,
+      "primary": "Official first target token",
+      "appendix12_exact_replication": false,
+      "free_running_metric": "Reference-token probability along generated prefix, averaged only over covered reference positions; coverage reported. Not claimed as exact Appendix 12 replication.",
+      "teacher_forcing": "Prompt + reference[:-1], causal intervention at boundary; no unpruned answer-prefix cache; EOS excluded from likelihood",
+      "tolerances": {
+        "max_abs_logit": 0.001,
+        "max_abs_target_probability": 2e-05
+      },
+      "numerical_policy": "FP16 cache-vs-parallel probability differences are recorded as sensitivity diagnostics, not required <=0.002; logit bound retained. FP32 cache-vs-parallel requires both strict bounds. Primary uses prompt-prefill logits, not parallel teacher first position."
+    }
+  },
+  "note": "Post-confirmation numerical check. Random20 selected by IDs alone; diagnostic13 selected from known score improvements and reported separately. No pooled estimate, no new 200-image confirmatory claim. FP32 casts already loaded weights. Rank-only evaluation fixes original decoded scores; regenerated evaluation changes both ranks and decoding."
+}

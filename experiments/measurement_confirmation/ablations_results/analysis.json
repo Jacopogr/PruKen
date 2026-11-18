@@ -1,0 +1,912 @@
+{
+  "note": "Post-run exploratory within-image metric ablations on the same 200 confirmation images; pointwise intervals, no independent confirmation or causal attribution. All likelihood variants are annotation-derived; EOS and no-EOS controls share the saved EOS forward pass.",
+  "summaries": [
+    {
+      "layer": 0,
+      "metric": "first_probability",
+      "mean_score": 0.41100000000000003,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "canonical_mean_no_eos",
+      "mean_score": 0.4395,
+      "gain_over_first": 0.0285,
+      "ci95": [
+        0.007,
+        0.055
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "canonical_sum_no_eos",
+      "mean_score": 0.4395,
+      "gain_over_first": 0.0285,
+      "ci95": [
+        0.007,
+        0.055
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "canonical_eos",
+      "mean_score": 0.4495,
+      "gain_over_first": 0.0385,
+      "ci95": [
+        0.013500000000000002,
+        0.0685
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "canonical_case_eos",
+      "mean_score": 0.46799999999999997,
+      "gain_over_first": 0.057,
+      "ci95": [
+        0.027000000000000003,
+        0.09050000000000001
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "normalized_aliases_eos",
+      "mean_score": 0.439,
+      "gain_over_first": 0.027999999999999997,
+      "ci95": [
+        0.0014999999999999996,
+        0.057999999999999996
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "normalized_aliases_case_eos",
+      "mean_score": 0.45899999999999996,
+      "gain_over_first": 0.048,
+      "ci95": [
+        0.015000000000000003,
+        0.08399999999999999
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "all_variants_eos",
+      "mean_score": 0.45899999999999996,
+      "gain_over_first": 0.048,
+      "ci95": [
+        0.015000000000000003,
+        0.08399999999999999
+      ]
+    },
+    {
+      "layer": 0,
+      "metric": "all_variants_weighted_eos",
+      "mean_score": 0.46950000000000003,
+      "gain_over_first": 0.058499999999999996,
+      "ci95": [
+        0.028500000000000004,
+        0.092
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "first_probability",
+      "mean_score": 0.534,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "canonical_mean_no_eos",
+      "mean_score": 0.539,
+      "gain_over_first": 0.005,
+      "ci95": [
+        0.0,
+        0.013999999999999999
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "canonical_sum_no_eos",
+      "mean_score": 0.539,
+      "gain_over_first": 0.005,
+      "ci95": [
+        0.0,
+        0.013999999999999999
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "canonical_eos",
+      "mean_score": 0.539,
+      "gain_over_first": 0.005,
+      "ci95": [
+        0.0,
+        0.013999999999999999
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "canonical_case_eos",
+      "mean_score": 0.5425,
+      "gain_over_first": 0.0085,
+      "ci95": [
+        0.0,
+        0.022
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "normalized_aliases_eos",
+      "mean_score": 0.5429999999999999,
+      "gain_over_first": 0.009000000000000001,
+      "ci95": [
+        -0.0004999999999999999,
+        0.0225
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "normalized_aliases_case_eos",
+      "mean_score": 0.5529999999999999,
+      "gain_over_first": 0.019000000000000003,
+      "ci95": [
+        0.0035000000000000005,
+        0.03901249999999982
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "all_variants_eos",
+      "mean_score": 0.5529999999999999,
+      "gain_over_first": 0.019000000000000003,
+      "ci95": [
+        0.0035000000000000005,
+        0.03901249999999982
+      ]
+    },
+    {
+      "layer": 8,
+      "metric": "all_variants_weighted_eos",
+      "mean_score": 0.555,
+      "gain_over_first": 0.021,
+      "ci95": [
+        0.005,
+        0.041
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "first_probability",
+      "mean_score": 0.5690000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "canonical_mean_no_eos",
+      "mean_score": 0.5775,
+      "gain_over_first": 0.0085,
+      "ci95": [
+        0.0,
+        0.022
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "canonical_sum_no_eos",
+      "mean_score": 0.5775,
+      "gain_over_first": 0.0085,
+      "ci95": [
+        0.0,
+        0.022
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "canonical_eos",
+      "mean_score": 0.581,
+      "gain_over_first": 0.012,
+      "ci95": [
+        0.0,
+        0.027499999999999997
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "canonical_case_eos",
+      "mean_score": 0.585,
+      "gain_over_first": 0.016,
+      "ci95": [
+        -0.0004999999999999996,
+        0.035500000000000004
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "normalized_aliases_eos",
+      "mean_score": 0.5770000000000001,
+      "gain_over_first": 0.008,
+      "ci95": [
+        0.0,
+        0.020999999999999998
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "normalized_aliases_case_eos",
+      "mean_score": 0.5875,
+      "gain_over_first": 0.018500000000000003,
+      "ci95": [
+        0.004,
+        0.037000000000000005
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "all_variants_eos",
+      "mean_score": 0.5875,
+      "gain_over_first": 0.018500000000000003,
+      "ci95": [
+        0.004,
+        0.037000000000000005
+      ]
+    },
+    {
+      "layer": 16,
+      "metric": "all_variants_weighted_eos",
+      "mean_score": 0.5875,
+      "gain_over_first": 0.018500000000000003,
+      "ci95": [
+        0.004,
+        0.037000000000000005
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "first_probability",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "canonical_mean_no_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "canonical_sum_no_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "canonical_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "canonical_case_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "normalized_aliases_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "normalized_aliases_case_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "all_variants_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 24,
+      "metric": "all_variants_weighted_eos",
+      "mean_score": 0.6335000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "first_probability",
+      "mean_score": 0.6255000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "canonical_mean_no_eos",
+      "mean_score": 0.6255000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "canonical_sum_no_eos",
+      "mean_score": 0.6255000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "canonical_eos",
+      "mean_score": 0.629,
+      "gain_over_first": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "canonical_case_eos",
+      "mean_score": 0.629,
+      "gain_over_first": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "normalized_aliases_eos",
+      "mean_score": 0.6255000000000001,
+      "gain_over_first": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "normalized_aliases_case_eos",
+      "mean_score": 0.629,
+      "gain_over_first": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "all_variants_eos",
+      "mean_score": 0.629,
+      "gain_over_first": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ]
+    },
+    {
+      "layer": 28,
+      "metric": "all_variants_weighted_eos",
+      "mean_score": 0.629,
+      "gain_over_first": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ]
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "layer": 0,
+      "left": "canonical_sum_no_eos",
+      "right": "canonical_eos",
+      "meaning": "EOS termination",
+      "gain": 0.01,
+      "ci95": [
+        0.0,
+        0.025
+      ],
+      "improved": 2,
+      "worse": 0
+    },
+    {
+      "layer": 0,
+      "left": "canonical_eos",
+      "right": "canonical_case_eos",
+      "meaning": "Capitalization of canonical reference",
+      "gain": 0.018500000000000003,
+      "ci95": [
+        0.0035,
+        0.0385
+      ],
+      "improved": 5,
+      "worse": 0
+    },
+    {
+      "layer": 0,
+      "left": "canonical_eos",
+      "right": "normalized_aliases_eos",
+      "meaning": "Normalized annotation aliases",
+      "gain": -0.010499999999999999,
+      "ci95": [
+        -0.028499999999999998,
+        0.003
+      ],
+      "improved": 2,
+      "worse": 3
+    },
+    {
+      "layer": 0,
+      "left": "normalized_aliases_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Capitalization with aliases",
+      "gain": 0.02,
+      "ci95": [
+        -0.001999999999999999,
+        0.0465
+      ],
+      "improved": 6,
+      "worse": 2
+    },
+    {
+      "layer": 0,
+      "left": "canonical_case_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Aliases with capitalization",
+      "gain": -0.009,
+      "ci95": [
+        -0.022999999999999996,
+        0.0015
+      ],
+      "improved": 1,
+      "worse": 3
+    },
+    {
+      "layer": 0,
+      "left": "normalized_aliases_case_eos",
+      "right": "all_variants_eos",
+      "meaning": "Additional original annotation spellings",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 0,
+      "left": "all_variants_eos",
+      "right": "all_variants_weighted_eos",
+      "meaning": "Official score weights",
+      "gain": 0.010499999999999999,
+      "ci95": [
+        0.0,
+        0.024499999999999997
+      ],
+      "improved": 3,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "left": "canonical_sum_no_eos",
+      "right": "canonical_eos",
+      "meaning": "EOS termination",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "left": "canonical_eos",
+      "right": "canonical_case_eos",
+      "meaning": "Capitalization of canonical reference",
+      "gain": 0.0034999999999999996,
+      "ci95": [
+        -0.0045,
+        0.015
+      ],
+      "improved": 1,
+      "worse": 1
+    },
+    {
+      "layer": 8,
+      "left": "canonical_eos",
+      "right": "normalized_aliases_eos",
+      "meaning": "Normalized annotation aliases",
+      "gain": 0.004000000000000001,
+      "ci95": [
+        -0.009499999999999998,
+        0.01851249999999982
+      ],
+      "improved": 3,
+      "worse": 3
+    },
+    {
+      "layer": 8,
+      "left": "normalized_aliases_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Capitalization with aliases",
+      "gain": 0.01,
+      "ci95": [
+        0.0,
+        0.025
+      ],
+      "improved": 2,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "left": "canonical_case_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Aliases with capitalization",
+      "gain": 0.0105,
+      "ci95": [
+        -0.004499999999999999,
+        0.0285
+      ],
+      "improved": 4,
+      "worse": 2
+    },
+    {
+      "layer": 8,
+      "left": "normalized_aliases_case_eos",
+      "right": "all_variants_eos",
+      "meaning": "Additional original annotation spellings",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "left": "all_variants_eos",
+      "right": "all_variants_weighted_eos",
+      "meaning": "Official score weights",
+      "gain": 0.002,
+      "ci95": [
+        0.0,
+        0.0055
+      ],
+      "improved": 2,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "left": "canonical_sum_no_eos",
+      "right": "canonical_eos",
+      "meaning": "EOS termination",
+      "gain": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ],
+      "improved": 1,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "left": "canonical_eos",
+      "right": "canonical_case_eos",
+      "meaning": "Capitalization of canonical reference",
+      "gain": 0.004,
+      "ci95": [
+        -0.006999999999999999,
+        0.017
+      ],
+      "improved": 2,
+      "worse": 1
+    },
+    {
+      "layer": 16,
+      "left": "canonical_eos",
+      "right": "normalized_aliases_eos",
+      "meaning": "Normalized annotation aliases",
+      "gain": -0.004,
+      "ci95": [
+        -0.017499999999999998,
+        0.006
+      ],
+      "improved": 1,
+      "worse": 2
+    },
+    {
+      "layer": 16,
+      "left": "normalized_aliases_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Capitalization with aliases",
+      "gain": 0.0105,
+      "ci95": [
+        0.0,
+        0.025
+      ],
+      "improved": 3,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "left": "canonical_case_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Aliases with capitalization",
+      "gain": 0.0025,
+      "ci95": [
+        -0.007499999999999999,
+        0.014499999999999999
+      ],
+      "improved": 2,
+      "worse": 1
+    },
+    {
+      "layer": 16,
+      "left": "normalized_aliases_case_eos",
+      "right": "all_variants_eos",
+      "meaning": "Additional original annotation spellings",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "left": "all_variants_eos",
+      "right": "all_variants_weighted_eos",
+      "meaning": "Official score weights",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "canonical_sum_no_eos",
+      "right": "canonical_eos",
+      "meaning": "EOS termination",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "canonical_eos",
+      "right": "canonical_case_eos",
+      "meaning": "Capitalization of canonical reference",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "canonical_eos",
+      "right": "normalized_aliases_eos",
+      "meaning": "Normalized annotation aliases",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "normalized_aliases_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Capitalization with aliases",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "canonical_case_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Aliases with capitalization",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "normalized_aliases_case_eos",
+      "right": "all_variants_eos",
+      "meaning": "Additional original annotation spellings",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "left": "all_variants_eos",
+      "right": "all_variants_weighted_eos",
+      "meaning": "Official score weights",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "left": "canonical_sum_no_eos",
+      "right": "canonical_eos",
+      "meaning": "EOS termination",
+      "gain": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ],
+      "improved": 1,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "left": "canonical_eos",
+      "right": "canonical_case_eos",
+      "meaning": "Capitalization of canonical reference",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "left": "canonical_eos",
+      "right": "normalized_aliases_eos",
+      "meaning": "Normalized annotation aliases",
+      "gain": -0.0034999999999999996,
+      "ci95": [
+        -0.010499999999999999,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 1
+    },
+    {
+      "layer": 28,
+      "left": "normalized_aliases_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Capitalization with aliases",
+      "gain": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ],
+      "improved": 1,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "left": "canonical_case_eos",
+      "right": "normalized_aliases_case_eos",
+      "meaning": "Aliases with capitalization",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "left": "normalized_aliases_case_eos",
+      "right": "all_variants_eos",
+      "meaning": "Additional original annotation spellings",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "left": "all_variants_eos",
+      "right": "all_variants_weighted_eos",
+      "meaning": "Official score weights",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    }
+  ]
+}

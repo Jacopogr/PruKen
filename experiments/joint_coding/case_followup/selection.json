@@ -1,0 +1,104 @@
+{
+  "images": [
+    35890,
+    36413,
+    37906,
+    37951
+  ],
+  "original_flags": [
+    {
+      "question_id": 35890,
+      "kind": "uniform",
+      "repeat": 0,
+      "tokens": [
+        123,
+        391,
+        549,
+        573
+      ]
+    },
+    {
+      "question_id": 35890,
+      "kind": "question_top",
+      "repeat": 0,
+      "tokens": [
+        5,
+        161,
+        526,
+        575
+      ]
+    },
+    {
+      "question_id": 36413,
+      "kind": "diverse",
+      "repeat": 1,
+      "tokens": [
+        91,
+        246,
+        249,
+        340
+      ]
+    },
+    {
+      "question_id": 37951,
+      "kind": "question_top",
+      "repeat": 0,
+      "tokens": [
+        2,
+        13,
+        38,
+        559
+      ]
+    },
+    {
+      "question_id": 37951,
+      "kind": "question_top",
+      "repeat": 1,
+      "tokens": [
+        10,
+        460,
+        499,
+        575
+      ]
+    },
+    {
+      "question_id": 37906,
+      "kind": "diverse",
+      "repeat": 0,
+      "tokens": [
+        23,
+        65,
+        252,
+        496
+      ]
+    },
+    {
+      "question_id": 37906,
+      "kind": "question_top",
+      "repeat": 0,
+      "tokens": [
+        24,
+        380,
+        496,
+        541
+      ]
+    },
+    {
+      "question_id": 37906,
+      "kind": "question_top",
+      "repeat": 1,
+      "tokens": [
+        50,
+        462,
+        525,
+        575
+      ]
+    }
+  ],
+  "source_manifest_sha256": "ac7aae5efccc44adfca9b94ca109df29ec0fd63ba9950deeae375b6b168bc27c",
+  "source_events_sha256": "68bb4eca92016d064a133cab6c07473f4ca388de521d119a4d8f23f0a802a8a9",
+  "outcome_selected": true,
+  "selection": "All original decoded-complementarity images; all six quartet controls and coalitions retained; no exclusion by new precision outcomes",
+  "conditions_per_profile": 351,
+  "variant_passes_per_profile": 1414
+}

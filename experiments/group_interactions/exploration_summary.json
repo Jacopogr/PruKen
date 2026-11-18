@@ -1,0 +1,643 @@
+{
+  "pbs_job": "530826.hpc3-head1.unitn.it",
+  "exit_status": 0,
+  "host": "hpc3-g05-n02/0*4",
+  "start": "Sun Nov 15 17:25:24 2026",
+  "end": "Sun Nov 15 17:56:54 2026",
+  "walltime": "00:31:28",
+  "summary": {
+    "mode": "explore",
+    "ocr": false,
+    "group_size": 4,
+    "rows": [
+      {
+        "layer": 0,
+        "kind": "local_2x2",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.005163959016526766,
+        "mean_joint_gain": 0.012514131968926652,
+        "mean_abs_additive_excess": 0.008037507856955568,
+        "mean_abs_four_way": 0.0028508200586171316,
+        "mean_four_way_over_images": -0.0012295288744731024,
+        "max_positive_four_way": 0.1663438081741333,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 0.0020093399382123617,
+          "3": 0.0018414022296352206,
+          "4": 0.0028508200586171316
+        }
+      },
+      {
+        "layer": 0,
+        "kind": "separated",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.006328950189325523,
+        "mean_joint_gain": 0.018804145269630333,
+        "mean_abs_additive_excess": 0.0034203421627584524,
+        "mean_abs_four_way": 0.0008488016536957459,
+        "mean_four_way_over_images": 5.735946372249772e-07,
+        "max_positive_four_way": 0.0194186270236969,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 0.0011091615850966452,
+          "3": 0.0007014478520505839,
+          "4": 0.0008488016536957459
+        }
+      },
+      {
+        "layer": 8,
+        "kind": "local_2x2",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.001392122350051048,
+        "mean_joint_gain": 0.00010562994940555018,
+        "mean_abs_additive_excess": 0.002122943403702034,
+        "mean_abs_four_way": 0.0004101798379100059,
+        "mean_four_way_over_images": -9.851216554148161e-05,
+        "max_positive_four_way": 0.008281409740447998,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 0.0006512310468165083,
+          "3": 0.00047482155357861556,
+          "4": 0.0004101798379100059
+        }
+      },
+      {
+        "layer": 8,
+        "kind": "separated",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.0012984900328175928,
+        "mean_joint_gain": 0.0003357441871277574,
+        "mean_abs_additive_excess": 0.0007093505385810982,
+        "mean_abs_four_way": 0.00032037488266041194,
+        "mean_four_way_over_images": -2.707576777965144e-05,
+        "max_positive_four_way": 0.009423106908798218,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 0.0002555188827018683,
+          "3": 0.00023349145253230533,
+          "4": 0.00032037488266041194
+        }
+      },
+      {
+        "layer": 16,
+        "kind": "local_2x2",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.0003154563543705408,
+        "mean_joint_gain": -0.00032302508112787157,
+        "mean_abs_additive_excess": 0.00029670903403794,
+        "mean_abs_four_way": 0.00014907580118285392,
+        "mean_four_way_over_images": 8.157604958383904e-06,
+        "max_positive_four_way": 0.008019864559173584,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 0.00012276373751076182,
+          "3": 0.00012482373845121923,
+          "4": 0.00014907580118285392
+        }
+      },
+      {
+        "layer": 16,
+        "kind": "separated",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.00013229179656600826,
+        "mean_joint_gain": 1.1560651749899827e-05,
+        "mean_abs_additive_excess": 0.00013218808738887304,
+        "mean_abs_four_way": 0.00012821142748526215,
+        "mean_four_way_over_images": 1.017584030656631e-05,
+        "max_positive_four_way": 0.008892476558685303,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 6.115403647021563e-05,
+          "3": 8.689198738304918e-05,
+          "4": 0.00012821142748526215
+        }
+      },
+      {
+        "layer": 24,
+        "kind": "local_2x2",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 0.00012929060977866984,
+        "mean_joint_gain": -0.0002830795252263554,
+        "mean_abs_additive_excess": 0.00018461629119844561,
+        "mean_abs_four_way": 0.0001285170394573838,
+        "mean_four_way_over_images": 2.3046059414126057e-05,
+        "max_positive_four_way": 0.007752478122711182,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 7.331748817049065e-05,
+          "3": 8.78008207020715e-05,
+          "4": 0.0001285170394573838
+        }
+      },
+      {
+        "layer": 24,
+        "kind": "separated",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 6.243531212461512e-05,
+        "mean_joint_gain": -7.718132722883755e-05,
+        "mean_abs_additive_excess": 0.00012217786782348008,
+        "mean_abs_four_way": 0.00011110051762423325,
+        "mean_four_way_over_images": 4.355172150530043e-06,
+        "max_positive_four_way": 0.010369300842285156,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 5.816162023474869e-05,
+          "3": 8.254397236750666e-05,
+          "4": 0.00011110051762423325
+        }
+      },
+      {
+        "layer": 28,
+        "kind": "local_2x2",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 7.50680484929781e-05,
+        "mean_joint_gain": -0.000151808626481953,
+        "mean_abs_additive_excess": 0.00012642814388503647,
+        "mean_abs_four_way": 9.792346729130659e-05,
+        "mean_four_way_over_images": -1.2368706576839441e-05,
+        "max_positive_four_way": 0.003254115581512451,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 5.305692003301277e-05,
+          "3": 7.153476726198523e-05,
+          "4": 9.792346729130659e-05
+        }
+      },
+      {
+        "layer": 28,
+        "kind": "separated",
+        "groups": 800,
+        "questions": 200,
+        "images": 199,
+        "mean_abs_singleton_gain": 3.839322886358793e-05,
+        "mean_joint_gain": -1.496579465338585e-05,
+        "mean_abs_additive_excess": 9.236421331877166e-05,
+        "mean_abs_four_way": 9.734971037360561e-05,
+        "mean_four_way_over_images": -1.2107371012346227e-06,
+        "max_positive_four_way": 0.004262149333953857,
+        "low_singletons_high_joint": 0,
+        "low_all_proper_high_joint": 0,
+        "mean_abs_interaction_by_order": {
+          "2": 4.443433720493016e-05,
+          "3": 6.67830806205787e-05,
+          "4": 9.734971037360561e-05
+        }
+      }
+    ],
+    "conditions": 122000,
+    "measured_suffix_seconds": 1720.5712810812984,
+    "max_validation_logit_error": 0.0,
+    "max_validation_probability_error": 0.0,
+    "caveat": "No OCR supplied in prompt; text states still carry earlier image evidence. Conditional probability-scale functional interactions, not Shannon/PID synergy. Candidates/thresholds fixed, no significance claim. All subset orders measured within the same quartets/prompt; comparison to earlier OCR pairs alone is confounded by changed groups and prompt."
+  },
+  "by_depth": [
+    {
+      "layer": 0,
+      "groups": 1600,
+      "mean_abs_four_way_pp": 0.1849810856156439,
+      "max_four_way_pp": 16.63438081741333,
+      "low_singleton_groups": 1371,
+      "max_joint_gain_low_pp": 2.6778995990753174,
+      "events": 0,
+      "strict_events": 0
+    },
+    {
+      "layer": 8,
+      "groups": 1600,
+      "mean_abs_four_way_pp": 0.03652773602852089,
+      "max_four_way_pp": 0.9423106908798218,
+      "low_singleton_groups": 1480,
+      "max_joint_gain_low_pp": 1.468956470489502,
+      "events": 0,
+      "strict_events": 0
+    },
+    {
+      "layer": 16,
+      "groups": 1600,
+      "mean_abs_four_way_pp": 0.013864361433405805,
+      "max_four_way_pp": 0.8892476558685303,
+      "low_singleton_groups": 1586,
+      "max_joint_gain_low_pp": 0.9403228759765625,
+      "events": 0,
+      "strict_events": 0
+    },
+    {
+      "layer": 24,
+      "groups": 1600,
+      "mean_abs_four_way_pp": 0.011980877854080852,
+      "max_four_way_pp": 1.0369300842285156,
+      "low_singleton_groups": 1596,
+      "max_joint_gain_low_pp": 0.31531236600130796,
+      "events": 0,
+      "strict_events": 0
+    },
+    {
+      "layer": 28,
+      "groups": 1600,
+      "mean_abs_four_way_pp": 0.00976365888324561,
+      "max_four_way_pp": 0.42621493339538574,
+      "low_singleton_groups": 1598,
+      "max_joint_gain_low_pp": 0.3304659854620695,
+      "events": 0,
+      "strict_events": 0
+    }
+  ],
+  "audit": {
+    "status": "passed",
+    "ocr": false,
+    "questions": 200,
+    "conditions": 122000,
+    "groups": 8000,
+    "note": "Complete subsets, no-OCR prompts, frozen manifest, targets, positions, probabilities and exact interaction reconstruction verified. No GPU recomputation."
+  },
+  "selected_top_four_way_cases": [
+    {
+      "question_id": 37927,
+      "image_id": "d0e4f6fd93c5b282",
+      "layer": 0,
+      "kind": "local_2x2",
+      "tokens": [
+        507,
+        508,
+        531,
+        532
+      ],
+      "singleton_gains": [
+        0.20367521047592163,
+        0.16269293427467346,
+        0.30276891589164734,
+        0.31261685490608215
+      ],
+      "joint_gain": 0.5440661013126373,
+      "additive_excess": -0.43768781423568726,
+      "pure_four_way": 0.1663438081741333,
+      "interactions_by_order": {
+        "2": [
+          {
+            "tokens": [
+              507,
+              508
+            ],
+            "effect": -0.02351069450378418
+          },
+          {
+            "tokens": [
+              507,
+              531
+            ],
+            "effect": -0.11336159706115723
+          },
+          {
+            "tokens": [
+              507,
+              532
+            ],
+            "effect": -0.12582916021347046
+          },
+          {
+            "tokens": [
+              508,
+              531
+            ],
+            "effect": -0.07738098502159119
+          },
+          {
+            "tokens": [
+              508,
+              532
+            ],
+            "effect": -0.08916321396827698
+          },
+          {
+            "tokens": [
+              531,
+              532
+            ],
+            "effect": -0.21374991536140442
+          }
+        ],
+        "3": [
+          {
+            "tokens": [
+              507,
+              508,
+              531
+            ],
+            "effect": -0.041448891162872314
+          },
+          {
+            "tokens": [
+              507,
+              508,
+              532
+            ],
+            "effect": -0.030934691429138184
+          },
+          {
+            "tokens": [
+              507,
+              531,
+              532
+            ],
+            "effect": 0.07941150665283203
+          },
+          {
+            "tokens": [
+              508,
+              531,
+              532
+            ],
+            "effect": 0.03193601965904236
+          }
+        ],
+        "4": [
+          {
+            "tokens": [
+              507,
+              508,
+              531,
+              532
+            ],
+            "effect": 0.1663438081741333
+          }
+        ]
+      },
+      "max_abs_proper_subset_gain": 0.44553181529045105,
+      "low_singletons_high_joint": false,
+      "low_all_proper_high_joint": false,
+      "log_probability_four_way": 0.055287376046180725,
+      "empty_probability": 0.2386067807674408,
+      "full_probability": 0.9982187151908875
+    },
+    {
+      "question_id": 36012,
+      "image_id": "40075f98e66f4370",
+      "layer": 0,
+      "kind": "local_2x2",
+      "tokens": [
+        513,
+        514,
+        537,
+        538
+      ],
+      "singleton_gains": [
+        0.04822427034378052,
+        0.05819815397262573,
+        0.11464947462081909,
+        0.0944739580154419
+      ],
+      "joint_gain": 0.23622769117355347,
+      "additive_excess": -0.07931816577911377,
+      "pure_four_way": 0.04831850528717041,
+      "interactions_by_order": {
+        "2": [
+          {
+            "tokens": [
+              513,
+              514
+            ],
+            "effect": 0.007298529148101807
+          },
+          {
+            "tokens": [
+              513,
+              537
+            ],
+            "effect": 0.01321178674697876
+          },
+          {
+            "tokens": [
+              513,
+              538
+            ],
+            "effect": 0.0188906192779541
+          },
+          {
+            "tokens": [
+              514,
+              537
+            ],
+            "effect": 0.010621368885040283
+          },
+          {
+            "tokens": [
+              514,
+              538
+            ],
+            "effect": 0.015679359436035156
+          },
+          {
+            "tokens": [
+              537,
+              538
+            ],
+            "effect": -0.004808604717254639
+          }
+        ],
+        "3": [
+          {
+            "tokens": [
+              513,
+              514,
+              537
+            ],
+            "effect": -0.032226741313934326
+          },
+          {
+            "tokens": [
+              513,
+              514,
+              538
+            ],
+            "effect": -0.03252488374710083
+          },
+          {
+            "tokens": [
+              513,
+              537,
+              538
+            ],
+            "effect": -0.061930179595947266
+          },
+          {
+            "tokens": [
+              514,
+              537,
+              538
+            ],
+            "effect": -0.06184792518615723
+          }
+        ],
+        "4": [
+          {
+            "tokens": [
+              513,
+              514,
+              537,
+              538
+            ],
+            "effect": 0.04831850528717041
+          }
+        ]
+      },
+      "max_abs_proper_subset_gain": 0.2269657850265503,
+      "low_singletons_high_joint": false,
+      "low_all_proper_high_joint": false,
+      "log_probability_four_way": 0.06624697148799896,
+      "empty_probability": 0.6226159930229187,
+      "full_probability": 0.9985344409942627
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "layer": 0,
+      "kind": "local_2x2",
+      "tokens": [
+        539,
+        540,
+        563,
+        564
+      ],
+      "singleton_gains": [
+        0.006467926781624556,
+        0.01482946751639247,
+        0.00564616871997714,
+        0.018928931560367346
+      ],
+      "joint_gain": 0.12356670526787639,
+      "additive_excess": 0.07769421068951488,
+      "pure_four_way": 0.04033685615286231,
+      "interactions_by_order": {
+        "2": [
+          {
+            "tokens": [
+              539,
+              540
+            ],
+            "effect": 0.002479834947735071
+          },
+          {
+            "tokens": [
+              539,
+              563
+            ],
+            "effect": -0.0027371798641979694
+          },
+          {
+            "tokens": [
+              539,
+              564
+            ],
+            "effect": 0.0011634700931608677
+          },
+          {
+            "tokens": [
+              540,
+              563
+            ],
+            "effect": -0.007479238789528608
+          },
+          {
+            "tokens": [
+              540,
+              564
+            ],
+            "effect": 0.020616105291992426
+          },
+          {
+            "tokens": [
+              563,
+              564
+            ],
+            "effect": -0.0025624088011682034
+          }
+        ],
+        "3": [
+          {
+            "tokens": [
+              539,
+              540,
+              563
+            ],
+            "effect": -0.00150585500523448
+          },
+          {
+            "tokens": [
+              539,
+              540,
+              564
+            ],
+            "effect": 0.002052116673439741
+          },
+          {
+            "tokens": [
+              539,
+              563,
+              564
+            ],
+            "effect": 0.0014217966236174107
+          },
+          {
+            "tokens": [
+              540,
+              563,
+              564
+            ],
+            "effect": 0.02390871336683631
+          }
+        ],
+        "4": [
+          {
+            "tokens": [
+              539,
+              540,
+              563,
+              564
+            ],
+            "effect": 0.04033685615286231
+          }
+        ]
+      },
+      "max_abs_proper_subset_gain": 0.07388773886486888,
+      "low_singletons_high_joint": false,
+      "low_all_proper_high_joint": false,
+      "log_probability_four_way": 0.04890799522399902,
+      "empty_probability": 0.006045084912329912,
+      "full_probability": 0.941737949848175
+    }
+  ],
+  "raw_file_sha256": {
+    "conditions.jsonl": "6c78fa5fd57462e21d41c542751a1e46db431b5c88de494b233fe56e6f6f1dec",
+    "groups.jsonl": "e7400bd4b6daf530ac4bf4c8762da4517159bf5c6417eae3db554527ecb6e1f3",
+    "config.json": "6e273dd458542717a29898ba33065d9cddc64f3d437e2dd61dd5f0c1329382c9",
+    "validations.json": "bf57d7f8235d9f5e12dcb099bb1bb390bd7bfde311aca99edfdb7947fd118849",
+    "complete.json": "bf3d0dbf468cd6fba925cb9ea939e56c1164edbadb4efc3314a1cf31218cfa41"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "status": "passed",
+  "primary": {
+    "primary": true,
+    "layer": 0,
+    "metric": "variant_log_weighted_mass",
+    "baseline": "first_probability",
+    "images": 200,
+    "mean_score_difference": 0.058499999999999996,
+    "ci95": [
+      0.028500000000000004,
+      0.09299999999999999
+    ],
+    "improved": 13,
+    "same": 187,
+    "worse": 0
+  },
+  "comparisons": [
+    {
+      "primary": true,
+      "layer": 0,
+      "metric": "variant_log_weighted_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.058499999999999996,
+      "ci95": [
+        0.028500000000000004,
+        0.09299999999999999
+      ],
+      "improved": 13,
+      "same": 187,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 0,
+      "metric": "mean_reference_log_probability",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0285,
+      "ci95": [
+        0.007,
+        0.055
+      ],
+      "improved": 6,
+      "same": 193,
+      "worse": 1
+    },
+    {
+      "primary": false,
+      "layer": 0,
+      "metric": "variant_log_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.048,
+      "ci95": [
+        0.015500000000000003,
+        0.0845
+      ],
+      "improved": 13,
+      "same": 184,
+      "worse": 3
+    },
+    {
+      "primary": false,
+      "layer": 8,
+      "metric": "variant_log_weighted_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.021,
+      "ci95": [
+        0.005,
+        0.041
+      ],
+      "improved": 6,
+      "same": 194,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 8,
+      "metric": "mean_reference_log_probability",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.005,
+      "ci95": [
+        0.0,
+        0.013999999999999999
+      ],
+      "improved": 2,
+      "same": 198,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 8,
+      "metric": "variant_log_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.019000000000000003,
+      "ci95": [
+        0.0035000000000000005,
+        0.0385
+      ],
+      "improved": 5,
+      "same": 194,
+      "worse": 1
+    },
+    {
+      "primary": false,
+      "layer": 16,
+      "metric": "variant_log_weighted_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.018500000000000003,
+      "ci95": [
+        0.004,
+        0.037
+      ],
+      "improved": 5,
+      "same": 195,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 16,
+      "metric": "mean_reference_log_probability",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0085,
+      "ci95": [
+        0.0,
+        0.022
+      ],
+      "improved": 2,
+      "same": 198,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 16,
+      "metric": "variant_log_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.018500000000000003,
+      "ci95": [
+        0.004,
+        0.037
+      ],
+      "improved": 5,
+      "same": 195,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 24,
+      "metric": "variant_log_weighted_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "same": 200,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 24,
+      "metric": "mean_reference_log_probability",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "same": 200,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 24,
+      "metric": "variant_log_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "same": 200,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 28,
+      "metric": "variant_log_weighted_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ],
+      "improved": 1,
+      "same": 199,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 28,
+      "metric": "mean_reference_log_probability",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "same": 200,
+      "worse": 0
+    },
+    {
+      "primary": false,
+      "layer": 28,
+      "metric": "variant_log_mass",
+      "baseline": "first_probability",
+      "images": 200,
+      "mean_score_difference": 0.0034999999999999996,
+      "ci95": [
+        0.0,
+        0.010499999999999999
+      ],
+      "improved": 1,
+      "same": 199,
+      "worse": 0
+    }
+  ],
+  "initial_boundary_images": 39,
+  "conditions": 88230,
+  "timing": {
+    "teacher_seconds": 2663.406513031572,
+    "generation_seconds": 9542.46271320153,
+    "variant_seconds": 1479.345087802969
+  },
+  "load_seconds": 3.489332841709256,
+  "peak_allocated_gib": 13.886815071105957,
+  "generation_truncated": 0,
+  "conditions_sha256": "f407d91bf89ab59eebe2de1df922d4a7f8cb81a2a240f6e57fadf3456d2939c3",
+  "note": "Single primary paired oracle-utility contrast; other comparisons exploratory. Ground-truth-dependent metrics are not deployable selectors."
+}

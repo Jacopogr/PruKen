@@ -1,0 +1,1259 @@
+{
+  "note": "Post-run descriptive diagnostics, secondary/exploratory; primary analysis unchanged.",
+  "oracle_scores": [
+    {
+      "layer": 0,
+      "full_score": 0.6405,
+      "empty_score": 0.3145,
+      "best_available_candidate_score": 0.4759999999999999,
+      "selectors": {
+        "first_probability": {
+          "mean_score": 0.41100000000000003,
+          "selected_kinds": {
+            "question_top": 65,
+            "diverse": 50,
+            "uniform": 85
+          }
+        },
+        "variant_log_weighted_mass": {
+          "mean_score": 0.46950000000000003,
+          "selected_kinds": {
+            "diverse": 56,
+            "question_top": 125,
+            "uniform": 19
+          }
+        },
+        "mean_reference_log_probability": {
+          "mean_score": 0.4395,
+          "selected_kinds": {
+            "uniform": 73,
+            "diverse": 57,
+            "question_top": 70
+          }
+        },
+        "variant_log_mass": {
+          "mean_score": 0.45899999999999996,
+          "selected_kinds": {
+            "diverse": 55,
+            "uniform": 21,
+            "question_top": 124
+          }
+        }
+      },
+      "all_six_candidates_score_tied": 153,
+      "changed_group_first_vs_weighted": 132
+    },
+    {
+      "layer": 8,
+      "full_score": 0.6405,
+      "empty_score": 0.46549999999999997,
+      "best_available_candidate_score": 0.5585,
+      "selectors": {
+        "first_probability": {
+          "mean_score": 0.534,
+          "selected_kinds": {
+            "diverse": 74,
+            "question_top": 79,
+            "uniform": 47
+          }
+        },
+        "variant_log_weighted_mass": {
+          "mean_score": 0.555,
+          "selected_kinds": {
+            "diverse": 87,
+            "question_top": 30,
+            "uniform": 83
+          }
+        },
+        "mean_reference_log_probability": {
+          "mean_score": 0.539,
+          "selected_kinds": {
+            "question_top": 66,
+            "diverse": 80,
+            "uniform": 54
+          }
+        },
+        "variant_log_mass": {
+          "mean_score": 0.5529999999999999,
+          "selected_kinds": {
+            "diverse": 80,
+            "uniform": 88,
+            "question_top": 32
+          }
+        }
+      },
+      "all_six_candidates_score_tied": 170,
+      "changed_group_first_vs_weighted": 125
+    },
+    {
+      "layer": 16,
+      "full_score": 0.6405,
+      "empty_score": 0.5565,
+      "best_available_candidate_score": 0.5925,
+      "selectors": {
+        "first_probability": {
+          "mean_score": 0.5690000000000001,
+          "selected_kinds": {
+            "diverse": 78,
+            "question_top": 76,
+            "uniform": 46
+          }
+        },
+        "variant_log_weighted_mass": {
+          "mean_score": 0.5875,
+          "selected_kinds": {
+            "question_top": 56,
+            "uniform": 65,
+            "diverse": 79
+          }
+        },
+        "mean_reference_log_probability": {
+          "mean_score": 0.5775,
+          "selected_kinds": {
+            "diverse": 80,
+            "question_top": 71,
+            "uniform": 49
+          }
+        },
+        "variant_log_mass": {
+          "mean_score": 0.5875,
+          "selected_kinds": {
+            "question_top": 55,
+            "uniform": 67,
+            "diverse": 78
+          }
+        }
+      },
+      "all_six_candidates_score_tied": 186,
+      "changed_group_first_vs_weighted": 133
+    },
+    {
+      "layer": 24,
+      "full_score": 0.6405,
+      "empty_score": 0.6335000000000001,
+      "best_available_candidate_score": 0.6335000000000001,
+      "selectors": {
+        "first_probability": {
+          "mean_score": 0.6335000000000001,
+          "selected_kinds": {
+            "diverse": 76,
+            "question_top": 59,
+            "uniform": 65
+          }
+        },
+        "variant_log_weighted_mass": {
+          "mean_score": 0.6335000000000001,
+          "selected_kinds": {
+            "question_top": 72,
+            "diverse": 70,
+            "uniform": 58
+          }
+        },
+        "mean_reference_log_probability": {
+          "mean_score": 0.6335000000000001,
+          "selected_kinds": {
+            "diverse": 68,
+            "question_top": 56,
+            "uniform": 76
+          }
+        },
+        "variant_log_mass": {
+          "mean_score": 0.6335000000000001,
+          "selected_kinds": {
+            "question_top": 74,
+            "diverse": 69,
+            "uniform": 57
+          }
+        }
+      },
+      "all_six_candidates_score_tied": 198,
+      "changed_group_first_vs_weighted": 145
+    },
+    {
+      "layer": 28,
+      "full_score": 0.6405,
+      "empty_score": 0.6255000000000001,
+      "best_available_candidate_score": 0.629,
+      "selectors": {
+        "first_probability": {
+          "mean_score": 0.6255000000000001,
+          "selected_kinds": {
+            "question_top": 63,
+            "diverse": 64,
+            "uniform": 73
+          }
+        },
+        "variant_log_weighted_mass": {
+          "mean_score": 0.629,
+          "selected_kinds": {
+            "question_top": 80,
+            "diverse": 61,
+            "uniform": 59
+          }
+        },
+        "mean_reference_log_probability": {
+          "mean_score": 0.6255000000000001,
+          "selected_kinds": {
+            "question_top": 66,
+            "diverse": 57,
+            "uniform": 77
+          }
+        },
+        "variant_log_mass": {
+          "mean_score": 0.629,
+          "selected_kinds": {
+            "question_top": 84,
+            "diverse": 59,
+            "uniform": 57
+          }
+        }
+      },
+      "all_six_candidates_score_tied": 199,
+      "changed_group_first_vs_weighted": 157
+    }
+  ],
+  "strata": [
+    {
+      "layer": 0,
+      "stratum": "all",
+      "images": 200,
+      "mean_score_difference": 0.058499999999999996,
+      "improved": 13,
+      "same": 187,
+      "worse": 0
+    },
+    {
+      "layer": 0,
+      "stratum": "boundary",
+      "images": 39,
+      "mean_score_difference": 0.07692307692307693,
+      "improved": 3,
+      "same": 36,
+      "worse": 0
+    },
+    {
+      "layer": 0,
+      "stratum": "other",
+      "images": 161,
+      "mean_score_difference": 0.054037267080745334,
+      "improved": 10,
+      "same": 151,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "stratum": "all",
+      "images": 200,
+      "mean_score_difference": 0.021,
+      "improved": 6,
+      "same": 194,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "stratum": "boundary",
+      "images": 39,
+      "mean_score_difference": 0.0,
+      "improved": 0,
+      "same": 39,
+      "worse": 0
+    },
+    {
+      "layer": 8,
+      "stratum": "other",
+      "images": 161,
+      "mean_score_difference": 0.026086956521739132,
+      "improved": 6,
+      "same": 155,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "stratum": "all",
+      "images": 200,
+      "mean_score_difference": 0.018500000000000003,
+      "improved": 5,
+      "same": 195,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "stratum": "boundary",
+      "images": 39,
+      "mean_score_difference": 0.0,
+      "improved": 0,
+      "same": 39,
+      "worse": 0
+    },
+    {
+      "layer": 16,
+      "stratum": "other",
+      "images": 161,
+      "mean_score_difference": 0.02298136645962733,
+      "improved": 5,
+      "same": 156,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "stratum": "all",
+      "images": 200,
+      "mean_score_difference": 0.0,
+      "improved": 0,
+      "same": 200,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "stratum": "boundary",
+      "images": 39,
+      "mean_score_difference": 0.0,
+      "improved": 0,
+      "same": 39,
+      "worse": 0
+    },
+    {
+      "layer": 24,
+      "stratum": "other",
+      "images": 161,
+      "mean_score_difference": 0.0,
+      "improved": 0,
+      "same": 161,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "stratum": "all",
+      "images": 200,
+      "mean_score_difference": 0.0034999999999999996,
+      "improved": 1,
+      "same": 199,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "stratum": "boundary",
+      "images": 39,
+      "mean_score_difference": 0.0,
+      "improved": 0,
+      "same": 39,
+      "worse": 0
+    },
+    {
+      "layer": 28,
+      "stratum": "other",
+      "images": 161,
+      "mean_score_difference": 0.004347826086956522,
+      "improved": 1,
+      "same": 160,
+      "worse": 0
+    }
+  ],
+  "policy_scores": [
+    {
+      "layer": 0,
+      "kind": "uniform",
+      "mean_score": 0.322,
+      "gain_vs_empty": 0.007499999999999998
+    },
+    {
+      "layer": 0,
+      "kind": "diverse",
+      "mean_score": 0.39299999999999996,
+      "gain_vs_empty": 0.0785
+    },
+    {
+      "layer": 0,
+      "kind": "question_top",
+      "mean_score": 0.41450000000000004,
+      "gain_vs_empty": 0.1
+    },
+    {
+      "layer": 8,
+      "kind": "uniform",
+      "mean_score": 0.47724999999999995,
+      "gain_vs_empty": 0.01175
+    },
+    {
+      "layer": 8,
+      "kind": "diverse",
+      "mean_score": 0.48074999999999996,
+      "gain_vs_empty": 0.01525
+    },
+    {
+      "layer": 8,
+      "kind": "question_top",
+      "mean_score": 0.46875,
+      "gain_vs_empty": 0.0032500000000000003
+    },
+    {
+      "layer": 16,
+      "kind": "uniform",
+      "mean_score": 0.5559999999999999,
+      "gain_vs_empty": -0.0004999999999999999
+    },
+    {
+      "layer": 16,
+      "kind": "diverse",
+      "mean_score": 0.57025,
+      "gain_vs_empty": 0.01375
+    },
+    {
+      "layer": 16,
+      "kind": "question_top",
+      "mean_score": 0.56975,
+      "gain_vs_empty": 0.013250000000000001
+    },
+    {
+      "layer": 24,
+      "kind": "uniform",
+      "mean_score": 0.632,
+      "gain_vs_empty": -0.0015
+    },
+    {
+      "layer": 24,
+      "kind": "diverse",
+      "mean_score": 0.6310000000000001,
+      "gain_vs_empty": -0.0025
+    },
+    {
+      "layer": 24,
+      "kind": "question_top",
+      "mean_score": 0.6335000000000001,
+      "gain_vs_empty": 0.0
+    },
+    {
+      "layer": 28,
+      "kind": "uniform",
+      "mean_score": 0.6255000000000001,
+      "gain_vs_empty": 0.0
+    },
+    {
+      "layer": 28,
+      "kind": "diverse",
+      "mean_score": 0.62725,
+      "gain_vs_empty": 0.0017500000000000003
+    },
+    {
+      "layer": 28,
+      "kind": "question_top",
+      "mean_score": 0.6255000000000001,
+      "gain_vs_empty": 0.0
+    }
+  ],
+  "primary_changed_score_cases": [
+    {
+      "question_id": 37951,
+      "image_id": "c04710d84715558a",
+      "initial_boundary": false,
+      "target_answer": "borosilicate",
+      "reference_answers": [
+        "borosilicate",
+        "borosilicate",
+        "borosilicate",
+        "borosilicate glass",
+        "borosilicate",
+        "borosilicate ",
+        "borosilicate",
+        "borosilicate",
+        "prosilicate glass",
+        "borosilicate"
+      ],
+      "prompt": "What kind of glass is this?\nReference OCR token: a, 400, ALPHA, BOROSILICATE, GLASS, 300, 600, 10, 200, 100\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 37951,
+        "image_id": "c04710d84715558a",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 0,
+        "tokens": [
+          219,
+          306,
+          398,
+          401
+        ],
+        "generated_text": "Glass",
+        "textvqa_score": 0.0,
+        "metric_value": 0.0007405637122944722
+      },
+      "weighted": {
+        "question_id": 37951,
+        "image_id": "c04710d84715558a",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          2,
+          13,
+          38,
+          559
+        ],
+        "generated_text": "Borosilicate",
+        "textvqa_score": 1.0,
+        "metric_value": -1.1824214269636666
+      },
+      "margin": {
+        "first_probability": 5.588314339931115e-05,
+        "variant_log_weighted_mass": 0.09296011349692668,
+        "mean_reference_log_probability": 0.0188673211960122,
+        "variant_log_mass": 0.07198426751920728
+      }
+    },
+    {
+      "question_id": 37939,
+      "image_id": "5a659b80a7195337",
+      "initial_boundary": false,
+      "target_answer": "cloudy bay",
+      "reference_answers": [
+        "cloudy bay",
+        "cloudy bay",
+        "sauvignon blanc",
+        "sauvignon blanc",
+        "cloudy bay",
+        "cloudy bay - sauvignon blanc",
+        "cloudy bay",
+        "sauvignon blanc",
+        "sauvignon blanc",
+        "sauvigno blanc"
+      ],
+      "prompt": "What kind of wine is this?\nReference OCR token: CLOUDY, BAY, SAUV, GNON, BLANC\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 37939,
+        "image_id": "5a659b80a7195337",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 0,
+        "tokens": [
+          10,
+          65,
+          84,
+          230
+        ],
+        "generated_text": "Cloudy",
+        "textvqa_score": 0.0,
+        "metric_value": 0.0003248833345466632
+      },
+      "weighted": {
+        "question_id": 37939,
+        "image_id": "5a659b80a7195337",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 1,
+        "tokens": [
+          524,
+          560,
+          565,
+          575
+        ],
+        "generated_text": "Sauvignon blanc",
+        "textvqa_score": 1.0,
+        "metric_value": -1.1080431427879995
+      },
+      "margin": {
+        "first_probability": 0.00010074430220498656,
+        "variant_log_weighted_mass": 0.025142430927701742,
+        "mean_reference_log_probability": 0.029078212023402106,
+        "variant_log_mass": 0.023284952559461503
+      }
+    },
+    {
+      "question_id": 38367,
+      "image_id": "207a34bb119a0d1e",
+      "initial_boundary": false,
+      "target_answer": "black",
+      "reference_answers": [
+        "black",
+        "columbian",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black",
+        "black"
+      ],
+      "prompt": "What color is listed on the mug?\nReference OCR token: maco, aack, niato, 205, espres, premio, obras, concuso\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 38367,
+        "image_id": "207a34bb119a0d1e",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 1,
+        "tokens": [
+          259,
+          399,
+          444,
+          540
+        ],
+        "generated_text": "White",
+        "textvqa_score": 0.0,
+        "metric_value": 0.0032093485774088194
+      },
+      "weighted": {
+        "question_id": 38367,
+        "image_id": "207a34bb119a0d1e",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          340,
+          416,
+          526,
+          559
+        ],
+        "generated_text": "Black",
+        "textvqa_score": 1.0,
+        "metric_value": -0.9514461587336532
+      },
+      "margin": {
+        "first_probability": 0.0013390268593435495,
+        "variant_log_weighted_mass": 0.07061877285128315,
+        "mean_reference_log_probability": 0.5399575233459473,
+        "variant_log_mass": 0.07061887068717199
+      }
+    },
+    {
+      "question_id": 35890,
+      "image_id": "7de5f19060c96f5c",
+      "initial_boundary": false,
+      "target_answer": "lufthansa",
+      "reference_answers": [
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa",
+        "lufthansa"
+      ],
+      "prompt": "What airline is this?\nReference OCR token: hdfbras.om, Lulthansa, D-AOU, skn\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 35890,
+        "image_id": "7de5f19060c96f5c",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 1,
+        "tokens": [
+          47,
+          150,
+          388,
+          545
+        ],
+        "generated_text": "Yes",
+        "textvqa_score": 0.0,
+        "metric_value": 0.00028229960601044307
+      },
+      "weighted": {
+        "question_id": 35890,
+        "image_id": "7de5f19060c96f5c",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          5,
+          161,
+          526,
+          575
+        ],
+        "generated_text": "Lufthansa",
+        "textvqa_score": 1.0,
+        "metric_value": -0.27247319246530055
+      },
+      "margin": {
+        "first_probability": 7.337108549116772e-05,
+        "variant_log_weighted_mass": 0.03721554207705563,
+        "mean_reference_log_probability": 0.029551491967868326,
+        "variant_log_mass": 0.03721554207705563
+      }
+    },
+    {
+      "question_id": 39322,
+      "image_id": "1bf6d6786d6084e8",
+      "initial_boundary": false,
+      "target_answer": "delicious",
+      "reference_answers": [
+        "15 minute meals",
+        "delicious",
+        "delicious",
+        "delicious",
+        "delicious ",
+        "delicious",
+        "15 minute meals",
+        "delicious",
+        "delicious ",
+        "fast food"
+      ],
+      "prompt": "What kind of fast food?\nReference OCR token: 55, 60, 5, 50, 10, 45, 15, 20, 20, 35, 25, 30, 30, 15, 5MINUTE, MEALS, delicious, food, fast, ww.stonesouprirtualcookeryschool.com\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 39322,
+        "image_id": "1bf6d6786d6084e8",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 0,
+        "tokens": [
+          3,
+          4,
+          428,
+          440
+        ],
+        "generated_text": "5 minute meals",
+        "textvqa_score": 0.0,
+        "metric_value": 0.000485196010430188
+      },
+      "weighted": {
+        "question_id": 39322,
+        "image_id": "1bf6d6786d6084e8",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "diverse",
+        "repeat": 0,
+        "tokens": [
+          52,
+          410,
+          517,
+          538
+        ],
+        "generated_text": "Fast food",
+        "textvqa_score": 0.3,
+        "metric_value": -1.8929237588715162
+      },
+      "margin": {
+        "first_probability": 4.09999343109074e-05,
+        "variant_log_weighted_mass": 0.16487949895404674,
+        "mean_reference_log_probability": 0.04450256749987602,
+        "variant_log_mass": 0.06189566154215265
+      }
+    },
+    {
+      "question_id": 38506,
+      "image_id": "ba38f2c46029b41e",
+      "initial_boundary": true,
+      "target_answer": "2005",
+      "reference_answers": [
+        "2005",
+        "2005",
+        "2005",
+        "2005",
+        "2005",
+        "2005",
+        "2005",
+        "2005",
+        "2005",
+        "2005"
+      ],
+      "prompt": "Riesling was bottled in what year?\nReference OCR token: Butre, Bloe, DE, de, PAYS, cond, IZN, ULT, are, Goud, SILLOS, a, VIN, D'ALSACE, lore, d, Dignon, aunee, RIESLING, Card, Hot, 2005, 2005, CAVEDE, BEBLENHEIM\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 38506,
+        "image_id": "ba38f2c46029b41e",
+        "initial_boundary": true,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "question_top",
+        "repeat": 1,
+        "tokens": [
+          71,
+          397,
+          510,
+          574
+        ],
+        "generated_text": "1990",
+        "textvqa_score": 0.0,
+        "metric_value": 0.9822648928114847
+      },
+      "weighted": {
+        "question_id": 38506,
+        "image_id": "ba38f2c46029b41e",
+        "initial_boundary": true,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "uniform",
+        "repeat": 1,
+        "tokens": [
+          161,
+          226,
+          270,
+          410
+        ],
+        "generated_text": "2005",
+        "textvqa_score": 1.0,
+        "metric_value": -0.18234076592489146
+      },
+      "margin": {
+        "first_probability": 0.0020321880922071767,
+        "variant_log_weighted_mass": 0.019062065228354186,
+        "mean_reference_log_probability": 0.0038224210380576537,
+        "variant_log_mass": 0.019062065228354186
+      }
+    },
+    {
+      "question_id": 37009,
+      "image_id": "3472d519b91e5c62",
+      "initial_boundary": true,
+      "target_answer": "1",
+      "reference_answers": [
+        "1",
+        "1",
+        "1",
+        "1 pint",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "prompt": "How many pints are in this can?\nReference OCR token: CAN!, DRINK, FROM, CAN!, DRINK, FROM, AOY-TOP, DY, 3, 152, ALCHEMISTV, LCHEMIST-V, ALE, ALE, ALC., 8%, BVOL, BYVOL, ALC., 8%, BYVOL, PINT, |PINT\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 37009,
+        "image_id": "3472d519b91e5c62",
+        "initial_boundary": true,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          93,
+          169,
+          431,
+          536
+        ],
+        "generated_text": "16",
+        "textvqa_score": 0.0,
+        "metric_value": 0.9906071549557119
+      },
+      "weighted": {
+        "question_id": 37009,
+        "image_id": "3472d519b91e5c62",
+        "initial_boundary": true,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 1,
+        "tokens": [
+          9,
+          420,
+          554,
+          573
+        ],
+        "generated_text": "1",
+        "textvqa_score": 1.0,
+        "metric_value": -1.5943024826520802
+      },
+      "margin": {
+        "first_probability": 0.01069414946680336,
+        "variant_log_weighted_mass": 0.3899155592331571,
+        "mean_reference_log_probability": 0.19018372939899564,
+        "variant_log_mass": 0.3849779244999567
+      }
+    },
+    {
+      "question_id": 39400,
+      "image_id": "adbc9f3013136c20",
+      "initial_boundary": false,
+      "target_answer": "yes",
+      "reference_answers": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "bluehoo",
+        "bluehoo",
+        "bluehoo",
+        "bluehoo",
+        "yes",
+        "yes"
+      ],
+      "prompt": "Is the word blue written behind the men?\nReference OCR token: bluehoo, Microsoft\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 39400,
+        "image_id": "adbc9f3013136c20",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 0,
+        "tokens": [
+          48,
+          137,
+          346,
+          381
+        ],
+        "generated_text": "No",
+        "textvqa_score": 0.0,
+        "metric_value": 0.0006456410756751972
+      },
+      "weighted": {
+        "question_id": 39400,
+        "image_id": "adbc9f3013136c20",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 1,
+        "tokens": [
+          138,
+          524,
+          572,
+          574
+        ],
+        "generated_text": "Yes",
+        "textvqa_score": 1.0,
+        "metric_value": -0.4887314461146762
+      },
+      "margin": {
+        "first_probability": 0.00039564980273491243,
+        "variant_log_weighted_mass": 0.01144632502427545,
+        "mean_reference_log_probability": 0.9488177299499512,
+        "variant_log_mass": 0.01144632502427545
+      }
+    },
+    {
+      "question_id": 35081,
+      "image_id": "009e76edf23c89df",
+      "initial_boundary": false,
+      "target_answer": "toto",
+      "reference_answers": [
+        "stop",
+        "toto ",
+        "toto",
+        "toto",
+        "toto",
+        "toto",
+        "toto",
+        "toto",
+        "toto",
+        "toto"
+      ],
+      "prompt": "What brand is this?\nReference OCR token: TOTO, onLDE, NSTRICTIONS, STOP, 8L0, BIDET, .!!!, NG, HINY, O, PIN\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 35081,
+        "image_id": "009e76edf23c89df",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "diverse",
+        "repeat": 1,
+        "tokens": [
+          181,
+          240,
+          298,
+          337
+        ],
+        "generated_text": "Toilet",
+        "textvqa_score": 0.0,
+        "metric_value": 0.0010947760807650127
+      },
+      "weighted": {
+        "question_id": 35081,
+        "image_id": "009e76edf23c89df",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          337,
+          426,
+          559,
+          575
+        ],
+        "generated_text": "Toto",
+        "textvqa_score": 1.0,
+        "metric_value": -1.4509638912152103
+      },
+      "margin": {
+        "first_probability": 0.00025047192736379214,
+        "variant_log_weighted_mass": 0.5723348283473286,
+        "mean_reference_log_probability": 0.04100653529167175,
+        "variant_log_mass": 0.5720819493388383
+      }
+    },
+    {
+      "question_id": 35809,
+      "image_id": "b608394619d226e9",
+      "initial_boundary": true,
+      "target_answer": "1895",
+      "reference_answers": [
+        "1895",
+        "1895",
+        "1895",
+        "1895",
+        "1895",
+        "1895",
+        "1895",
+        "1895",
+        "1895",
+        "1895"
+      ],
+      "prompt": "What year are the photographs from?\nReference OCR token: 895, Brisbane, Motion, Moving, Pictures, AGLANCE, CINEMATOGRAE, msbune.intheoandroom.fthe\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 35809,
+        "image_id": "b608394619d226e9",
+        "initial_boundary": true,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          469,
+          524,
+          559,
+          575
+        ],
+        "generated_text": "1989",
+        "textvqa_score": 0.0,
+        "metric_value": 0.9726869633352024
+      },
+      "weighted": {
+        "question_id": 35809,
+        "image_id": "b608394619d226e9",
+        "initial_boundary": true,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "diverse",
+        "repeat": 0,
+        "tokens": [
+          11,
+          86,
+          124,
+          281
+        ],
+        "generated_text": "1895",
+        "textvqa_score": 1.0,
+        "metric_value": -0.9177045369870029
+      },
+      "margin": {
+        "first_probability": 0.03553431017058761,
+        "variant_log_weighted_mass": 1.5964528890908696,
+        "mean_reference_log_probability": 0.318392251804471,
+        "variant_log_mass": 1.5964528890908696
+      }
+    },
+    {
+      "question_id": 37906,
+      "image_id": "14b934a7021b311a",
+      "initial_boundary": false,
+      "target_answer": "toronto star",
+      "reference_answers": [
+        "toronto star",
+        "toronto star",
+        "toronto star",
+        "toronto star",
+        "toronto star",
+        "toronto star",
+        "toronto star ",
+        "toronto star",
+        "toronto star",
+        "toronto star"
+      ],
+      "prompt": "What newspaper is quoted on the sign?\nReference OCR token: PUPPETRY, THE, \"INHIBITION, PENIS, TORONTO, STAR, SHATTERINGLY, SHAT, OUTRAGEOUS!, LIVE, ON, STA, TICKETS, AT, PUPPETRYOF, PUPPETRYOFTHEPENIS.COM, THEPENIS, UT, FRONT, E\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 37906,
+        "image_id": "14b934a7021b311a",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 1,
+        "tokens": [
+          134,
+          288,
+          387,
+          539
+        ],
+        "generated_text": "Puppetry of the Penis",
+        "textvqa_score": 0.0,
+        "metric_value": 0.000896103085332199
+      },
+      "weighted": {
+        "question_id": 37906,
+        "image_id": "14b934a7021b311a",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "question_top",
+        "repeat": 0,
+        "tokens": [
+          24,
+          380,
+          496,
+          541
+        ],
+        "generated_text": "Toronto star",
+        "textvqa_score": 1.0,
+        "metric_value": -0.7110671756361707
+      },
+      "margin": {
+        "first_probability": 0.00016986005516694868,
+        "variant_log_weighted_mass": 0.12496801810159763,
+        "mean_reference_log_probability": 0.11417075417314981,
+        "variant_log_mass": 0.12496801810159763
+      }
+    },
+    {
+      "question_id": 38095,
+      "image_id": "1b68fd0ad4949519",
+      "initial_boundary": false,
+      "target_answer": "weyerbacher",
+      "reference_answers": [
+        "weyerbacher",
+        "weyerbacher",
+        "weyerbacher",
+        "wayerbacher",
+        "weyerbacher",
+        "weyerbacher",
+        "corn ale",
+        "vitamin water",
+        "hippie chic ",
+        "weyerbacher"
+      ],
+      "prompt": "What brand is the maker of this ale?\nReference OCR token: Weyerbacher, CYCLES, ERIAL, PKINALE, 10L8.0%, 12R.0s, FaedmihPomplinandSpces(Crnany.tm\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 38095,
+        "image_id": "1b68fd0ad4949519",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "diverse",
+        "repeat": 0,
+        "tokens": [
+          277,
+          332,
+          412,
+          444
+        ],
+        "generated_text": "Weyermann",
+        "textvqa_score": 0.0,
+        "metric_value": 0.0009463214048994768
+      },
+      "weighted": {
+        "question_id": 38095,
+        "image_id": "1b68fd0ad4949519",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "uniform",
+        "repeat": 0,
+        "tokens": [
+          114,
+          219,
+          399,
+          416
+        ],
+        "generated_text": "Weyerbacher",
+        "textvqa_score": 1.0,
+        "metric_value": -1.9384487945040207
+      },
+      "margin": {
+        "first_probability": 9.364891951444548e-06,
+        "variant_log_weighted_mass": 0.039157134265890514,
+        "mean_reference_log_probability": 0.007435712032020092,
+        "variant_log_mass": 0.03933444262067032
+      }
+    },
+    {
+      "question_id": 39279,
+      "image_id": "0363a663db0f0bc2",
+      "initial_boundary": false,
+      "target_answer": "mall",
+      "reference_answers": [
+        "the mall",
+        "the atrium",
+        "leisure centre",
+        "the mall",
+        "mall",
+        "the mall",
+        "the atrium",
+        "leisure centre",
+        "one is next to the mall and the other by the atrium leisure centre",
+        "leisure center"
+      ],
+      "prompt": "What is the parking next to?\nReference OCR token: P, The, Atrium, Leisure, Centre, 200, yds, THE, TRUM, P, The, Mall, ZaLC, INIH\nAnswer the question using a single word or phrase.",
+      "first": {
+        "question_id": 39279,
+        "image_id": "0363a663db0f0bc2",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "first_probability",
+        "kind": "uniform",
+        "repeat": 0,
+        "tokens": [
+          67,
+          147,
+          245,
+          399
+        ],
+        "generated_text": "Atrium",
+        "textvqa_score": 0.6,
+        "metric_value": 0.0010486412402148867
+      },
+      "weighted": {
+        "question_id": 39279,
+        "image_id": "0363a663db0f0bc2",
+        "initial_boundary": false,
+        "layer": 0,
+        "metric": "variant_log_weighted_mass",
+        "kind": "diverse",
+        "repeat": 1,
+        "tokens": [
+          72,
+          321,
+          351,
+          498
+        ],
+        "generated_text": "Mall",
+        "textvqa_score": 1.0,
+        "metric_value": -0.1032687882196474
+      },
+      "margin": {
+        "first_probability": 0.0008564447899997614,
+        "variant_log_weighted_mass": 0.0436292869794445,
+        "mean_reference_log_probability": 0.8430280518950894,
+        "variant_log_mass": 0.033369363777275285
+      }
+    }
+  ],
+  "complete_full_retention_invariance": true,
+  "max_prefill_parallel_probability_error": 0.0047324327851016035,
+  "incomplete_generated_prefix_conditions": 11649,
+  "max_generated_tokens": 41,
+  "variant_passes": 46760,
+  "natural_stratum_counts": {
+    "other": 161,
+    "boundary": 39
+  },
+  "variant_counts": {
+    "mean": 5.845,
+    "max": 27
+  },
+  "timing": {
+    "teacher_seconds": 2663.406513031572,
+    "generation_seconds": 9542.46271320153,
+    "variant_seconds": 1479.345087802969
+  },
+  "measured_seconds_per_image": 68.42607157018035,
+  "linear_500_hours": 9.503621051413939
+}

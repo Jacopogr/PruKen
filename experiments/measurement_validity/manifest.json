@@ -1,0 +1,4396 @@
+{
+  "seed": 2026111605,
+  "layers": [
+    0,
+    8,
+    16,
+    24,
+    28
+  ],
+  "ocr": true,
+  "kinds": [
+    "uniform",
+    "diverse",
+    "question_top"
+  ],
+  "examples": [
+    {
+      "question_id": 34661,
+      "image_id": "1cc318956b4e27ff",
+      "image_sha256": "ef3fdd136412955f4826ef4d7a6bc2b70926709a9a508f48c9cbd3c17a386b2c",
+      "source_index": 59,
+      "source_prompt_with_ocr": "What year is the coin?\nReference OCR token: PAG\nAnswer the question using a single word or phrase.",
+      "prompt": "What year is the coin?\nReference OCR token: PAG\nAnswer the question using a single word or phrase.",
+      "target_answer": "1984",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            69,
+            108,
+            123,
+            389
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.563654899597168,
+          "mean_manhattan_distance": 17.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            79,
+            253,
+            418,
+            474
+          ],
+          "anchor": 474,
+          "mean_pair_cosine": -0.008461035788059235,
+          "mean_manhattan_distance": 15.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            102,
+            140,
+            214,
+            294
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5703831911087036,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            79,
+            253,
+            333,
+            418
+          ],
+          "anchor": 333,
+          "mean_pair_cosine": -0.006137969437986612,
+          "mean_manhattan_distance": 15.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            381,
+            418,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.014467873610556126
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            7,
+            386,
+            445,
+            574
+          ],
+          "mean_question_attention": 0.0012565450742840767
+        }
+      ],
+      "selection_cosine_sha256": "c2e1205b9caf00acc811ec99c89ec1f32401d0bc03186ed65c961228a3266dbb",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29896,
+        29929,
+        29947,
+        29946
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 34803,
+      "image_id": "dfa67f40988e73b5",
+      "image_sha256": "65db0f1355378fc148681c9b3ffc825c4ab30d0cacfff4b69a66cf0944464a69",
+      "source_index": 201,
+      "source_prompt_with_ocr": "What does it say underneath the japanese characters?\nReference OCR token: JRRB*TI, UR, JR, JRIVDANA, JR, HIGHWAY, DIAZ, FIRE, BUS, KIRIN, OUEBus, FIREL, ARG\nAnswer the question using a single word or phrase.",
+      "prompt": "What does it say underneath the japanese characters?\nReference OCR token: JRRB*TI, UR, JR, JRIVDANA, JR, HIGHWAY, DIAZ, FIRE, BUS, KIRIN, OUEBus, FIREL, ARG\nAnswer the question using a single word or phrase.",
+      "target_answer": "jr highway bus",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            225,
+            444,
+            447,
+            456
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.1084696426987648,
+          "mean_manhattan_distance": 13.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            208,
+            435,
+            444,
+            515
+          ],
+          "anchor": 435,
+          "mean_pair_cosine": 0.05013996362686157,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            114,
+            176,
+            495,
+            558
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.23363107442855835,
+          "mean_manhattan_distance": 18.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            0,
+            151,
+            349,
+            473
+          ],
+          "anchor": 151,
+          "mean_pair_cosine": -0.030114950612187386,
+          "mean_manhattan_distance": 20.333333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            444,
+            473,
+            507,
+            575
+          ],
+          "mean_question_attention": 0.015199167653918266
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            67,
+            208,
+            515,
+            574
+          ],
+          "mean_question_attention": 0.0008224279736168683
+        }
+      ],
+      "selection_cosine_sha256": "877ad380a4f7bf21b0b7b8c386fb8143e4d7928bb3b99896a03208b28399cad8",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        432,
+        29878,
+        29469,
+        3593
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 35526,
+      "image_id": "48271db95ff3670c",
+      "image_sha256": "7480e23b7ac08da9f4663d5dbdb6d87bb8c2fe13b4f76e8f7a2ccd1769466b8a",
+      "source_index": 924,
+      "source_prompt_with_ocr": "What is the license plate number?\nReference OCR token: MAY, FUCK, Californma, X6839812, 2016, 8Z62131, FUEL, ECONOMY\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the license plate number?\nReference OCR token: MAY, FUCK, Californma, X6839812, 2016, 8Z62131, FUEL, ECONOMY\nAnswer the question using a single word or phrase.",
+      "target_answer": "8z62131",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            43,
+            260,
+            273,
+            367
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.34464791417121887,
+          "mean_manhattan_distance": 15.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            170,
+            238,
+            381,
+            484
+          ],
+          "anchor": 238,
+          "mean_pair_cosine": -0.034430500119924545,
+          "mean_manhattan_distance": 20.333333333333332
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            36,
+            233,
+            400,
+            482
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.19888611137866974,
+          "mean_manhattan_distance": 18.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            194,
+            202,
+            442,
+            447
+          ],
+          "anchor": 202,
+          "mean_pair_cosine": 0.010876908898353577,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            442,
+            461,
+            484,
+            575
+          ],
+          "mean_question_attention": 0.017395978793501854
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            381,
+            447,
+            507,
+            573
+          ],
+          "mean_question_attention": 0.0014913099585101008
+        }
+      ],
+      "selection_cosine_sha256": "468942a74e5935c01fd7cb95b83c8b32ebafd365e60177c53081263b41210f87",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29947,
+        29920,
+        29953,
+        29906,
+        29896,
+        29941,
+        29896
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 34836,
+      "image_id": "7a78d24f2568f19c",
+      "image_sha256": "01dab383c384f5ac061ea5d2f9bd694b617895da378d10e7654e2f70da9051f6",
+      "source_index": 234,
+      "source_prompt_with_ocr": "Are the books in english?\nReference OCR token: ETE, SUAN, C, ES, SUE, LE, T, SALL, VIRO, JA, TIAN, I, 3\nAnswer the question using a single word or phrase.",
+      "prompt": "Are the books in english?\nReference OCR token: ETE, SUAN, C, ES, SUE, LE, T, SALL, VIRO, JA, TIAN, I, 3\nAnswer the question using a single word or phrase.",
+      "target_answer": "no",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            217,
+            460,
+            486,
+            545
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.39920881390571594,
+          "mean_manhattan_distance": 15.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            245,
+            299,
+            524,
+            559
+          ],
+          "anchor": 299,
+          "mean_pair_cosine": 0.05457504466176033,
+          "mean_manhattan_distance": 16.166666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            109,
+            179,
+            405,
+            495
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3167927861213684,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            65,
+            199,
+            296,
+            524
+          ],
+          "anchor": 65,
+          "mean_pair_cosine": 0.032528478652238846,
+          "mean_manhattan_distance": 18.166666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            5,
+            296,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.010214450769126415
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            438,
+            462,
+            524,
+            574
+          ],
+          "mean_question_attention": 0.0016051506390795112
+        }
+      ],
+      "selection_cosine_sha256": "4d3e941fd17180e8eb3489ab5c0b0a7f1daba1dda6cba50f2d8200e7ed76c301",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        694
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 35528,
+      "image_id": "2f8be2b2de5573dc",
+      "image_sha256": "ee3a20511743523d8fe272afb301e39636f183568619a7d5f93cdf2490ff11fa",
+      "source_index": 926,
+      "source_prompt_with_ocr": "What year is this song written?\nReference OCR token: GONZALES, SOLO, PIANO, 11, 22:35, 41:01, Gonzales,, Solo, Piano, (2004)\nAnswer the question using a single word or phrase.",
+      "prompt": "What year is this song written?\nReference OCR token: GONZALES, SOLO, PIANO, 11, 22:35, 41:01, Gonzales,, Solo, Piano, (2004)\nAnswer the question using a single word or phrase.",
+      "target_answer": "2004",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            11,
+            119,
+            211,
+            251
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5065007209777832,
+          "mean_manhattan_distance": 13.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            130,
+            344,
+            519,
+            549
+          ],
+          "anchor": 519,
+          "mean_pair_cosine": -0.0417705662548542,
+          "mean_manhattan_distance": 17.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            32,
+            78,
+            154,
+            269
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2770228087902069,
+          "mean_manhattan_distance": 8.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            106,
+            243,
+            344,
+            560
+          ],
+          "anchor": 243,
+          "mean_pair_cosine": -0.03360453620553017,
+          "mean_manhattan_distance": 13.666666666666666
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            264,
+            338,
+            344,
+            522
+          ],
+          "mean_question_attention": 0.013503036461770535
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            436,
+            448,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.0018931790255010128
+        }
+      ],
+      "selection_cosine_sha256": "fc605d6db682a0579523df25fd59b522e368bc7e64716767802a3a6847f99924",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29906,
+        29900,
+        29900,
+        29946
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 35835,
+      "image_id": "eb92d60d390619f1",
+      "image_sha256": "ae9fcab72608e0263abd1478fe475d3492e3a50cca3eae018ba3275623c3aecc",
+      "source_index": 1233,
+      "source_prompt_with_ocr": "Look at us, we're what?\nReference OCR token: CACKE, We, ran, 2994, yards!, y, ItnL, I, didn', fall, I, didn, t, fall, DIG, once!, onge, wither!, Hoy., look, 03, us!, Soul, Mates, 9\nAnswer the question using a single word or phrase.",
+      "prompt": "Look at us, we're what?\nReference OCR token: CACKE, We, ran, 2994, yards!, y, ItnL, I, didn', fall, I, didn, t, fall, DIG, once!, onge, wither!, Hoy., look, 03, us!, Soul, Mates, 9\nAnswer the question using a single word or phrase.",
+      "target_answer": "soul mates",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            179,
+            287,
+            445,
+            508
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.24646484851837158,
+          "mean_manhattan_distance": 18.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            95,
+            224,
+            271,
+            368
+          ],
+          "anchor": 368,
+          "mean_pair_cosine": -9.258914360543713e-05,
+          "mean_manhattan_distance": 14.333333333333334
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            239,
+            265,
+            434,
+            567
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5173332095146179,
+          "mean_manhattan_distance": 21.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            168,
+            178,
+            271,
+            520
+          ],
+          "anchor": 520,
+          "mean_pair_cosine": -0.024686232209205627,
+          "mean_manhattan_distance": 16.166666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            10,
+            11,
+            364,
+            559
+          ],
+          "mean_question_attention": 0.006724455859512091
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            13,
+            217,
+            271,
+            461
+          ],
+          "mean_question_attention": 0.002571720629930496
+        }
+      ],
+      "selection_cosine_sha256": "c339928613c24cef692cdcf6eb78d2b4f27396ee0573db0c47c6ebf0aabfd9d5",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        10752,
+        286,
+        1078
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates",
+        "soul mates"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36012,
+      "image_id": "40075f98e66f4370",
+      "image_sha256": "93a570d9026d65776cac9cd366d4f2a0a333251984292b36b6d6334eecb487a7",
+      "source_index": 1410,
+      "source_prompt_with_ocr": "What player number is shown in the visible jersey?\nReference OCR token: 37\nAnswer the question using a single word or phrase.",
+      "prompt": "What player number is shown in the visible jersey?\nReference OCR token: 37\nAnswer the question using a single word or phrase.",
+      "target_answer": "37",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            18,
+            102,
+            149,
+            320
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.36309048533439636,
+          "mean_manhattan_distance": 13.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            2,
+            5,
+            218,
+            260
+          ],
+          "anchor": 2,
+          "mean_pair_cosine": 0.028440505266189575,
+          "mean_manhattan_distance": 16.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            374,
+            415,
+            477,
+            505
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.32775595784187317,
+          "mean_manhattan_distance": 14.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            16,
+            218,
+            260,
+            421
+          ],
+          "anchor": 421,
+          "mean_pair_cosine": 0.025598393753170967,
+          "mean_manhattan_distance": 18.166666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            5,
+            260,
+            385,
+            559
+          ],
+          "mean_question_attention": 0.0054557365365326405
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            422,
+            502,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.001275070826523006
+        }
+      ],
+      "selection_cosine_sha256": "6cbeb608cd6badf0ed09e6391867cb9d5908906d39ca80d8e12ef558f541da4b",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29941,
+        29955
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "37",
+        "37",
+        "37",
+        "37",
+        "37",
+        "37",
+        "37",
+        "37",
+        "37",
+        "37"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36075,
+      "image_id": "fe2f51ed151aab30",
+      "image_sha256": "a83baa89b16ada858e3e896b1d1ad4ba5879bdf5965856f5aa600aef079dc165",
+      "source_index": 1473,
+      "source_prompt_with_ocr": "What is in the can?\nReference OCR token: Asani, ***, Orion, ELT, 2009, \u20b9O\u00a3E-], ALL, MALT, &, AROMA, HOP, *, 3100%\u00a32-U, RE70RE, EA, 100%, [EE\nAnswer the question using a single word or phrase.",
+      "prompt": "What is in the can?\nReference OCR token: Asani, ***, Orion, ELT, 2009, \u20b9O\u00a3E-], ALL, MALT, &, AROMA, HOP, *, 3100%\u00a32-U, RE70RE, EA, 100%, [EE\nAnswer the question using a single word or phrase.",
+      "target_answer": "orion",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            14,
+            273,
+            371,
+            404
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.29607829451560974,
+          "mean_manhattan_distance": 14.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            64,
+            366,
+            464,
+            568
+          ],
+          "anchor": 568,
+          "mean_pair_cosine": -0.03761151432991028,
+          "mean_manhattan_distance": 17.5
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            82,
+            452,
+            524,
+            541
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3574332892894745,
+          "mean_manhattan_distance": 16.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            366,
+            374,
+            464,
+            476
+          ],
+          "anchor": 476,
+          "mean_pair_cosine": -0.028046919032931328,
+          "mean_manhattan_distance": 10.666666666666666
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            296,
+            359,
+            361,
+            384
+          ],
+          "mean_question_attention": 0.01095462404191494
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            53,
+            369,
+            464,
+            575
+          ],
+          "mean_question_attention": 0.004135701805353165
+        }
+      ],
+      "selection_cosine_sha256": "a5dc0bfd0884ee7d6a787607bb11d68103cdd90731501f7327512fc1d3aa5de4",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        470,
+        291
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "orion",
+        "orion",
+        "asahi orion",
+        "malt and aroma hop",
+        "orion beer",
+        "asahi orion ",
+        "all malt & aroma hop",
+        "orion",
+        "malt & aroma hop",
+        "orion"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36043,
+      "image_id": "0112d7f151517f35",
+      "image_sha256": "f01a14cc7e1b0cfd887b6f3a62403e72dd3b33f96d76178c9cf3f0517165d512",
+      "source_index": 1441,
+      "source_prompt_with_ocr": "What is the bus number?\nReference OCR token: REFRIGERATORS, TTERAIND, 39, FRED, BROWN, UMBERLANDST,\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the bus number?\nReference OCR token: REFRIGERATORS, TTERAIND, 39, FRED, BROWN, UMBERLANDST,\nAnswer the question using a single word or phrase.",
+      "target_answer": "60",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            181,
+            274,
+            460,
+            556
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.378189355134964,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            227,
+            256,
+            524,
+            526
+          ],
+          "anchor": 256,
+          "mean_pair_cosine": 0.08717140555381775,
+          "mean_manhattan_distance": 14.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            81,
+            98,
+            481,
+            549
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.6267943978309631,
+          "mean_manhattan_distance": 23.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            227,
+            390,
+            442,
+            524
+          ],
+          "anchor": 442,
+          "mean_pair_cosine": 0.009772218763828278,
+          "mean_manhattan_distance": 13.5
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            524,
+            526,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.007892721332609653
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            5,
+            392,
+            487,
+            574
+          ],
+          "mean_question_attention": 0.0011683793272823095
+        }
+      ],
+      "selection_cosine_sha256": "78d6746445163f9ed4a757704ef89617f83e5638c69b42a5937681c9da8910c6",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29953,
+        29900
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "2209",
+        "60",
+        "2203",
+        "60",
+        "2209",
+        "60",
+        "it is 60",
+        "2201",
+        "60",
+        "60"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36166,
+      "image_id": "8bb8ecbd65b3e2ae",
+      "image_sha256": "96386b98364fbbcdf462e2f931daf33c58057e32e09a6f7d650112ed4e6f16c9",
+      "source_index": 1564,
+      "source_prompt_with_ocr": "What does the insignias say?\nReference OCR token: COUNTY, kayadams.com\nAnswer the question using a single word or phrase.",
+      "prompt": "What does the insignias say?\nReference OCR token: COUNTY, kayadams.com\nAnswer the question using a single word or phrase.",
+      "target_answer": "seal of dinwiddie county virginia",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            46,
+            284,
+            321,
+            549
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3122761845588684,
+          "mean_manhattan_distance": 17.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            317,
+            430,
+            454,
+            510
+          ],
+          "anchor": 510,
+          "mean_pair_cosine": 0.013054457493126392,
+          "mean_manhattan_distance": 15.333333333333334
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            26,
+            192,
+            508,
+            548
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.9982342720031738,
+          "mean_manhattan_distance": 23.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            158,
+            225,
+            307,
+            411
+          ],
+          "anchor": 411,
+          "mean_pair_cosine": 0.01916942000389099,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            16,
+            458,
+            524,
+            575
+          ],
+          "mean_question_attention": 0.01135055348277092
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            131,
+            474,
+            476,
+            574
+          ],
+          "mean_question_attention": 0.0007814791752025485
+        }
+      ],
+      "selection_cosine_sha256": "ce73ff8be4950ebbe74717d21adc427ab556d7cdba2092098b044c2b7ac2561b",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        409,
+        284,
+        310,
+        4538,
+        29893,
+        2205,
+        347,
+        15178,
+        10636,
+        5359,
+        423
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "seal of dinwiddle county virginia",
+        "seal of dinwiddie county virginia",
+        "seal of dinwiddie county, virginia",
+        "seal of dinwiddie county virginia",
+        "seal of dinwiddle county virginia",
+        "seal of dinwiddle county virginia  ",
+        "seal of dinwiddle county virginia",
+        "seal of dinwiddie county, virginia",
+        "seal of dinwiddie county virginia",
+        "seal of dinwiddie county virginia"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36055,
+      "image_id": "0c9f6ea418ef845c",
+      "image_sha256": "549474ca56d90f127a606e024e7eda430ce5358f33808cff570d4a0f232fb0b9",
+      "source_index": 1453,
+      "source_prompt_with_ocr": "What is the number on the player on the right?\nReference OCR token: FOUCE, 43\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the number on the player on the right?\nReference OCR token: FOUCE, 43\nAnswer the question using a single word or phrase.",
+      "target_answer": "45",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            176,
+            237,
+            386,
+            458
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3649497926235199,
+          "mean_manhattan_distance": 17.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            13,
+            118,
+            368,
+            524
+          ],
+          "anchor": 118,
+          "mean_pair_cosine": -0.006585817784070969,
+          "mean_manhattan_distance": 20.5
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            91,
+            283,
+            329,
+            438
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.28381118178367615,
+          "mean_manhattan_distance": 14.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            13,
+            171,
+            368,
+            457
+          ],
+          "anchor": 457,
+          "mean_pair_cosine": 0.0032025647815316916,
+          "mean_manhattan_distance": 17.666666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            11,
+            12,
+            13,
+            505
+          ],
+          "mean_question_attention": 0.005782186985015869
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            21,
+            499,
+            524,
+            575
+          ],
+          "mean_question_attention": 0.001547760795801878
+        }
+      ],
+      "selection_cosine_sha256": "5f74140d9189572f8e0af810b20758030c2a10fddda3bd6f25967373755fa943",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29946,
+        29945
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "45",
+        "43",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "43",
+        "45"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36401,
+      "image_id": "dd3eaed3ab17e4f1",
+      "image_sha256": "eabbc562c12ecc5900d4e974ea98139d58cfc2807cc474f295b3ef7e7a3f1964",
+      "source_index": 1799,
+      "source_prompt_with_ocr": "What state does the man play for?\nReference OCR token: TEXAS, EKAS\nAnswer the question using a single word or phrase.",
+      "prompt": "What state does the man play for?\nReference OCR token: TEXAS, EKAS\nAnswer the question using a single word or phrase.",
+      "target_answer": "texas",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            191,
+            204,
+            244,
+            515
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2594716548919678,
+          "mean_manhattan_distance": 17.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            258,
+            476,
+            488,
+            493
+          ],
+          "anchor": 493,
+          "mean_pair_cosine": 0.051189955323934555,
+          "mean_manhattan_distance": 12.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            34,
+            132,
+            242,
+            392
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.32087087631225586,
+          "mean_manhattan_distance": 13.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            35,
+            356,
+            476,
+            488
+          ],
+          "anchor": 356,
+          "mean_pair_cosine": -0.019460147246718407,
+          "mean_manhattan_distance": 17.833333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            165,
+            432,
+            472,
+            488
+          ],
+          "mean_question_attention": 0.010299816727638245
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            476,
+            524,
+            571,
+            575
+          ],
+          "mean_question_attention": 0.0015081719029694796
+        }
+      ],
+      "selection_cosine_sha256": "3d68a9ad73086df7713ebc9268a072e44b97fba91eea730b3d983fc9519ba71e",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        19696,
+        294
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "texas",
+        "texas",
+        "texas",
+        "texas",
+        "texas",
+        "texas\\",
+        "texas ",
+        "texas",
+        "texas",
+        "texas"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36113,
+      "image_id": "e153cbe601bf65aa",
+      "image_sha256": "e502327d1243b5d545439ac010d5c990318a85893bdbd1684ea2e29199f9d8f2",
+      "source_index": 1511,
+      "source_prompt_with_ocr": "What is the time?\nReference OCR token: 6\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the time?\nReference OCR token: 6\nAnswer the question using a single word or phrase.",
+      "target_answer": "12:50",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            71,
+            400,
+            467,
+            538
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.462105393409729,
+          "mean_manhattan_distance": 17.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            227,
+            257,
+            516,
+            559
+          ],
+          "anchor": 257,
+          "mean_pair_cosine": 0.0898662805557251,
+          "mean_manhattan_distance": 14.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            14,
+            160,
+            381,
+            424
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5045270323753357,
+          "mean_manhattan_distance": 13.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            71,
+            199,
+            282,
+            286
+          ],
+          "anchor": 282,
+          "mean_pair_cosine": 0.1179557666182518,
+          "mean_manhattan_distance": 13.666666666666666
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            13,
+            440,
+            516,
+            559
+          ],
+          "mean_question_attention": 0.005797560792416334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            12,
+            519,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.001621730043552816
+        }
+      ],
+      "selection_cosine_sha256": "ff17151792c8513d69b16a74b2f52441afbbc1b76850337c83e1c397d645138f",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29896,
+        29906,
+        29901,
+        29945,
+        29900
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "12:50",
+        "1:50",
+        "12:50",
+        "12:50",
+        "12:50",
+        "12:50",
+        "1:50",
+        "10:05",
+        "12:50",
+        "12:50"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36575,
+      "image_id": "114902a59f068716",
+      "image_sha256": "babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640",
+      "source_index": 1973,
+      "source_prompt_with_ocr": "What is the name on the formost bottle?\nReference OCR token: Entrada, ENS, NATIVA, Tirney, MALBEC, RESERVA, TOTE\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the name on the formost bottle?\nReference OCR token: Entrada, ENS, NATIVA, Tirney, MALBEC, RESERVA, TOTE\nAnswer the question using a single word or phrase.",
+      "target_answer": "entrada",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            62,
+            168,
+            410,
+            476
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.28697702288627625,
+          "mean_manhattan_distance": 22.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            154,
+            175,
+            324,
+            546
+          ],
+          "anchor": 546,
+          "mean_pair_cosine": -0.03637201711535454,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            131,
+            325,
+            523,
+            541
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2568361163139343,
+          "mean_manhattan_distance": 13.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            60,
+            154,
+            294,
+            530
+          ],
+          "anchor": 60,
+          "mean_pair_cosine": -0.03297661617398262,
+          "mean_manhattan_distance": 16.666666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            113,
+            154,
+            477,
+            543
+          ],
+          "mean_question_attention": 0.016919104382395744
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            530,
+            532,
+            534,
+            575
+          ],
+          "mean_question_attention": 0.0017763837240636349
+        }
+      ],
+      "selection_cosine_sha256": "b8d6fbd298fae8e22a03f2141479550ddcccfd064f0f403801573a50161892f3",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        9953,
+        1114
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "entrada",
+        "entrada",
+        "entrada",
+        "entrada",
+        "nativa",
+        "entrada",
+        "entrada malbec",
+        "entrada",
+        "entrada",
+        "entrada"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36330,
+      "image_id": "f9274821ee154508",
+      "image_sha256": "3eaa1eccd43ade899f9fca1df9ed3a0b9f5a061c91700c78bc9ccaa668da3afa",
+      "source_index": 1728,
+      "source_prompt_with_ocr": "What is the page number?\nReference OCR token: u, Crienit, las, sole, l, sale, all, KiSl, a, lrie, los, ,, udy., lel,, asmey, ii, yanl, ials, iis, Splbi, Jyaal, il,,,,, elodtS, ull, tl,, oni, is, JJ, spicy, Sjilay, ialil, Uj, tanll,, sly, Laiy, JsjeJl, ymall, i,N, Gil, Gll, shatiNl,, sUilla, Seapeyi, Lgols, ilee, (Jls), ioe, ihil, in, Galll, wisi, of, Ua, Blammii, ale, iey, ill, tew, sille, il., i, Sel\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the page number?\nReference OCR token: u, Crienit, las, sole, l, sale, all, KiSl, a, lrie, los, ,, udy., lel,, asmey, ii, yanl, ials, iis, Splbi, Jyaal, il,,,,, elodtS, ull, tl,, oni, is, JJ, spicy, Sjilay, ialil, Uj, tanll,, sly, Laiy, JsjeJl, ymall, i,N, Gil, Gll, shatiNl,, sUilla, Seapeyi, Lgols, ilee, (Jls), ioe, ihil, in, Galll, wisi, of, Ua, Blammii, ale, iey, ill, tew, sille, il., i, Sel\nAnswer the question using a single word or phrase.",
+      "target_answer": "9",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            185,
+            250,
+            270,
+            332
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.45003625750541687,
+          "mean_manhattan_distance": 11.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            57,
+            65,
+            205,
+            452
+          ],
+          "anchor": 205,
+          "mean_pair_cosine": 0.055426958948373795,
+          "mean_manhattan_distance": 15.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            33,
+            376,
+            434,
+            497
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3753179609775543,
+          "mean_manhattan_distance": 18.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            8,
+            59,
+            452,
+            541
+          ],
+          "anchor": 8,
+          "mean_pair_cosine": 0.00651860237121582,
+          "mean_manhattan_distance": 20.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            342,
+            359,
+            452,
+            545
+          ],
+          "mean_question_attention": 0.01793203502893448
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            212,
+            571,
+            572,
+            575
+          ],
+          "mean_question_attention": 0.0013264494482427835
+        }
+      ],
+      "selection_cosine_sha256": "36dc7dfb32259c21e2f80c8a4674f94a686276a32981f6c316e749d07b3c7be3",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29929
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9 ",
+        "9",
+        "9",
+        "9"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36811,
+      "image_id": "cd8cc54debd9ff8b",
+      "image_sha256": "cac3a6f466742df84202a56bde8e92b2fc001c8e8bc2abcceb3488ffe58d8b43",
+      "source_index": 2209,
+      "source_prompt_with_ocr": "What is the brand of the watch?\nReference OCR token: 12, B, BLA, BLANCPAIN, PAIN, St, 3, Fifty, oms, 300m/1, Oft, 30, SWISS, 6, MADE\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the brand of the watch?\nReference OCR token: 12, B, BLA, BLANCPAIN, PAIN, St, 3, Fifty, oms, 300m/1, Oft, 30, SWISS, 6, MADE\nAnswer the question using a single word or phrase.",
+      "target_answer": "blancpain",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            56,
+            125,
+            182,
+            375
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.31537842750549316,
+          "mean_manhattan_distance": 12.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            13,
+            67,
+            133,
+            252
+          ],
+          "anchor": 67,
+          "mean_pair_cosine": -0.03175557777285576,
+          "mean_manhattan_distance": 9.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            109,
+            116,
+            336,
+            380
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.34720638394355774,
+          "mean_manhattan_distance": 18.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            11,
+            72,
+            163,
+            376
+          ],
+          "anchor": 376,
+          "mean_pair_cosine": 0.03322326019406319,
+          "mean_manhattan_distance": 18.333333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            11,
+            13,
+            525,
+            559
+          ],
+          "mean_question_attention": 0.008808544836938381
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            12,
+            163,
+            406,
+            575
+          ],
+          "mean_question_attention": 0.0014429501025006175
+        }
+      ],
+      "selection_cosine_sha256": "44301f9c3aa062bc9e3aa33f23450855b9236ea60dd45a3ba27332debd7498e4",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        28099,
+        29886,
+        475
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "ib",
+        "blancpain",
+        "blancpain",
+        "blancpain",
+        "blancpain",
+        "blancpain",
+        "blancpain",
+        "blancpain",
+        "blancpain",
+        "blanc pain"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36828,
+      "image_id": "0eaec11e9457642f",
+      "image_sha256": "63a927eb9f79b58ae9cb5cb6869fcfa108eb09fc1579b9cbded4f88696665312",
+      "source_index": 2226,
+      "source_prompt_with_ocr": "What date is on the billboard?\nReference OCR token: Southway, THE, FINAL, COURTDOWN!, OWN!, Housing, Trust, IT'S, COUNT, Launches, 26th, November, Working, Partnership, MANCHESTER, 68, 10D\nAnswer the question using a single word or phrase.",
+      "prompt": "What date is on the billboard?\nReference OCR token: Southway, THE, FINAL, COURTDOWN!, OWN!, Housing, Trust, IT'S, COUNT, Launches, 26th, November, Working, Partnership, MANCHESTER, 68, 10D\nAnswer the question using a single word or phrase.",
+      "target_answer": "26th november",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            115,
+            326,
+            476,
+            573
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.370939165353775,
+          "mean_manhattan_distance": 14.166666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            160,
+            325,
+            395,
+            569
+          ],
+          "anchor": 569,
+          "mean_pair_cosine": -0.03787503391504288,
+          "mean_manhattan_distance": 12.5
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            163,
+            259,
+            328,
+            429
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.17593704164028168,
+          "mean_manhattan_distance": 8.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            138,
+            220,
+            524,
+            526
+          ],
+          "anchor": 524,
+          "mean_pair_cosine": -0.02104373835027218,
+          "mean_manhattan_distance": 19.333333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            524,
+            526,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.00840406958013773
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            324,
+            325,
+            326,
+            574
+          ],
+          "mean_question_attention": 0.0008570575155317783
+        }
+      ],
+      "selection_cosine_sha256": "c6013c307e667952823ee923ae267cbb014a459563a51ff5ae675625bc304b33",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29906,
+        29953,
+        386,
+        14530
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "office depot",
+        "november 26th",
+        "november 26th",
+        "november 26th",
+        "november 26",
+        "26th november",
+        "26th november",
+        "november 26th",
+        "26th november",
+        "26th november"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36851,
+      "image_id": "6e216247183421fd",
+      "image_sha256": "cfda6b26dbb1332c6643afc1b22a9c13c63cb89b86d4fd302035c36db54f1a59",
+      "source_index": 2249,
+      "source_prompt_with_ocr": "What type of beverage is this?\nReference OCR token: \nAnswer the question using a single word or phrase.",
+      "prompt": "What type of beverage is this?\nReference OCR token: \nAnswer the question using a single word or phrase.",
+      "target_answer": "skol",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            81,
+            209,
+            340,
+            481
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.26959434151649475,
+          "mean_manhattan_distance": 18.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            204,
+            241,
+            429,
+            559
+          ],
+          "anchor": 241,
+          "mean_pair_cosine": 0.08635406941175461,
+          "mean_manhattan_distance": 19.5
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            21,
+            102,
+            138,
+            269
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.16716457903385162,
+          "mean_manhattan_distance": 15.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            278,
+            429,
+            463,
+            566
+          ],
+          "anchor": 566,
+          "mean_pair_cosine": 0.009617229923605919,
+          "mean_manhattan_distance": 13.333333333333334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            429,
+            476,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.007208797615021467
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            11,
+            463,
+            570,
+            574
+          ],
+          "mean_question_attention": 0.0007270403439179063
+        }
+      ],
+      "selection_cosine_sha256": "2c4c8a6cbca3b2f16255792199b7f6f630accab459b59c3168a63000ed1ba3c1",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        2071,
+        324
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "skol",
+        "skol",
+        "skol",
+        "skol",
+        "skol",
+        "skql",
+        "beer",
+        "beer",
+        "skol",
+        "soda"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36836,
+      "image_id": "dcc5cbc9e4825377",
+      "image_sha256": "e921bce3fb1a5b56027ecbb3af0323df61301e95b3924e0a852fbd50e0593cc2",
+      "source_index": 2234,
+      "source_prompt_with_ocr": "When was this brand established?\nReference OCR token: SMOKED, CONDITI, CONDIT, OTTLE, CONDITIONED, Bo, EA!!, ESTD, @, U, YOUNG, YOUN, PEC, NL, YOUNG'S, LOND, AL, LOND, SPECIAL, ALE, STEBUTTLE, LONDON, SPECIAL, ALE, ALE, MATUREDLIVE, TEEBeTL, MATURED-LVEICOS, BOTTLE, FRESIS, ALE\nAnswer the question using a single word or phrase.",
+      "prompt": "When was this brand established?\nReference OCR token: SMOKED, CONDITI, CONDIT, OTTLE, CONDITIONED, Bo, EA!!, ESTD, @, U, YOUNG, YOUN, PEC, NL, YOUNG'S, LOND, AL, LOND, SPECIAL, ALE, STEBUTTLE, LONDON, SPECIAL, ALE, ALE, MATUREDLIVE, TEEBeTL, MATURED-LVEICOS, BOTTLE, FRESIS, ALE\nAnswer the question using a single word or phrase.",
+      "target_answer": "1831",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            170,
+            283,
+            445,
+            528
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3649323880672455,
+          "mean_manhattan_distance": 20.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            33,
+            220,
+            378,
+            438
+          ],
+          "anchor": 378,
+          "mean_pair_cosine": 0.04200730100274086,
+          "mean_manhattan_distance": 17.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            41,
+            113,
+            433,
+            495
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.36519134044647217,
+          "mean_manhattan_distance": 20.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            21,
+            220,
+            234,
+            438
+          ],
+          "anchor": 21,
+          "mean_pair_cosine": -0.002642114879563451,
+          "mean_manhattan_distance": 19.5
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            182,
+            220,
+            354,
+            501
+          ],
+          "mean_question_attention": 0.010811759158968925
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            345,
+            438,
+            569,
+            573
+          ],
+          "mean_question_attention": 0.0010428527602925897
+        }
+      ],
+      "selection_cosine_sha256": "c24d06953d094ada3ee63f9ac7543bf8c9c3aeb7d3fd356671f6de0a7358e014",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29896,
+        29947,
+        29941,
+        29896
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1831",
+        "1834",
+        "london",
+        "1831",
+        " daily",
+        "1831",
+        "1831",
+        "1831",
+        "1831",
+        "it was established in 1831."
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37023,
+      "image_id": "ff3ead2112f2f3f7",
+      "image_sha256": "223d5bbc38dac58baef657c4f383faf24845d02aa7573bccf2259a99991ef67c",
+      "source_index": 2421,
+      "source_prompt_with_ocr": "What does the white card say?\nReference OCR token: LSE, DEDT, SKP, EER, encro, 80, astas, SOTE., No, te, gnoro, Estoy, notas, 5.0, Esto, SLOy, e0, naciend, haciendo, Ever, not\nAnswer the question using a single word or phrase.",
+      "prompt": "What does the white card say?\nReference OCR token: LSE, DEDT, SKP, EER, encro, 80, astas, SOTE., No, te, gnoro, Estoy, notas, 5.0, Esto, SLOy, e0, naciend, haciendo, Ever, not\nAnswer the question using a single word or phrase.",
+      "target_answer": "no te ignoro estoy haciendo notas en evernote",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            30,
+            71,
+            263,
+            459
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3155529499053955,
+          "mean_manhattan_distance": 23.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            24,
+            132,
+            458,
+            559
+          ],
+          "anchor": 24,
+          "mean_pair_cosine": 0.0004720594733953476,
+          "mean_manhattan_distance": 20.166666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            224,
+            352,
+            443,
+            458
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2885728180408478,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            1,
+            337,
+            458,
+            559
+          ],
+          "anchor": 337,
+          "mean_pair_cosine": 0.05362510308623314,
+          "mean_manhattan_distance": 15.5
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            5,
+            13,
+            212,
+            559
+          ],
+          "mean_question_attention": 0.009145553223788738
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            2,
+            458,
+            542,
+            575
+          ],
+          "mean_question_attention": 0.0021818794775754213
+        }
+      ],
+      "selection_cosine_sha256": "535ad3536800d7f2ce5602a1a17715fe9693ca3e8549f850914a2b5a55606b40",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        694,
+        734,
+        5330,
+        5801,
+        707,
+        12602,
+        447,
+        27182,
+        451,
+        294,
+        427,
+        321,
+        3228,
+        866
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "answering does not require reading text in the image",
+        "evernote",
+        "no te ignors estoy haciendo notas en evernote",
+        "no te ignoro. estoy haciendo notas en evernote.",
+        "unanswerable",
+        "no te ignoro estoy haciendo notas en evernote",
+        "no te ignoro estoy",
+        "no te ignoc estoy haciendo potas en everanc",
+        "no ti ignoro estoy haciendo notas en everntoro",
+        "no le ignore. estoy haciendo notas en evernote"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 36909,
+      "image_id": "58eec0b35fbbbc6d",
+      "image_sha256": "ae558776d40ec93ab27da2d68087791e74c497f37eb3c9354340bf8e3429f418",
+      "source_index": 2307,
+      "source_prompt_with_ocr": "What year is displayed on his shirt?\nReference OCR token: LAGRS, 201, XPLUNE, 200, S\nAnswer the question using a single word or phrase.",
+      "prompt": "What year is displayed on his shirt?\nReference OCR token: LAGRS, 201, XPLUNE, 200, S\nAnswer the question using a single word or phrase.",
+      "target_answer": "2014",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            10,
+            59,
+            425,
+            519
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.6550076603889465,
+          "mean_manhattan_distance": 17.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            53,
+            200,
+            292,
+            368
+          ],
+          "anchor": 200,
+          "mean_pair_cosine": -0.022287195548415184,
+          "mean_manhattan_distance": 9.666666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            245,
+            414,
+            451,
+            478
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2461090087890625,
+          "mean_manhattan_distance": 15.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            1,
+            219,
+            306,
+            392
+          ],
+          "anchor": 1,
+          "mean_pair_cosine": 0.010010438971221447,
+          "mean_manhattan_distance": 17.833333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            5,
+            53,
+            219,
+            360
+          ],
+          "mean_question_attention": 0.009761905297636986
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            521,
+            533,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.0014650487573817372
+        }
+      ],
+      "selection_cosine_sha256": "db879ad60aba53d85d9ac491459bf3b3fa23df1bf8c712a08c783786707beb96",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29906,
+        29900,
+        29896,
+        29946
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37059,
+      "image_id": "4fec049ce9dde806",
+      "image_sha256": "7b70b74b194b0e646b84a01bffbe750f192ac9cfed21b34c61da4dc46e58aade",
+      "source_index": 2457,
+      "source_prompt_with_ocr": "What date was the memo released?\nReference OCR token: DEPARTMENT, JUSTICE, enESPANOL, RESOURCE, meOfficeofPublicAffairs, JUSTICENEWS, Department, Justice, OfficePublicAffairs, FORIMMEDIATERELEASE, Thursday,, December18, 2014, Attorney, General, Holder, Directs, Identity, Sex, Employment, New, Department, Justice, andU.S., Attorneys, Attorney, General, announce, thatthe, Departmentof, Justice, ketheposition, litigation, thatthe, protection, ofheCivi, imination, individual's, identity, including, transgender, informed, Department, component, United, prohibition, against, discrimination, basedon, identity, including, crimination,, reversing, Department, position, employers, discriminatein, employment, ensure, protections, Actof196, extended, thosewhosuffer, discrimination, identity., aidAttorney, General, GeneralHolder., treatment, allclaimants, Anditreaffirms, Justice, Department's, commitment, protecting, civilrights, Americans.\nAnswer the question using a single word or phrase.",
+      "prompt": "What date was the memo released?\nReference OCR token: DEPARTMENT, JUSTICE, enESPANOL, RESOURCE, meOfficeofPublicAffairs, JUSTICENEWS, Department, Justice, OfficePublicAffairs, FORIMMEDIATERELEASE, Thursday,, December18, 2014, Attorney, General, Holder, Directs, Identity, Sex, Employment, New, Department, Justice, andU.S., Attorneys, Attorney, General, announce, thatthe, Departmentof, Justice, ketheposition, litigation, thatthe, protection, ofheCivi, imination, individual's, identity, including, transgender, informed, Department, component, United, prohibition, against, discrimination, basedon, identity, including, crimination,, reversing, Department, position, employers, discriminatein, employment, ensure, protections, Actof196, extended, thosewhosuffer, discrimination, identity., aidAttorney, General, GeneralHolder., treatment, allclaimants, Anditreaffirms, Justice, Department's, commitment, protecting, civilrights, Americans.\nAnswer the question using a single word or phrase.",
+      "target_answer": "thursday december 18 2014",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            308,
+            501,
+            507,
+            518
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3393881618976593,
+          "mean_manhattan_distance": 14.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            10,
+            30,
+            255,
+            341
+          ],
+          "anchor": 30,
+          "mean_pair_cosine": -0.007492750883102417,
+          "mean_manhattan_distance": 14.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            338,
+            359,
+            566,
+            574
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.40398457646369934,
+          "mean_manhattan_distance": 17.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            43,
+            232,
+            317,
+            463
+          ],
+          "anchor": 463,
+          "mean_pair_cosine": 0.013244894333183765,
+          "mean_manhattan_distance": 18.166666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            10,
+            43,
+            232,
+            575
+          ],
+          "mean_question_attention": 0.010776728391647339
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            246,
+            317,
+            319,
+            574
+          ],
+          "mean_question_attention": 0.0008362209191545844
+        }
+      ],
+      "selection_cosine_sha256": "1860c7096925a36dd45592b7080eea4052a7e21fffb3929f35088ed52c152d7a",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        266,
+        1295,
+        3250,
+        13034,
+        29871,
+        29896,
+        29947,
+        29871,
+        29906,
+        29900,
+        29896,
+        29946
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "december 18th",
+        "thursday, december 18, 2014",
+        "december 18, 2014",
+        "thursday, december 18, 2014",
+        "december 18 2014",
+        "thursday, december 18, 2014",
+        "thursday, december 18, 2014",
+        "december 18 2014",
+        "thursday, december 18, 2014",
+        "december 18, 2014"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37272,
+      "image_id": "0837dd5c9895cf65",
+      "image_sha256": "065c08419b66bfd3524b6b867c78fa9c90120b1c005668f1dad1ce4c6557b5ad",
+      "source_index": 2670,
+      "source_prompt_with_ocr": "What's the number on the right side?\nReference OCR token: ARKADA, SOCIAL, *, DES-KONTROL, FAIDOSKADA, BOE, CINDUSAHUP, ANTI, TI-SOZI, AL, OG-XI-183, Jam, aretoa, 22:.30h, Aurrez, 7\u20ac, Takilan, 100\nAnswer the question using a single word or phrase.",
+      "prompt": "What's the number on the right side?\nReference OCR token: ARKADA, SOCIAL, *, DES-KONTROL, FAIDOSKADA, BOE, CINDUSAHUP, ANTI, TI-SOZI, AL, OG-XI-183, Jam, aretoa, 22:.30h, Aurrez, 7\u20ac, Takilan, 100\nAnswer the question using a single word or phrase.",
+      "target_answer": "1199",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            48,
+            323,
+            353,
+            570
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3229336440563202,
+          "mean_manhattan_distance": 20.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            65,
+            145,
+            202,
+            293
+          ],
+          "anchor": 65,
+          "mean_pair_cosine": 0.026857204735279083,
+          "mean_manhattan_distance": 14.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            167,
+            187,
+            248,
+            461
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.31689974665641785,
+          "mean_manhattan_distance": 17.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            145,
+            155,
+            218,
+            276
+          ],
+          "anchor": 155,
+          "mean_pair_cosine": 0.02664705365896225,
+          "mean_manhattan_distance": 10.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            145,
+            421,
+            479,
+            575
+          ],
+          "mean_question_attention": 0.007471409626305103
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            499,
+            524,
+            570,
+            574
+          ],
+          "mean_question_attention": 0.0014101085253059864
+        }
+      ],
+      "selection_cosine_sha256": "890b2f3c44af825daea4b8ed5db6f1341ac91fff110eb28545f57826e881df22",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29896,
+        29896,
+        29929,
+        29929
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1199",
+        "1199",
+        "1199",
+        "1199",
+        "1199",
+        "ambulance",
+        "1199",
+        "1199",
+        "1199",
+        "1199"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37095,
+      "image_id": "724d582a1fb6c06d",
+      "image_sha256": "706a0ed7831f80f20dae6300b74ebb17744e7fc67ad10d5e68acb6f00984d9fb",
+      "source_index": 2493,
+      "source_prompt_with_ocr": "What's written on the crowd barrier?\nReference OCR token: OSENAL, OM/J, MIOR, GUNNERS, WW.WA, A\nAnswer the question using a single word or phrase.",
+      "prompt": "What's written on the crowd barrier?\nReference OCR token: OSENAL, OM/J, MIOR, GUNNERS, WW.WA, A\nAnswer the question using a single word or phrase.",
+      "target_answer": "arsenalcom junior gunners",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            18,
+            244,
+            476,
+            518
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2256527990102768,
+          "mean_manhattan_distance": 20.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            139,
+            221,
+            454,
+            474
+          ],
+          "anchor": 221,
+          "mean_pair_cosine": 0.005910657811909914,
+          "mean_manhattan_distance": 17.166666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            23,
+            201,
+            415,
+            469
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.21323055028915405,
+          "mean_manhattan_distance": 19.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            245,
+            474,
+            531,
+            559
+          ],
+          "anchor": 531,
+          "mean_pair_cosine": -4.6543776988983154e-05,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            139,
+            474,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.011181284673511982
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            29,
+            463,
+            475,
+            574
+          ],
+          "mean_question_attention": 0.001519612269476056
+        }
+      ],
+      "selection_cosine_sha256": "644f4c4a26a0195d975d4d098361eaf06ff1aabaab900a24bf61c6973b0da23d",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        564,
+        4881,
+        284,
+        510,
+        20183,
+        330,
+        5963,
+        414
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "arsenal.com/juniorgunners",
+        "arsenal.com/junior gunners",
+        "arsenal.com/juniorcunners",
+        "arsenal.com/junior gunners",
+        "arsenal.com/juniorcunners",
+        "arsenal.com/junior gunners",
+        "arsenal.com/juniorgunners",
+        "arsenal.com/juniorgunners",
+        "gunners",
+        "arsenal com junior cunners"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37326,
+      "image_id": "540dc44fffa3c95f",
+      "image_sha256": "247d2b3385861ab09fd832258d9a1eba9c5a5c23717d878d4ff897427a1b9cad",
+      "source_index": 2724,
+      "source_prompt_with_ocr": "What is the percent alcohol by volume?\nReference OCR token: hOMAS, BE, EC, Blumde, ne, Iurgngne, aThomas, RECKET, telaboriselon, nethodes, aditionnelles, absencede, naturellement, salied, 33d\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the percent alcohol by volume?\nReference OCR token: hOMAS, BE, EC, Blumde, ne, Iurgngne, aThomas, RECKET, telaboriselon, nethodes, aditionnelles, absencede, naturellement, salied, 33d\nAnswer the question using a single word or phrase.",
+      "target_answer": "6.5%",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            77,
+            180,
+            475,
+            546
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5485082268714905,
+          "mean_manhattan_distance": 19.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            60,
+            92,
+            288,
+            319
+          ],
+          "anchor": 92,
+          "mean_pair_cosine": 0.048089489340782166,
+          "mean_manhattan_distance": 17.833333333333332
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            103,
+            142,
+            235,
+            537
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.25258150696754456,
+          "mean_manhattan_distance": 18.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            288,
+            318,
+            490,
+            492
+          ],
+          "anchor": 492,
+          "mean_pair_cosine": -0.028682364150881767,
+          "mean_manhattan_distance": 11.833333333333334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            288,
+            361,
+            409,
+            469
+          ],
+          "mean_question_attention": 0.008174359798431396
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            60,
+            559,
+            573,
+            575
+          ],
+          "mean_question_attention": 0.0009514460107311606
+        }
+      ],
+      "selection_cosine_sha256": "84a00491ea25dd0dd21e3cd9c8ca468b8f1f4c301a9d01ca86af89fae11efd47",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29953,
+        29889,
+        29945,
+        29995
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "6.5%",
+        "6.5%",
+        "6.5%",
+        "6.5%",
+        "6.5",
+        "6.5",
+        "6.5",
+        ".65",
+        "6.5%",
+        "6.5"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37636,
+      "image_id": "03e1f9d4a0d592ba",
+      "image_sha256": "73cbfade1a272ae10f5c40db965fa8108ffba0c49a41561aee2dd38dae41a382",
+      "source_index": 3034,
+      "source_prompt_with_ocr": "What are the names of the sodas represented by these bottles?\nReference OCR token: GPL8, PINUT, PEPSI-COU, Pirato, Pepsi, RO, CocaCol, Coke, SMFLOZ, DEPOSIT*, 10\nAnswer the question using a single word or phrase.",
+      "prompt": "What are the names of the sodas represented by these bottles?\nReference OCR token: GPL8, PINUT, PEPSI-COU, Pirato, Pepsi, RO, CocaCol, Coke, SMFLOZ, DEPOSIT*, 10\nAnswer the question using a single word or phrase.",
+      "target_answer": "coca cola pepsi rc",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            220,
+            375,
+            393,
+            478
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.39103901386260986,
+          "mean_manhattan_distance": 15.166666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            67,
+            109,
+            269,
+            358
+          ],
+          "anchor": 109,
+          "mean_pair_cosine": -0.007167242933064699,
+          "mean_manhattan_distance": 16.666666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            94,
+            146,
+            151,
+            182
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.14716969430446625,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            78,
+            195,
+            325,
+            329
+          ],
+          "anchor": 325,
+          "mean_pair_cosine": 0.014975749887526035,
+          "mean_manhattan_distance": 14.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            358,
+            457,
+            538,
+            559
+          ],
+          "mean_question_attention": 0.014161856845021248
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            510,
+            524,
+            526,
+            575
+          ],
+          "mean_question_attention": 0.0021246953401714563
+        }
+      ],
+      "selection_cosine_sha256": "a5a0e8d1de5bcd21f4a11edce343e53641b01c0424498b5672e6b427d6978148",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        274,
+        6400,
+        784,
+        29874,
+        1236,
+        6134,
+        364,
+        29883
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "coca cola pepsi cola rc pepsi coke",
+        "coca cola, pepsi, rc, coke",
+        "coca-cola, pepsi cola, rc",
+        "coca-cola, pepsi, rc",
+        "coca cola, pepsi, rc",
+        "coca cola pepsi cola rc coke",
+        "coca-cola, pepsi, rc ",
+        "coca cola and pepsi and rc",
+        "cocacola pepsi",
+        "coca cola, pepsi, rc"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37569,
+      "image_id": "00618561e219c7f8",
+      "image_sha256": "b1a24cee3c81b91c94978cd4acaa2163b144cf4bb269a0bb69a87603e71f19dd",
+      "source_index": 2967,
+      "source_prompt_with_ocr": "What day is it?\nReference OCR token: ORNAMENT\nAnswer the question using a single word or phrase.",
+      "prompt": "What day is it?\nReference OCR token: ORNAMENT\nAnswer the question using a single word or phrase.",
+      "target_answer": "66",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            199,
+            228,
+            286,
+            504
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.1847401261329651,
+          "mean_manhattan_distance": 18.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            160,
+            222,
+            281,
+            558
+          ],
+          "anchor": 160,
+          "mean_pair_cosine": 0.02675505541265011,
+          "mean_manhattan_distance": 16.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            184,
+            323,
+            343,
+            467
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5328889489173889,
+          "mean_manhattan_distance": 10.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            220,
+            300,
+            368,
+            558
+          ],
+          "anchor": 300,
+          "mean_pair_cosine": 0.006924403365701437,
+          "mean_manhattan_distance": 11.833333333333334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            7,
+            213,
+            558,
+            575
+          ],
+          "mean_question_attention": 0.008268758654594421
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            498,
+            499,
+            570,
+            574
+          ],
+          "mean_question_attention": 0.001525142346508801
+        }
+      ],
+      "selection_cosine_sha256": "f72d304bbaadb90df871a9eeca4aaa18ecf9bcd670547bd774d79bbe52edc122",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29953,
+        29953
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "66",
+        "66",
+        "day 66",
+        "day 66",
+        "not just for hippies anymore!",
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37645,
+      "image_id": "c31085d8f3cde533",
+      "image_sha256": "69a42bf7d352ec0ef29b0274be9b5d1418bcb23cc7b656340aff408efa2cc378",
+      "source_index": 3043,
+      "source_prompt_with_ocr": "What letter is in the green block?\nReference OCR token: ARISExpress2, [(Untitled)], Insert, Arrange, Window, Y60E, X5G0, B, 120%, 45, oceslandscape1, Process, nsertSmart, SmartDesign', Proces, Process, Process\nAnswer the question using a single word or phrase.",
+      "prompt": "What letter is in the green block?\nReference OCR token: ARISExpress2, [(Untitled)], Insert, Arrange, Window, Y60E, X5G0, B, 120%, 45, oceslandscape1, Process, nsertSmart, SmartDesign', Proces, Process, Process\nAnswer the question using a single word or phrase.",
+      "target_answer": "process",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            46,
+            130,
+            358,
+            359
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.16237184405326843,
+          "mean_manhattan_distance": 14.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            16,
+            193,
+            306,
+            552
+          ],
+          "anchor": 306,
+          "mean_pair_cosine": -0.0006942960317246616,
+          "mean_manhattan_distance": 23.666666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            389,
+            419,
+            523,
+            530
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.33501991629600525,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            23,
+            311,
+            465,
+            558
+          ],
+          "anchor": 311,
+          "mean_pair_cosine": 0.040699269622564316,
+          "mean_manhattan_distance": 23.5
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            16,
+            19,
+            270,
+            558
+          ],
+          "mean_question_attention": 0.0062247347086668015
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            465,
+            470,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.001477332436479628
+        }
+      ],
+      "selection_cosine_sha256": "43924c55cf1e7f67496ddfa30b8b06cfc31af9ea76ccd76d2927e53fa2c0266d",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        1889
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "process",
+        "process",
+        "process",
+        "process",
+        "p",
+        "process",
+        "process",
+        "process",
+        "process",
+        "p"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37816,
+      "image_id": "46759c073f68adb2",
+      "image_sha256": "17b0bc30fe202effe2c6891ba0a81949d28458278039f8dec53c2a00e00e2a1c",
+      "source_index": 3214,
+      "source_prompt_with_ocr": "What time is it on the clock in the upper right of the monitor?\nReference OCR token: temetExplerer, renleep, WindowsEiplerer, WE, ATS, 59911I3, 12, Containerbestellen, ministratie, Nieuwtabblad-G, FUJITSUMENS\nAnswer the question using a single word or phrase.",
+      "prompt": "What time is it on the clock in the upper right of the monitor?\nReference OCR token: temetExplerer, renleep, WindowsEiplerer, WE, ATS, 59911I3, 12, Containerbestellen, ministratie, Nieuwtabblad-G, FUJITSUMENS\nAnswer the question using a single word or phrase.",
+      "target_answer": "1:20",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            107,
+            136,
+            503,
+            569
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.24303992092609406,
+          "mean_manhattan_distance": 18.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            248,
+            250,
+            367,
+            447
+          ],
+          "anchor": 447,
+          "mean_pair_cosine": 0.08440444618463516,
+          "mean_manhattan_distance": 9.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            145,
+            254,
+            263,
+            446
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2157301902770996,
+          "mean_manhattan_distance": 17.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            93,
+            155,
+            250,
+            406
+          ],
+          "anchor": 155,
+          "mean_pair_cosine": 0.08078408241271973,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            10,
+            93,
+            538,
+            559
+          ],
+          "mean_question_attention": 0.005974031984806061
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            5,
+            13,
+            375,
+            575
+          ],
+          "mean_question_attention": 0.0013125567929819226
+        }
+      ],
+      "selection_cosine_sha256": "bad1aa1ddbd9e543e397c52f42f534db2709f8fb1dac6204bca4d2a112702599",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29896,
+        29901,
+        29906,
+        29900
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20",
+        "1:20"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37690,
+      "image_id": "f76db9cbeb6634c4",
+      "image_sha256": "ff89587269f5446678439160eab783288789ee0f44c1ec6e57efa39f7cbad6d8",
+      "source_index": 3088,
+      "source_prompt_with_ocr": "What does the quote say?\nReference OCR token: dawn, I'S, NOT, ENOVH, STEPH, TOBE, BE, COMPASSION, OU, MUST, AT\nAnswer the question using a single word or phrase.",
+      "prompt": "What does the quote say?\nReference OCR token: dawn, I'S, NOT, ENOVH, STEPH, TOBE, BE, COMPASSION, OU, MUST, AT\nAnswer the question using a single word or phrase.",
+      "target_answer": "it is not enough to be compassionate you must act",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            42,
+            52,
+            169,
+            232
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.31747910380363464,
+          "mean_manhattan_distance": 15.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            114,
+            132,
+            337,
+            362
+          ],
+          "anchor": 337,
+          "mean_pair_cosine": -0.030809814110398293,
+          "mean_manhattan_distance": 17.166666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            72,
+            293,
+            436,
+            477
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.38342902064323425,
+          "mean_manhattan_distance": 19.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            81,
+            374,
+            467,
+            541
+          ],
+          "anchor": 467,
+          "mean_pair_cosine": 0.027991855517029762,
+          "mean_manhattan_distance": 13.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            2,
+            71,
+            362,
+            385
+          ],
+          "mean_question_attention": 0.014223753474652767
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            502,
+            541,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.0025821146555244923
+        }
+      ],
+      "selection_cosine_sha256": "706d8cb203a6d9ea69f5db3912f637ebf4177e98ab282972aab663c7d874f439",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        372,
+        338,
+        451,
+        3307,
+        304,
+        367,
+        752,
+        465,
+        291,
+        403,
+        366,
+        1818,
+        1044
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "it is not enough to be compassionnate, you must act",
+        "it is not enough to be compassionate you must act",
+        "it is not enough to be compassionate you must act",
+        "it is not enough to be compassionate you must act",
+        "it is not enough to be compassionate you must act",
+        "it is not enough to be compassionate.  you must act",
+        "it is not enough to be compassionate you must act",
+        "it's not enough to be compassionate, you must act.",
+        "it is not enough to be compassionate you must act",
+        "it is not enough to be compassionate. you must act."
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 37927,
+      "image_id": "d0e4f6fd93c5b282",
+      "image_sha256": "66717d6483c8e8363e03a08882e73b8fb02f9d56bda07afee079b5999a8c960a",
+      "source_index": 3325,
+      "source_prompt_with_ocr": "What time is it?\nReference OCR token: METRARINO, FOREERN, MOTOROLA, 7:18PM, Verizo, 7:18, PM, Wednesda, esday,January, Q, Thu, 2:58, pm, &, 208\nAnswer the question using a single word or phrase.",
+      "prompt": "What time is it?\nReference OCR token: METRARINO, FOREERN, MOTOROLA, 7:18PM, Verizo, 7:18, PM, Wednesda, esday,January, Q, Thu, 2:58, pm, &, 208\nAnswer the question using a single word or phrase.",
+      "target_answer": "7:18 pm",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            50,
+            257,
+            365,
+            440
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.24634097516536713,
+          "mean_manhattan_distance": 16.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            221,
+            255,
+            308,
+            354
+          ],
+          "anchor": 221,
+          "mean_pair_cosine": -0.02686099149286747,
+          "mean_manhattan_distance": 10.833333333333334
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            74,
+            154,
+            211,
+            274
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3397553861141205,
+          "mean_manhattan_distance": 12.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            0,
+            308,
+            354,
+            400
+          ],
+          "anchor": 400,
+          "mean_pair_cosine": -0.025113096460700035,
+          "mean_manhattan_distance": 18.666666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            13,
+            29,
+            144,
+            354
+          ],
+          "mean_question_attention": 0.011226115748286247
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            308,
+            395,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.001406805939041078
+        }
+      ],
+      "selection_cosine_sha256": "95d4633a27a9593b6fef9b80e74721394658d1005e1f0b933b52d68a22eac72f",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29955,
+        29901,
+        29896,
+        29947,
+        26354
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "7:18 pm",
+        "7:18 pm",
+        "7:18",
+        "7:18pm",
+        "7:18pm",
+        "7:18",
+        "7:18",
+        "7:18pm",
+        "7:18 pm",
+        "7:18 pm"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 38063,
+      "image_id": "cae70efd6016a666",
+      "image_sha256": "86622aee88610737cfc76d825b9299409539fec695253114f5d0378d5c8a3ba8",
+      "source_index": 3461,
+      "source_prompt_with_ocr": "What armed forces is on airplane?\nReference OCR token: 2168, 30, UNIT, INAVY, VRC-\nAnswer the question using a single word or phrase.",
+      "prompt": "What armed forces is on airplane?\nReference OCR token: 2168, 30, UNIT, INAVY, VRC-\nAnswer the question using a single word or phrase.",
+      "target_answer": "navy",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            10,
+            105,
+            312,
+            345
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.583556592464447,
+          "mean_manhattan_distance": 13.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            126,
+            351,
+            479,
+            560
+          ],
+          "anchor": 560,
+          "mean_pair_cosine": 0.05792330577969551,
+          "mean_manhattan_distance": 19.5
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            119,
+            149,
+            518,
+            548
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5355352759361267,
+          "mean_manhattan_distance": 21.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            126,
+            395,
+            426,
+            504
+          ],
+          "anchor": 504,
+          "mean_pair_cosine": 0.02634156495332718,
+          "mean_manhattan_distance": 18.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            6,
+            126,
+            533,
+            541
+          ],
+          "mean_question_attention": 0.0049544041976332664
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            16,
+            426,
+            429,
+            575
+          ],
+          "mean_question_attention": 0.0016613055486232042
+        }
+      ],
+      "selection_cosine_sha256": "16de6f56a15a844b2cbe64df1db4edf34a9941180bd17e71388cab08c08602dc",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        302,
+        5301
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "navy",
+        "the navy ",
+        "navy",
+        "navy",
+        "us navy",
+        "united states navy",
+        "united states navy",
+        "navy",
+        "navy",
+        "navy"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 38591,
+      "image_id": "0575ba5a0f293756",
+      "image_sha256": "6b406bba1c0ce648dd61bfc92e0ffee30632a8df46bfac43dc36e63a78d74e52",
+      "source_index": 3989,
+      "source_prompt_with_ocr": "What is the number of the license plate?\nReference OCR token: WAY, KRONGONE, NEWS, stops, Breaking, News., 5R96672, KRON4.COM\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the number of the license plate?\nReference OCR token: WAY, KRONGONE, NEWS, stops, Breaking, News., 5R96672, KRON4.COM\nAnswer the question using a single word or phrase.",
+      "target_answer": "5r96672",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            269,
+            346,
+            487,
+            560
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.41319921612739563,
+          "mean_manhattan_distance": 9.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            146,
+            221,
+            443,
+            552
+          ],
+          "anchor": 221,
+          "mean_pair_cosine": -0.016993960365653038,
+          "mean_manhattan_distance": 16.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            67,
+            95,
+            125,
+            505
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.40614405274391174,
+          "mean_manhattan_distance": 23.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            86,
+            146,
+            412,
+            443
+          ],
+          "anchor": 86,
+          "mean_pair_cosine": 0.029230492189526558,
+          "mean_manhattan_distance": 16.5
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            5,
+            146,
+            443,
+            575
+          ],
+          "mean_question_attention": 0.008240017108619213
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            384,
+            467,
+            515,
+            574
+          ],
+          "mean_question_attention": 0.0011129645863547921
+        }
+      ],
+      "selection_cosine_sha256": "1c5673b5a564e4650d0f18088cf488f9128ae747dc0b95717256c43cf41d5dbf",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29945,
+        29878,
+        29929,
+        29953,
+        29953,
+        29955,
+        29906
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "5r96672",
+        "5r96672",
+        "5r96672",
+        "5776672",
+        "5r96672",
+        "5r96672",
+        "5r96672",
+        "5r96672",
+        "596672",
+        "5r96672"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 38799,
+      "image_id": "e1d1952b478e89ec",
+      "image_sha256": "4511596154cf266fa8290c99e88c0c1ed8db49068dd9e08a24baf9b82c2992bf",
+      "source_index": 4197,
+      "source_prompt_with_ocr": "What brand of phone is being used?\nReference OCR token: PREVIOU, Ooooooo, 0xXXXXX, lfft, calculator, EnterNEW, ResponseRate, analy, from, 00.00, creativelif, lift, Your, Response, 00.00\nAnswer the question using a single word or phrase.",
+      "prompt": "What brand of phone is being used?\nReference OCR token: PREVIOU, Ooooooo, 0xXXXXX, lfft, calculator, EnterNEW, ResponseRate, analy, from, 00.00, creativelif, lift, Your, Response, 00.00\nAnswer the question using a single word or phrase.",
+      "target_answer": "iphone",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            10,
+            204,
+            447,
+            514
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.14052610099315643,
+          "mean_manhattan_distance": 15.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            78,
+            149,
+            312,
+            385
+          ],
+          "anchor": 312,
+          "mean_pair_cosine": -0.02516319416463375,
+          "mean_manhattan_distance": 11.333333333333334
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            100,
+            233,
+            260,
+            559
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.20119468867778778,
+          "mean_manhattan_distance": 19.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            97,
+            254,
+            385,
+            502
+          ],
+          "anchor": 97,
+          "mean_pair_cosine": 0.04467569664120674,
+          "mean_manhattan_distance": 21.666666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            502,
+            514,
+            521,
+            559
+          ],
+          "mean_question_attention": 0.00903113093227148
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            78,
+            385,
+            466,
+            575
+          ],
+          "mean_question_attention": 0.0014480042736977339
+        }
+      ],
+      "selection_cosine_sha256": "3c28b80b12fdd2beba2570a5efc27507cb5b51bb3d50ef2e0d548ae835cc70c0",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        21814
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "iphone",
+        "iphone",
+        "iphone",
+        "iphone",
+        "iphone",
+        "apple",
+        "iphone",
+        "apple iphone",
+        "at&t",
+        "answering does not require reading text in the image"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 38789,
+      "image_id": "80740ae529323402",
+      "image_sha256": "ef020368f4cd171f06368910487c90c86bb088aa3de698f6a4d38dd8b4b473c0",
+      "source_index": 4187,
+      "source_prompt_with_ocr": "What is the percentage off on the refrigerator?\nReference OCR token: 20%, \u00ae\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the percentage off on the refrigerator?\nReference OCR token: 20%, \u00ae\nAnswer the question using a single word or phrase.",
+      "target_answer": "20%",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            143,
+            148,
+            346,
+            555
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.4746459722518921,
+          "mean_manhattan_distance": 21.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            244,
+            290,
+            384,
+            419
+          ],
+          "anchor": 290,
+          "mean_pair_cosine": -0.022472098469734192,
+          "mean_manhattan_distance": 10.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            97,
+            336,
+            444,
+            459
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.30249932408332825,
+          "mean_manhattan_distance": 14.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            62,
+            224,
+            384,
+            424
+          ],
+          "anchor": 424,
+          "mean_pair_cosine": 0.04385177791118622,
+          "mean_manhattan_distance": 17.666666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            17,
+            340,
+            384,
+            523
+          ],
+          "mean_question_attention": 0.013927645049989223
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            345,
+            419,
+            570,
+            575
+          ],
+          "mean_question_attention": 0.0016583700198680162
+        }
+      ],
+      "selection_cosine_sha256": "cb7cd1030164511b77aac3651c891c2287123066fe19f609590fc6b2bf69f618",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29906,
+        29900,
+        29995
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "20%",
+        "20",
+        "organico",
+        "20%",
+        "20",
+        "20",
+        "20%",
+        "20",
+        "20%",
+        "20%"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 38914,
+      "image_id": "03cf788293866e59",
+      "image_sha256": "7ecf2fae80eaab7d2f4eb9e86ba04aef522221cef6599aab2d2b93ce4e005dc9",
+      "source_index": 4312,
+      "source_prompt_with_ocr": "Does the phone on the left's name end in \"u\"?\nReference OCR token: IZBu, ba\nAnswer the question using a single word or phrase.",
+      "prompt": "Does the phone on the left's name end in \"u\"?\nReference OCR token: IZBu, ba\nAnswer the question using a single word or phrase.",
+      "target_answer": "yes",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            175,
+            406,
+            451,
+            525
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.994251012802124,
+          "mean_manhattan_distance": 15.166666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            200,
+            202,
+            258,
+            482
+          ],
+          "anchor": 482,
+          "mean_pair_cosine": -0.0033479572739452124,
+          "mean_manhattan_distance": 14.666666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            108,
+            433,
+            434,
+            559
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.07102925330400467,
+          "mean_manhattan_distance": 15.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            6,
+            98,
+            300,
+            559
+          ],
+          "anchor": 6,
+          "mean_pair_cosine": 0.046267081052064896,
+          "mean_manhattan_distance": 18.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            315,
+            396,
+            486,
+            559
+          ],
+          "mean_question_attention": 0.017798136919736862
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            421,
+            467,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.0014024258125573397
+        }
+      ],
+      "selection_cosine_sha256": "bab90724e4c0b24d13f7a5c5520c5865b68db2c615d4d3287dbb3523f02b7cf0",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        4874
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "yes it does",
+        "no",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "image_sha256": "2de57c34e1f081ee42d57c9f0cc6c574e87ea0a0d47b2fd58199e8d0783fcb2f",
+      "source_index": 4713,
+      "source_prompt_with_ocr": "What edition is this book?\nReference OCR token: WASHINGTON, SCRAMBLES, Selected, Nontechnical, Ascents, 2nd, edition, M, MOUNTAINEERS, BOOKS, PEGGY, GOLDMAN\nAnswer the question using a single word or phrase.",
+      "prompt": "What edition is this book?\nReference OCR token: WASHINGTON, SCRAMBLES, Selected, Nontechnical, Ascents, 2nd, edition, M, MOUNTAINEERS, BOOKS, PEGGY, GOLDMAN\nAnswer the question using a single word or phrase.",
+      "target_answer": "2nd",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            129,
+            223,
+            227,
+            408
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.45790088176727295,
+          "mean_manhattan_distance": 11.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            288,
+            419,
+            441,
+            564
+          ],
+          "anchor": 441,
+          "mean_pair_cosine": -0.0018569467356428504,
+          "mean_manhattan_distance": 12.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            393,
+            472,
+            478,
+            558
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.23542241752147675,
+          "mean_manhattan_distance": 12.666666666666666
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            132,
+            288,
+            426,
+            468
+          ],
+          "anchor": 132,
+          "mean_pair_cosine": 0.015644000843167305,
+          "mean_manhattan_distance": 16.833333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            288,
+            407,
+            430,
+            570
+          ],
+          "mean_question_attention": 0.009072893299162388
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            267,
+            487,
+            513,
+            575
+          ],
+          "mean_question_attention": 0.0021097082644701004
+        }
+      ],
+      "selection_cosine_sha256": "fceac1644c08202364748efd747a042bcb696a1fe059a0293d3119ca11c5ee0f",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "2nd",
+        "2nd edition",
+        "2nd",
+        "2nd",
+        "2nd edition",
+        "2nd edition",
+        "2nd",
+        "2nd edition",
+        "2nd",
+        "2nd"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 38915,
+      "image_id": "151baa8554a73267",
+      "image_sha256": "e4671186feec897537641894fe417ec2e83f568a9515e960cec86da86a3ee463",
+      "source_index": 4313,
+      "source_prompt_with_ocr": "What is inside the trash can?\nReference OCR token: general, litter, TERBOROUG, Cn, COUNCH, ecycle, here, CocaCola, I\nAnswer the question using a single word or phrase.",
+      "prompt": "What is inside the trash can?\nReference OCR token: general, litter, TERBOROUG, Cn, COUNCH, ecycle, here, CocaCola, I\nAnswer the question using a single word or phrase.",
+      "target_answer": "general litter",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            17,
+            321,
+            365,
+            505
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.33567512035369873,
+          "mean_manhattan_distance": 19.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            150,
+            409,
+            421,
+            441
+          ],
+          "anchor": 421,
+          "mean_pair_cosine": 0.015153850428760052,
+          "mean_manhattan_distance": 12.5
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            62,
+            310,
+            389,
+            432
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.42061373591423035,
+          "mean_manhattan_distance": 21.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            163,
+            409,
+            435,
+            446
+          ],
+          "anchor": 446,
+          "mean_pair_cosine": -0.0005728689138777554,
+          "mean_manhattan_distance": 17.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            409,
+            441,
+            526,
+            575
+          ],
+          "mean_question_attention": 0.005648242309689522
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            377,
+            411,
+            476,
+            574
+          ],
+          "mean_question_attention": 0.0010032873833552003
+        }
+      ],
+      "selection_cosine_sha256": "0336684af8f9235663f901a424d81a54548ff8d29331713b8cab1ef7bdce111f",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        2498,
+        301,
+        5171
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "litter",
+        "general litter",
+        "general litter",
+        "general litter",
+        "general liter",
+        "general litter",
+        "general litter",
+        "general litter",
+        "coca cola  on the right, general little on the left",
+        "general litter"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 39365,
+      "image_id": "c631aaa23a493d28",
+      "image_sha256": "8f1779245afcab23d68d745fda3cab60163dd0cfc9534d9848d7acecaf41a642",
+      "source_index": 4763,
+      "source_prompt_with_ocr": "What is the number by the camera lens?\nReference OCR token: MEGA, SAMSUNG, SUNG\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the number by the camera lens?\nReference OCR token: MEGA, SAMSUNG, SUNG\nAnswer the question using a single word or phrase.",
+      "target_answer": "8.0",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            23,
+            207,
+            366,
+            378
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.15227913856506348,
+          "mean_manhattan_distance": 17.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            3,
+            217,
+            465,
+            525
+          ],
+          "anchor": 525,
+          "mean_pair_cosine": -0.004349662456661463,
+          "mean_manhattan_distance": 23.166666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            27,
+            35,
+            432,
+            488
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.46673962473869324,
+          "mean_manhattan_distance": 18.666666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            20,
+            217,
+            411,
+            465
+          ],
+          "anchor": 411,
+          "mean_pair_cosine": -0.00928946677595377,
+          "mean_manhattan_distance": 21.333333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            217,
+            351,
+            406,
+            465
+          ],
+          "mean_question_attention": 0.01010370533913374
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            371,
+            568,
+            569,
+            575
+          ],
+          "mean_question_attention": 0.0010136169148609042
+        }
+      ],
+      "selection_cosine_sha256": "a7917f63636ec51f2f9410b702cb7f16e90587e8c80cac31b946e561773d6c80",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29947,
+        29889,
+        29900
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "8.0",
+        "8.0",
+        "8.0",
+        "8.0",
+        "8.0",
+        "tokyo gas",
+        "9.0",
+        "8.0",
+        "8.0",
+        "8.0"
+      ],
+      "diagnostic_only": false
+    },
+    {
+      "question_id": 39562,
+      "image_id": "44c0ab731912e8e4",
+      "image_sha256": "fd18cf878bece02a9f8a19c39f47ab7fec66d059de6558f3ca6c33eaf9885bc7",
+      "source_index": 4960,
+      "source_prompt_with_ocr": "What brand is the beer?\nReference OCR token: brewed, (E), s, P, ##100, ZEZE-, Alc.5%, ROLER, VAL, 887, BREW, TRADITIONAL, CEOSU, BORN, BL, YEBSU, BO, 1887, PS, m, SU, Premiui, #, YE, EER, YEBISU, K, premium, beer, YEBISU, BEER, nd, seleet, hope, ALL, MALT, BEER, NSU, REER, brewed, from, al, art., inied, from, 100%, fine, malt, and, selecthp, rich, and, mellow, premium, with, with\nAnswer the question using a single word or phrase.",
+      "prompt": "What brand is the beer?\nReference OCR token: brewed, (E), s, P, ##100, ZEZE-, Alc.5%, ROLER, VAL, 887, BREW, TRADITIONAL, CEOSU, BORN, BL, YEBSU, BO, 1887, PS, m, SU, Premiui, #, YE, EER, YEBISU, K, premium, beer, YEBISU, BEER, nd, seleet, hope, ALL, MALT, BEER, NSU, REER, brewed, from, al, art., inied, from, 100%, fine, malt, and, selecthp, rich, and, mellow, premium, with, with\nAnswer the question using a single word or phrase.",
+      "target_answer": "yebisu",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            348,
+            362,
+            416,
+            570
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.19253899157047272,
+          "mean_manhattan_distance": 13.5
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            152,
+            294,
+            472,
+            549
+          ],
+          "anchor": 549,
+          "mean_pair_cosine": 0.027309350669384003,
+          "mean_manhattan_distance": 18.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            41,
+            244,
+            396,
+            472
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.048804789781570435,
+          "mean_manhattan_distance": 17.166666666666668
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            79,
+            231,
+            285,
+            472
+          ],
+          "anchor": 231,
+          "mean_pair_cosine": -0.014669823460280895,
+          "mean_manhattan_distance": 15.5
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            87,
+            314,
+            472,
+            574
+          ],
+          "mean_question_attention": 0.01969299279153347
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            294,
+            569,
+            570,
+            575
+          ],
+          "mean_question_attention": 0.0013710606144741178
+        }
+      ],
+      "selection_cosine_sha256": "210e4e9d6512cd853dc569f4c7a3f3d0fdbc055479003bca165d3950021479ff",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        343,
+        774,
+        28311
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "yebisu",
+        "yebisu",
+        "yebisu",
+        "yebisu",
+        "yebisu",
+        "yebisu",
+        "yebisu ",
+        "yebisu",
+        " premium yebisu",
+        "yebisu"
+      ],
+      "diagnostic_only": false
+    }
+  ],
+  "diagnostic_examples": [
+    {
+      "question_id": 38048,
+      "image_id": "803e0332090b144f",
+      "image_sha256": "cefd33cddbab195ef0ac0d28d5d0101e056507d3adc3c4617adb6d6e4a64c239",
+      "source_index": 3446,
+      "source_prompt_with_ocr": "What pages are they reading?\nReference OCR token: Problems, Changing, liberal, American, intellectuals, helped, like, and, about, whatever, advised, them., How, Such, was, Frederick, judgment, expressed, described, The, Indo-, unconscious, walks, riumph, democracy, Europeans-, brainchild, counterinsurgency, awareness, theorists, problems, analyzed, Vietnam, population, were, stop, overnment, authority, provinces, (And, became, destroyed, American, soon, they, plun-, planned, movement, peasants, history, \"South, Vietnamese, officials, confirm, plunder, novement, between, torture, million, peasants., sheep,\", higher, concerned, willingness, move.\", Furthermore,, hungry., technologi, consciousness., sure,, example,, ettlement,, Berrigan, further, expose, contribute, accumulate, svirtually, mitting\nAnswer the question using a single word or phrase.",
+      "prompt": "What pages are they reading?\nReference OCR token: Problems, Changing, liberal, American, intellectuals, helped, like, and, about, whatever, advised, them., How, Such, was, Frederick, judgment, expressed, described, The, Indo-, unconscious, walks, riumph, democracy, Europeans-, brainchild, counterinsurgency, awareness, theorists, problems, analyzed, Vietnam, population, were, stop, overnment, authority, provinces, (And, became, destroyed, American, soon, they, plun-, planned, movement, peasants, history, \"South, Vietnamese, officials, confirm, plunder, novement, between, torture, million, peasants., sheep,\", higher, concerned, willingness, move.\", Furthermore,, hungry., technologi, consciousness., sure,, example,, ettlement,, Berrigan, further, expose, contribute, accumulate, svirtually, mitting\nAnswer the question using a single word or phrase.",
+      "target_answer": "88 89",
+      "groups": [
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            444,
+            557,
+            559,
+            569
+          ],
+          "mean_question_attention": 0.0056602079421281815
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            289,
+            542,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.0015847247559577227
+        }
+      ],
+      "selection_cosine_sha256": "379e9c5b790b0ca3b6b1d2a2b357ce4f2ae63cfc4416896945e1ca4ce16e6b6b",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29947,
+        29947,
+        29871,
+        29947,
+        29929
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "88-89",
+        "88 89",
+        "88, 89",
+        "88-89",
+        "88",
+        "88,89",
+        "88 89",
+        "88-89",
+        "88-89",
+        "88 and 89"
+      ],
+      "diagnostic_only": true
+    }
+  ],
+  "source_sha256": "89a155f0836ebd0f88e66814e47f97faaf059c500ac34ad803702c6eef8c3566",
+  "annotation_sha256": "4ceb5aadc1a41719d0a3e4dfdf06838bcfee1db569a9a65ee67d31c99893081d",
+  "original_stratum_sizes": [
+    40,
+    158
+  ],
+  "sampling": "Keep lowest qid per image, exclude known case 38048, sample 20 initial-boundary and 20 other references with fixed RNG; interleave strata. Calibration, not held-out or population representative.",
+  "max_new_tokens": 128,
+  "appendix12_replication": false,
+  "sequence_policy": "Teacher-force reference tokens with intervention active; EOS excluded from reference likelihood, generation stops at EOS or 128 tokens. Preserve original visual/text position IDs."
+}

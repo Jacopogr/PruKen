@@ -1,0 +1,8 @@
+{
+  "run": "artifacts/measurement-confirmation-200-538449.hpc3-head1.unitn.it",
+  "raw_sha256": {
+    "manifest.json": "e89479a49371fb3d8a6d2b81e9eacb2267bf3eeae3d7a42eadd5542682aff9b5",
+    "results/conditions.jsonl": "f407d91bf89ab59eebe2de1df922d4a7f8cb81a2a240f6e57fadf3456d2939c3"
+  },
+  "export_script_sha256": "01514e0f9c3798add6d4b4a44cebc0f71be40a6564a30a50b3bbf6e588ace620"
+}

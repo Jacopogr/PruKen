@@ -37,6 +37,6 @@ I percorsi seguenti identificano i protocolli e gli export nel checkout di ricer
 | 8–10 | `experiments/semantic_groups/RESULTS.md`, `experiments/measurement_validity/RESULTS.md` |
 | 11–13 | `experiments/measurement_confirmation/PROTOCOL.md`, `experiments/measurement_confirmation/RESULTS.md`, `experiments/measurement_confirmation/ABLATIONS.md`, `experiments/measurement_confirmation/STUDY_SUMMARY.md` |
 | 14–16 | `experiments/joint_coding/PROTOCOL.md`, `experiments/joint_coding/STATUS.md`, `experiments/joint_coding/case_followup/ORIGINAL_FINDINGS.md`, `experiments/joint_coding/case_followup/STATUS.md` |
-| 17 | `experiments/contextual_removal/PROTOCOL.md`, `artifacts/contextual-removal-550693.hpc3-head1.unitn.it/analysis.json`, `artifacts/contextual-removal-550693.hpc3-head1.unitn.it/results/audit.json` |
+| 17 | `experiments/contextual_removal/PROTOCOL.md`, [risultati e audit del run V100](experiments/contextual_removal/RESULTS.md) |
 
 La proposta di studiare gruppi di **2, 4 e 8 finestre 2×2** resta un esperimento futuro. Una finestra contiene quattro patch, quindi quelle condizioni conserverebbero rispettivamente 8, 16 e 32 patch.

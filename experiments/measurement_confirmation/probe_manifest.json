@@ -1,0 +1,937 @@
+{
+  "seed": 2026111702,
+  "layers": [
+    0,
+    8,
+    16,
+    24,
+    28
+  ],
+  "ocr": true,
+  "kinds": [
+    "uniform",
+    "diverse",
+    "question_top"
+  ],
+  "diagnostic_examples": [],
+  "max_new_tokens": 128,
+  "variants": true,
+  "variant_scope": "Empty, full and six complete quartets; original metrics/generation on every subset",
+  "sampling": "Five previously explored calibration images, excluded from new confirmation",
+  "excluded_images": [
+    "0017c0c45277ee1a",
+    "0021804a9f9d5db6",
+    "003a8ae2ef43b901",
+    "00618561e219c7f8",
+    "00780778116614e0",
+    "0112d7f151517f35",
+    "015efa517e260a6c",
+    "016a97b23b613882",
+    "01c4f4a2bb5bae43",
+    "01fbb47ed3360107",
+    "02062d203a421358",
+    "021889a4d8d3bd64",
+    "039832d67de29788",
+    "03beecd7a9676cc2",
+    "03cf788293866e59",
+    "03e1f9d4a0d592ba",
+    "0516b96f324d3185",
+    "0559c42c72ec4ffa",
+    "0575ba5a0f293756",
+    "05b9e8bb174bc788",
+    "0673a09f8320a362",
+    "0677710c25164882",
+    "07552784ea72df13",
+    "079e8c6c050b34f6",
+    "0837dd5c9895cf65",
+    "083c02085e0eb939",
+    "0927336eea258d3e",
+    "09d87af81aa6b8cd",
+    "0affdf85ae6f4fa6",
+    "0c92b40f1cbcebca",
+    "0c9f6ea418ef845c",
+    "0ce9cc328b874813",
+    "0e74e435fca31ff0",
+    "0ea805e477a62f48",
+    "0eaec11e9457642f",
+    "114902a59f068716",
+    "124004bbd1b656be",
+    "13e6ed67ec4567f5",
+    "14744f551dcff2b9",
+    "151baa8554a73267",
+    "181f00d3ee2b2076",
+    "190d115c6f68ca26",
+    "19f3889aa7056ccb",
+    "1b3c95d8cb764265",
+    "1c2ef54c7711dc7b",
+    "1cc318956b4e27ff",
+    "1e829ff28332f23c",
+    "1fa57dfbfb65a945",
+    "20b4fd2a4da264c9",
+    "218505bf452b22e5",
+    "21f2209e5e4975fb",
+    "26b61c42bfb9d9bc",
+    "270ee71a340f50e8",
+    "27c16e037819a596",
+    "281b45bb46be691b",
+    "2824436037dbb694",
+    "288c5995ecf7188e",
+    "2b538a43dd933fc1",
+    "2d1999870f41b5ce",
+    "2d71dc57d9b8ad68",
+    "2d79f46fe590fa4a",
+    "2dd89e89e3a39efd",
+    "2ee9c57cae6b426a",
+    "2f39a8f0171a2e82",
+    "2f8be2b2de5573dc",
+    "30f9b48158fc56e6",
+    "32ec42158c53eb66",
+    "33decd0b95fc3646",
+    "3441bbf19a60fb55",
+    "37749ac2f2f8693c",
+    "3b83c9045221a18b",
+    "3bd698fbb57028c2",
+    "3c5da59852fcad8b",
+    "3cabd5faa931f343",
+    "3d647d914e314ba8",
+    "3d70197ad2bd245c",
+    "3f2cf3a41f5038ad",
+    "3f627247c3b8b068",
+    "3f9235a71c8ea0ee",
+    "40075f98e66f4370",
+    "40882a42d8d66b36",
+    "40c6b4dd3caa006f",
+    "416735f0c7dda0f4",
+    "43d24d5cd7aa9792",
+    "443c0b31a360e242",
+    "44c0ab731912e8e4",
+    "45047ffd01cfb29d",
+    "45dc5b66e3f3f31b",
+    "46759c073f68adb2",
+    "46c273e42904e6f3",
+    "47261692d3858889",
+    "48271db95ff3670c",
+    "48f54514302d1298",
+    "4d2352f7ba658261",
+    "4dc59c7e57fa8968",
+    "4f567afa3ea9f026",
+    "4fab1e1f60726a68",
+    "4fec049ce9dde806",
+    "4ffbb21f379cccbe",
+    "50431dd2e2a3818e",
+    "51ef555f40481c15",
+    "52c8f56ad2ec6168",
+    "540dc44fffa3c95f",
+    "5482d668eb955708",
+    "552d4d5f6ebff600",
+    "58eec0b35fbbbc6d",
+    "5a4d1f725db30b12",
+    "5ce862cbefd8458f",
+    "627320ba46373ab9",
+    "638959deb5a9ee65",
+    "6646b6dc34dc4ad6",
+    "6826dfc884d7dea9",
+    "6abddbef746c81d1",
+    "6e216247183421fd",
+    "6e339a4edabe2bbf",
+    "7169d4b27387ed73",
+    "724d582a1fb6c06d",
+    "72eb8b366b9d1b9c",
+    "748c5210af12fd1c",
+    "753b097c94a2fb4d",
+    "7691cf949d4ab899",
+    "7a78d24f2568f19c",
+    "7b8375a82374f0f6",
+    "7de24c1c61b63f52",
+    "7f9d5b57ae7f5677",
+    "803e0332090b144f",
+    "80740ae529323402",
+    "831bcec304a17054",
+    "839179e9747b4390",
+    "86c4adf1b1f0e35d",
+    "8736dac667e8caa5",
+    "885268cde91c955c",
+    "8bb8ecbd65b3e2ae",
+    "8bd349d5e4a5f155",
+    "8c7f0f3cb77d9a96",
+    "8cfd3916eac85404",
+    "8e257482d86e2ece",
+    "8f57ce71836fef2d",
+    "90ca854541e275bf",
+    "93b42d46403459f0",
+    "93d62ff716bf7a75",
+    "94ad4aad01e27a32",
+    "951184493cdcc5bb",
+    "9550f172ccfe9291",
+    "970631402c548b5f",
+    "97d814b5fcf487af",
+    "9bf9315a8c80f5d7",
+    "9f8ff7d76a47943f",
+    "a105a120c618af3f",
+    "a33f8844790a1af0",
+    "a56b17c45ac1ac06",
+    "a5a79a5811b8b602",
+    "a7fabb3bd4936e1d",
+    "a85c9148747ada87",
+    "a90039ba8a060a2e",
+    "acd7649af3a05139",
+    "af081acf3f6798ea",
+    "aff45eb75b9e7a6a",
+    "b34be2e8d59288be",
+    "b9dc400eb20bad64",
+    "bd86878e04fcaeae",
+    "c0aa4be8d0dd95aa",
+    "c2cd2acc77c02ad4",
+    "c31085d8f3cde533",
+    "c5830e157900928b",
+    "c631aaa23a493d28",
+    "c7372c2a157e69c5",
+    "c74791981d5340bb",
+    "c775efbcdd3c874b",
+    "c8c92c8b9250020a",
+    "c8d8ca60388bc975",
+    "c9f3cd12043e95de",
+    "ca279fcde178427f",
+    "cab45d8e7a5d8094",
+    "cae70efd6016a666",
+    "cd8cc54debd9ff8b",
+    "cde910e31ca76087",
+    "d0e4f6fd93c5b282",
+    "d3006fae309edba7",
+    "d5ccd36c19120929",
+    "d6a13284abb93a52",
+    "d9326e5ca4a41dd7",
+    "da47d6dd9cc5ed0d",
+    "daf1e1835dfeb276",
+    "dcc5cbc9e4825377",
+    "dd3eaed3ab17e4f1",
+    "de6c60548526861a",
+    "dfa14cad3255c3cd",
+    "dfa67f40988e73b5",
+    "e081deec0d8211a0",
+    "e0cfbe1c13372905",
+    "e153cbe601bf65aa",
+    "e1a85708af778b92",
+    "e1d1952b478e89ec",
+    "e237a557ee9e7916",
+    "eb92d60d390619f1",
+    "ec01eaf185559102",
+    "ee223ca336449259",
+    "f0256606e601cf21",
+    "f14dc0dbe9515756",
+    "f1b4532de184af7e",
+    "f692dc5bea9a6b33",
+    "f6c0f9282064585a",
+    "f76db9cbeb6634c4",
+    "f77ae0bc1eb9aaba",
+    "f8418c45981468e9",
+    "f9274821ee154508",
+    "f93dff5e31fd2342",
+    "fa9ffd5aca1e4e51",
+    "fb3c4ee4de650af6",
+    "fbac42c3a2ee2a21",
+    "fca0891051e3ad6b",
+    "fe2f51ed151aab30",
+    "ff3ead2112f2f3f7"
+  ],
+  "empty_canonical_reference_exclusions": [
+    {
+      "image_id": "2d22463bbb238136",
+      "question_id": 35165
+    },
+    {
+      "image_id": "00689c649b17c484",
+      "question_id": 36141
+    },
+    {
+      "image_id": "04dd79863a4c2c59",
+      "question_id": 36921
+    },
+    {
+      "image_id": "f69af751d50337e9",
+      "question_id": 37503
+    },
+    {
+      "image_id": "00c8152e27a63776",
+      "question_id": 39180
+    }
+  ],
+  "eligible_images": 2947,
+  "source_sha256": "9f60db6fb89e369263ed676dc26b48d00d4a462e73f0930c09d23394e9dcf3a3",
+  "annotation_sha256": "4ceb5aadc1a41719d0a3e4dfdf06838bcfee1db569a9a65ee67d31c99893081d",
+  "variant_rule": "All original stripped annotation strings + official-normalized forms + normalized forms with first character uppercase; unique token sequences, append EOS; retain official positive soft-score weights. No model-output-derived variants.",
+  "examples": [
+    {
+      "question_id": 34661,
+      "image_id": "1cc318956b4e27ff",
+      "image_sha256": "ef3fdd136412955f4826ef4d7a6bc2b70926709a9a508f48c9cbd3c17a386b2c",
+      "source_index": 59,
+      "source_prompt_with_ocr": "What year is the coin?\nReference OCR token: PAG\nAnswer the question using a single word or phrase.",
+      "prompt": "What year is the coin?\nReference OCR token: PAG\nAnswer the question using a single word or phrase.",
+      "target_answer": "1984",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            69,
+            108,
+            123,
+            389
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.563654899597168,
+          "mean_manhattan_distance": 17.333333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            79,
+            253,
+            418,
+            474
+          ],
+          "anchor": 474,
+          "mean_pair_cosine": -0.008461035788059235,
+          "mean_manhattan_distance": 15.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            102,
+            140,
+            214,
+            294
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5703831911087036,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            79,
+            253,
+            333,
+            418
+          ],
+          "anchor": 333,
+          "mean_pair_cosine": -0.006137969437986612,
+          "mean_manhattan_distance": 15.0
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            381,
+            418,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.014467873610556126
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            7,
+            386,
+            445,
+            574
+          ],
+          "mean_question_attention": 0.0012565450742840767
+        }
+      ],
+      "selection_cosine_sha256": "c2e1205b9caf00acc811ec99c89ec1f32401d0bc03186ed65c961228a3266dbb",
+      "same_word_eligible": false,
+      "reference_token_ids": [
+        29871,
+        29896,
+        29929,
+        29947,
+        29946
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984",
+        "1984"
+      ],
+      "diagnostic_only": false,
+      "image_path": "artifacts/textvqa200/images/1cc318956b4e27ff.jpg",
+      "answer_variants": [
+        {
+          "text": "1984",
+          "aliases": [
+            "1984"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29929,
+            29947,
+            29946,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "question_id": 34803,
+      "image_id": "dfa67f40988e73b5",
+      "image_sha256": "65db0f1355378fc148681c9b3ffc825c4ab30d0cacfff4b69a66cf0944464a69",
+      "source_index": 201,
+      "source_prompt_with_ocr": "What does it say underneath the japanese characters?\nReference OCR token: JRRB*TI, UR, JR, JRIVDANA, JR, HIGHWAY, DIAZ, FIRE, BUS, KIRIN, OUEBus, FIREL, ARG\nAnswer the question using a single word or phrase.",
+      "prompt": "What does it say underneath the japanese characters?\nReference OCR token: JRRB*TI, UR, JR, JRIVDANA, JR, HIGHWAY, DIAZ, FIRE, BUS, KIRIN, OUEBus, FIREL, ARG\nAnswer the question using a single word or phrase.",
+      "target_answer": "jr highway bus",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            225,
+            444,
+            447,
+            456
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.1084696426987648,
+          "mean_manhattan_distance": 13.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            208,
+            435,
+            444,
+            515
+          ],
+          "anchor": 435,
+          "mean_pair_cosine": 0.05013996362686157,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            114,
+            176,
+            495,
+            558
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.23363107442855835,
+          "mean_manhattan_distance": 18.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            0,
+            151,
+            349,
+            473
+          ],
+          "anchor": 151,
+          "mean_pair_cosine": -0.030114950612187386,
+          "mean_manhattan_distance": 20.333333333333332
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            444,
+            473,
+            507,
+            575
+          ],
+          "mean_question_attention": 0.015199167653918266
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            67,
+            208,
+            515,
+            574
+          ],
+          "mean_question_attention": 0.0008224279736168683
+        }
+      ],
+      "selection_cosine_sha256": "877ad380a4f7bf21b0b7b8c386fb8143e4d7928bb3b99896a03208b28399cad8",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        432,
+        29878,
+        29469,
+        3593
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus",
+        "jr highway bus"
+      ],
+      "diagnostic_only": false,
+      "image_path": "artifacts/textvqa200/images/dfa67f40988e73b5.jpg",
+      "answer_variants": [
+        {
+          "text": "Jr highway bus",
+          "aliases": [
+            "Jr highway bus"
+          ],
+          "token_ids": [
+            13843,
+            29469,
+            3593,
+            2
+          ],
+          "textvqa_weight": 1.0
+        },
+        {
+          "text": "jr highway bus",
+          "aliases": [
+            "jr highway bus"
+          ],
+          "token_ids": [
+            432,
+            29878,
+            29469,
+            3593,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "question_id": 35526,
+      "image_id": "48271db95ff3670c",
+      "image_sha256": "7480e23b7ac08da9f4663d5dbdb6d87bb8c2fe13b4f76e8f7a2ccd1769466b8a",
+      "source_index": 924,
+      "source_prompt_with_ocr": "What is the license plate number?\nReference OCR token: MAY, FUCK, Californma, X6839812, 2016, 8Z62131, FUEL, ECONOMY\nAnswer the question using a single word or phrase.",
+      "prompt": "What is the license plate number?\nReference OCR token: MAY, FUCK, Californma, X6839812, 2016, 8Z62131, FUEL, ECONOMY\nAnswer the question using a single word or phrase.",
+      "target_answer": "8z62131",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            43,
+            260,
+            273,
+            367
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.34464791417121887,
+          "mean_manhattan_distance": 15.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            170,
+            238,
+            381,
+            484
+          ],
+          "anchor": 238,
+          "mean_pair_cosine": -0.034430500119924545,
+          "mean_manhattan_distance": 20.333333333333332
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            36,
+            233,
+            400,
+            482
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.19888611137866974,
+          "mean_manhattan_distance": 18.833333333333332
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            194,
+            202,
+            442,
+            447
+          ],
+          "anchor": 202,
+          "mean_pair_cosine": 0.010876908898353577,
+          "mean_manhattan_distance": 13.166666666666666
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            442,
+            461,
+            484,
+            575
+          ],
+          "mean_question_attention": 0.017395978793501854
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            381,
+            447,
+            507,
+            573
+          ],
+          "mean_question_attention": 0.0014913099585101008
+        }
+      ],
+      "selection_cosine_sha256": "468942a74e5935c01fd7cb95b83c8b32ebafd365e60177c53081263b41210f87",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29947,
+        29920,
+        29953,
+        29906,
+        29896,
+        29941,
+        29896
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131",
+        "8z62131"
+      ],
+      "diagnostic_only": false,
+      "image_path": "artifacts/textvqa200/images/48271db95ff3670c.jpg",
+      "answer_variants": [
+        {
+          "text": "8z62131",
+          "aliases": [
+            "8z62131"
+          ],
+          "token_ids": [
+            29871,
+            29947,
+            29920,
+            29953,
+            29906,
+            29896,
+            29941,
+            29896,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "question_id": 34836,
+      "image_id": "7a78d24f2568f19c",
+      "image_sha256": "01dab383c384f5ac061ea5d2f9bd694b617895da378d10e7654e2f70da9051f6",
+      "source_index": 234,
+      "source_prompt_with_ocr": "Are the books in english?\nReference OCR token: ETE, SUAN, C, ES, SUE, LE, T, SALL, VIRO, JA, TIAN, I, 3\nAnswer the question using a single word or phrase.",
+      "prompt": "Are the books in english?\nReference OCR token: ETE, SUAN, C, ES, SUE, LE, T, SALL, VIRO, JA, TIAN, I, 3\nAnswer the question using a single word or phrase.",
+      "target_answer": "no",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            217,
+            460,
+            486,
+            545
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.39920881390571594,
+          "mean_manhattan_distance": 15.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            245,
+            299,
+            524,
+            559
+          ],
+          "anchor": 299,
+          "mean_pair_cosine": 0.05457504466176033,
+          "mean_manhattan_distance": 16.166666666666668
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            109,
+            179,
+            405,
+            495
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.3167927861213684,
+          "mean_manhattan_distance": 14.833333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            65,
+            199,
+            296,
+            524
+          ],
+          "anchor": 65,
+          "mean_pair_cosine": 0.032528478652238846,
+          "mean_manhattan_distance": 18.166666666666668
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            5,
+            296,
+            559,
+            575
+          ],
+          "mean_question_attention": 0.010214450769126415
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            438,
+            462,
+            524,
+            574
+          ],
+          "mean_question_attention": 0.0016051506390795112
+        }
+      ],
+      "selection_cosine_sha256": "4d3e941fd17180e8eb3489ab5c0b0a7f1daba1dda6cba50f2d8200e7ed76c301",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        694
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "no",
+        "yes",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no",
+        "no"
+      ],
+      "diagnostic_only": false,
+      "image_path": "artifacts/textvqa200/images/7a78d24f2568f19c.jpg",
+      "answer_variants": [
+        {
+          "text": "No",
+          "aliases": [
+            "No"
+          ],
+          "token_ids": [
+            1939,
+            2
+          ],
+          "textvqa_weight": 1.0
+        },
+        {
+          "text": "Yes",
+          "aliases": [
+            "Yes"
+          ],
+          "token_ids": [
+            3869,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "no",
+          "aliases": [
+            "no"
+          ],
+          "token_ids": [
+            694,
+            2
+          ],
+          "textvqa_weight": 1.0
+        },
+        {
+          "text": "yes",
+          "aliases": [
+            "yes"
+          ],
+          "token_ids": [
+            4874,
+            2
+          ],
+          "textvqa_weight": 0.3
+        }
+      ]
+    },
+    {
+      "question_id": 35528,
+      "image_id": "2f8be2b2de5573dc",
+      "image_sha256": "ee3a20511743523d8fe272afb301e39636f183568619a7d5f93cdf2490ff11fa",
+      "source_index": 926,
+      "source_prompt_with_ocr": "What year is this song written?\nReference OCR token: GONZALES, SOLO, PIANO, 11, 22:35, 41:01, Gonzales,, Solo, Piano, (2004)\nAnswer the question using a single word or phrase.",
+      "prompt": "What year is this song written?\nReference OCR token: GONZALES, SOLO, PIANO, 11, 22:35, 41:01, Gonzales,, Solo, Piano, (2004)\nAnswer the question using a single word or phrase.",
+      "target_answer": "2004",
+      "groups": [
+        {
+          "kind": "uniform",
+          "repeat": 0,
+          "tokens": [
+            11,
+            119,
+            211,
+            251
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.5065007209777832,
+          "mean_manhattan_distance": 13.0
+        },
+        {
+          "kind": "diverse",
+          "repeat": 0,
+          "tokens": [
+            130,
+            344,
+            519,
+            549
+          ],
+          "anchor": 519,
+          "mean_pair_cosine": -0.0417705662548542,
+          "mean_manhattan_distance": 17.0
+        },
+        {
+          "kind": "uniform",
+          "repeat": 1,
+          "tokens": [
+            32,
+            78,
+            154,
+            269
+          ],
+          "anchor": null,
+          "mean_pair_cosine": 0.2770228087902069,
+          "mean_manhattan_distance": 8.333333333333334
+        },
+        {
+          "kind": "diverse",
+          "repeat": 1,
+          "tokens": [
+            106,
+            243,
+            344,
+            560
+          ],
+          "anchor": 243,
+          "mean_pair_cosine": -0.03360453620553017,
+          "mean_manhattan_distance": 13.666666666666666
+        },
+        {
+          "kind": "question_top",
+          "repeat": 0,
+          "tokens": [
+            264,
+            338,
+            344,
+            522
+          ],
+          "mean_question_attention": 0.013503036461770535
+        },
+        {
+          "kind": "question_top",
+          "repeat": 1,
+          "tokens": [
+            436,
+            448,
+            574,
+            575
+          ],
+          "mean_question_attention": 0.0018931790255010128
+        }
+      ],
+      "selection_cosine_sha256": "fc605d6db682a0579523df25fd59b522e368bc7e64716767802a3a6847f99924",
+      "same_word_eligible": true,
+      "reference_token_ids": [
+        29871,
+        29906,
+        29900,
+        29900,
+        29946
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004",
+        "2004"
+      ],
+      "diagnostic_only": false,
+      "image_path": "artifacts/textvqa200/images/2f8be2b2de5573dc.jpg",
+      "answer_variants": [
+        {
+          "text": "2004",
+          "aliases": [
+            "2004"
+          ],
+          "token_ids": [
+            29871,
+            29906,
+            29900,
+            29900,
+            29946,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    }
+  ]
+}

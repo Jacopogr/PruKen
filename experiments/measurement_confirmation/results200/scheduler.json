@@ -1,0 +1,14 @@
+{
+  "job": "538449.hpc3-head1.unitn.it",
+  "state": "F",
+  "exit_status": 0,
+  "queue": "shortGPUQ",
+  "host": "hpc3-g05-n01",
+  "start": "2026-11-16 23:43:52 CET",
+  "finish": "2026-11-17 03:37:14 CET",
+  "pbs_wall_seconds": 14000,
+  "requested_wall_seconds": 28500,
+  "ngpus_requested": 1,
+  "placement": "excl",
+  "source": "qstat -fx 538449"
+}

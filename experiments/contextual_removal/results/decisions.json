@@ -1,0 +1,2882 @@
+[
+  {
+    "question_id": 34888,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.3,
+    "uniform_score": 0.15,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          182,
+          198,
+          277,
+          370
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          201,
+          245,
+          377,
+          490
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          86,
+          321,
+          353,
+          362
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 36547,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.6000000000000001,
+    "uniform_score": 0.6666666666666666,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          323,
+          325,
+          347,
+          493
+        ],
+        "score": 0.6000000000000001
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          128,
+          157,
+          178,
+          179
+        ],
+        "score": 0.6000000000000001
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          323,
+          325,
+          347,
+          493
+        ],
+        "score": 0.6000000000000001
+      }
+    }
+  },
+  {
+    "question_id": 39548,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.19999999999999998,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          171,
+          208,
+          315,
+          331
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          363,
+          398,
+          435,
+          495
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          7,
+          160,
+          263,
+          422
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 36428,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          172,
+          217,
+          244,
+          326
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          77,
+          302,
+          340,
+          408
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          172,
+          217,
+          244,
+          326
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 35890,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          141,
+          244,
+          336,
+          454
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          31,
+          191,
+          429,
+          435
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          153,
+          164,
+          382,
+          390
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36390,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          1,
+          11,
+          366,
+          500
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          136,
+          147,
+          177,
+          217
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          136,
+          147,
+          177,
+          217
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 39140,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          294,
+          341,
+          448
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          323,
+          339,
+          344,
+          530
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          323,
+          339,
+          344,
+          530
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36852,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.15,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          204,
+          320,
+          329
+        ],
+        "score": 0.9
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          160,
+          179,
+          225,
+          227
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          160,
+          179,
+          225,
+          227
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36585,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          131,
+          293,
+          300,
+          382
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          131,
+          293,
+          300,
+          382
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          131,
+          293,
+          300,
+          382
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 37451,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          246,
+          389,
+          419,
+          434
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          95,
+          105,
+          189,
+          327
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          95,
+          105,
+          189,
+          327
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38209,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          13,
+          16,
+          54,
+          284
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          243,
+          336,
+          359,
+          467
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          243,
+          336,
+          359,
+          467
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37685,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          181,
+          367,
+          458,
+          569
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          40,
+          89,
+          207,
+          445
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          181,
+          367,
+          458,
+          569
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38095,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          4,
+          275,
+          326,
+          466
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          4,
+          275,
+          326,
+          466
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          4,
+          275,
+          326,
+          466
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36413,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 0.6666666666666666,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          31,
+          131,
+          343,
+          569
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          31,
+          131,
+          343,
+          569
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          48,
+          113,
+          435,
+          467
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37310,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 0.8833333333333333,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          108,
+          150,
+          228,
+          314
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          187,
+          260,
+          278,
+          350
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          85,
+          244,
+          292,
+          522
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38979,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          61,
+          66,
+          82,
+          421
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          64,
+          199,
+          348,
+          381
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          26,
+          282,
+          353,
+          370
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 38281,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 0.8333333333333334,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          229,
+          370,
+          392,
+          417
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          183,
+          210,
+          464,
+          497
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          162,
+          227,
+          486,
+          557
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37951,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          169,
+          223,
+          254,
+          294
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          169,
+          223,
+          254,
+          294
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          23,
+          249,
+          393,
+          422
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36924,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          103,
+          112,
+          205,
+          388
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          103,
+          112,
+          205,
+          388
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          42,
+          113,
+          240,
+          335
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 37906,
+    "layer": 0,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          296,
+          308,
+          342,
+          459
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 34888,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.19999999999999998,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          182,
+          198,
+          277,
+          370
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          201,
+          245,
+          377,
+          490
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          201,
+          245,
+          377,
+          490
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36547,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.6000000000000001,
+    "uniform_score": 0.6000000000000001,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          323,
+          325,
+          347,
+          493
+        ],
+        "score": 0.6000000000000001
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          128,
+          157,
+          178,
+          179
+        ],
+        "score": 0.6000000000000001
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          323,
+          325,
+          347,
+          493
+        ],
+        "score": 0.6000000000000001
+      }
+    }
+  },
+  {
+    "question_id": 39548,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          171,
+          208,
+          315,
+          331
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          363,
+          398,
+          435,
+          495
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36428,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          172,
+          217,
+          244,
+          326
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          77,
+          302,
+          340,
+          408
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          168,
+          374,
+          486,
+          508
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 35890,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          141,
+          244,
+          336,
+          454
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          31,
+          191,
+          429,
+          435
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          119,
+          180,
+          284,
+          295
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36390,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          1,
+          11,
+          366,
+          500
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          136,
+          147,
+          177,
+          217
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          136,
+          147,
+          177,
+          217
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 39140,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          294,
+          341,
+          448
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          323,
+          339,
+          344,
+          530
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          323,
+          339,
+          344,
+          530
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36852,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          204,
+          320,
+          329
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          160,
+          179,
+          225,
+          227
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          14,
+          271,
+          461,
+          499
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36585,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          131,
+          293,
+          300,
+          382
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          131,
+          293,
+          300,
+          382
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          99,
+          102,
+          284
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37451,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          246,
+          389,
+          419,
+          434
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          95,
+          105,
+          189,
+          327
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          170,
+          221,
+          306,
+          416
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38209,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          13,
+          16,
+          54,
+          284
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          243,
+          336,
+          359,
+          467
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          13,
+          16,
+          54,
+          284
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37685,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          181,
+          367,
+          458,
+          569
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          40,
+          89,
+          207,
+          445
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          80,
+          202,
+          373,
+          465
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38095,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          4,
+          275,
+          326,
+          466
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          4,
+          275,
+          326,
+          466
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          4,
+          275,
+          326,
+          466
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36413,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 0.8333333333333334,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          31,
+          131,
+          343,
+          569
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          31,
+          131,
+          343,
+          569
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          48,
+          113,
+          435,
+          467
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37310,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          108,
+          150,
+          228,
+          314
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          187,
+          260,
+          278,
+          350
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          135,
+          255,
+          256,
+          464
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 38979,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          61,
+          66,
+          82,
+          421
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          64,
+          199,
+          348,
+          381
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          64,
+          199,
+          348,
+          381
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 38281,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 0.6666666666666666,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          229,
+          370,
+          392,
+          417
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          183,
+          210,
+          464,
+          497
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          162,
+          227,
+          486,
+          557
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37951,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 0.8333333333333334,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          169,
+          223,
+          254,
+          294
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          169,
+          223,
+          254,
+          294
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          48,
+          259,
+          340,
+          352
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36924,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          103,
+          112,
+          205,
+          388
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          103,
+          112,
+          205,
+          388
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          42,
+          113,
+          240,
+          335
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 37906,
+    "layer": 0,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          296,
+          308,
+          342,
+          459
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 34888,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          299,
+          318,
+          369,
+          575
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          299,
+          318,
+          369,
+          575
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          299,
+          318,
+          369,
+          575
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36547,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.6000000000000001,
+    "uniform_score": 0.6000000000000001,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          323,
+          325,
+          347,
+          493
+        ],
+        "score": 0.6000000000000001
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          128,
+          157,
+          178,
+          179
+        ],
+        "score": 0.6000000000000001
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          228,
+          230,
+          290,
+          303
+        ],
+        "score": 0.6000000000000001
+      }
+    }
+  },
+  {
+    "question_id": 39548,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36428,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          172,
+          217,
+          244,
+          326
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          168,
+          374,
+          486,
+          508
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          77,
+          302,
+          340,
+          408
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 35890,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          112,
+          231,
+          252,
+          480
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          112,
+          231,
+          252,
+          480
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          112,
+          231,
+          252,
+          480
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36390,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          111,
+          175,
+          205,
+          445
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          173,
+          181,
+          383,
+          465
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          11,
+          366,
+          500
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 39140,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          294,
+          341,
+          448
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          39,
+          63,
+          329,
+          343
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          296,
+          345,
+          408,
+          430
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36852,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.6,
+    "uniform_score": 0.6,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          204,
+          320,
+          329
+        ],
+        "score": 0.6
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          297,
+          417,
+          418,
+          497
+        ],
+        "score": 0.6
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          297,
+          417,
+          418,
+          497
+        ],
+        "score": 0.6
+      }
+    }
+  },
+  {
+    "question_id": 36585,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          1,
+          99,
+          102,
+          284
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          1,
+          99,
+          102,
+          284
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          36,
+          171,
+          186,
+          373
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37451,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          246,
+          389,
+          419,
+          434
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          318,
+          331,
+          440,
+          441
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          318,
+          331,
+          440,
+          441
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38209,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          21,
+          176,
+          279,
+          374
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          0,
+          124,
+          156,
+          369
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          243,
+          336,
+          359,
+          467
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37685,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          80,
+          202,
+          373,
+          465
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          80,
+          202,
+          373,
+          465
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          165,
+          177,
+          205,
+          441
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38095,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          229,
+          343,
+          349,
+          440
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          1,
+          248,
+          298,
+          301
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          248,
+          298,
+          301
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36413,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          59,
+          81,
+          275,
+          456
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          59,
+          81,
+          275,
+          456
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          31,
+          131,
+          343,
+          569
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 37310,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          85,
+          244,
+          292,
+          522
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          141,
+          335,
+          394,
+          499
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          108,
+          150,
+          228,
+          314
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 38979,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          12,
+          120,
+          311,
+          377
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          26,
+          282,
+          353,
+          370
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          26,
+          282,
+          353,
+          370
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 38281,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          115,
+          252,
+          268,
+          372
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          162,
+          227,
+          486,
+          557
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          229,
+          370,
+          392,
+          417
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37951,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          48,
+          259,
+          340,
+          352
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          203,
+          204,
+          243,
+          499
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          203,
+          204,
+          243,
+          499
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36924,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          58,
+          126,
+          152,
+          425
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          42,
+          113,
+          240,
+          335
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          42,
+          113,
+          240,
+          335
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 37906,
+    "layer": 20,
+    "context_budget": 72,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          7,
+          258,
+          303,
+          376
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          48,
+          65,
+          286,
+          421
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 34888,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          299,
+          318,
+          369,
+          575
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          299,
+          318,
+          369,
+          575
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          151,
+          187,
+          202,
+          316
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 36547,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.6000000000000001,
+    "uniform_score": 0.6000000000000001,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          323,
+          325,
+          347,
+          493
+        ],
+        "score": 0.6000000000000001
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          128,
+          157,
+          178,
+          179
+        ],
+        "score": 0.6000000000000001
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          106,
+          159,
+          540,
+          567
+        ],
+        "score": 0.6000000000000001
+      }
+    }
+  },
+  {
+    "question_id": 39548,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          57,
+          275,
+          357
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36428,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          172,
+          217,
+          244,
+          326
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          168,
+          374,
+          486,
+          508
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          276,
+          451,
+          462,
+          469
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 35890,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          112,
+          231,
+          252,
+          480
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          112,
+          231,
+          252,
+          480
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          112,
+          231,
+          252,
+          480
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36390,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          111,
+          175,
+          205,
+          445
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          173,
+          181,
+          383,
+          465
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          136,
+          147,
+          177,
+          217
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 39140,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          294,
+          341,
+          448
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          39,
+          63,
+          329,
+          343
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          39,
+          63,
+          329,
+          343
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36852,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.6,
+    "uniform_score": 0.6,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          38,
+          204,
+          320,
+          329
+        ],
+        "score": 0.6
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          297,
+          417,
+          418,
+          497
+        ],
+        "score": 0.6
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          297,
+          417,
+          418,
+          497
+        ],
+        "score": 0.6
+      }
+    }
+  },
+  {
+    "question_id": 36585,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          1,
+          99,
+          102,
+          284
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          1,
+          99,
+          102,
+          284
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          36,
+          171,
+          186,
+          373
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37451,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          246,
+          389,
+          419,
+          434
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          318,
+          331,
+          440,
+          441
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          170,
+          221,
+          306,
+          416
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38209,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          21,
+          176,
+          279,
+          374
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          0,
+          124,
+          156,
+          369
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          21,
+          176,
+          279,
+          374
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37685,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          80,
+          202,
+          373,
+          465
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          80,
+          202,
+          373,
+          465
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          80,
+          202,
+          373,
+          465
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38095,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          229,
+          343,
+          349,
+          440
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          1,
+          248,
+          298,
+          301
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          1,
+          248,
+          298,
+          301
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 36413,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.3,
+    "uniform_score": 0.3,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          59,
+          81,
+          275,
+          456
+        ],
+        "score": 0.3
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          59,
+          81,
+          275,
+          456
+        ],
+        "score": 0.3
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          31,
+          131,
+          343,
+          569
+        ],
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "question_id": 37310,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 0.7666666666666666,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          85,
+          244,
+          292,
+          522
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          141,
+          335,
+          394,
+          499
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          108,
+          150,
+          228,
+          314
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 38979,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          12,
+          120,
+          311,
+          377
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          26,
+          282,
+          353,
+          370
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          26,
+          282,
+          353,
+          370
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 38281,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          115,
+          252,
+          268,
+          372
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          162,
+          227,
+          486,
+          557
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          229,
+          370,
+          392,
+          417
+        ],
+        "score": 1.0
+      }
+    }
+  },
+  {
+    "question_id": 37951,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          48,
+          259,
+          340,
+          352
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          203,
+          204,
+          243,
+          499
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          48,
+          259,
+          340,
+          352
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 36924,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 0.0,
+    "uniform_score": 0.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          58,
+          126,
+          152,
+          425
+        ],
+        "score": 0.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          42,
+          113,
+          240,
+          335
+        ],
+        "score": 0.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          42,
+          113,
+          240,
+          335
+        ],
+        "score": 0.0
+      }
+    }
+  },
+  {
+    "question_id": 37906,
+    "layer": 20,
+    "context_budget": 144,
+    "baseline_score": 1.0,
+    "uniform_score": 1.0,
+    "choices": {
+      "standalone_first_token_sum": {
+        "removed_tokens": [
+          7,
+          258,
+          303,
+          376
+        ],
+        "score": 1.0
+      },
+      "standalone_weighted_mass_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      },
+      "context_weighted_singleton_loss_sum": {
+        "removed_tokens": [
+          136,
+          226,
+          330,
+          446
+        ],
+        "score": 1.0
+      }
+    }
+  }
+]
