@@ -1,0 +1,54 @@
+{
+  "job_id": "524559.hpc3-head1.unitn.it",
+  "original_artifact_directory": "artifacts/pilot200-524559.hpc3-head1.unitn.it",
+  "project_head_at_run_start": "fab52b6ea6005f01872c1548ee1ef03cd184c761",
+  "published_baseline_commit": "5f44d409e85d0cfbfa137d84c162fc03d6ea7202",
+  "upstream_commit": "75909b2936a13d7214e83514f0bc0cb9cc91139e",
+  "source_sha256": {
+    "experiments/textvqa200/baseline.pbs": "b5a6fe1c0fd3eef0e60423e0d8da61024e85a6953deedb3386f16b9105ea92b8",
+    "experiments/textvqa200/gpu_guard.py": "44437f41a006747630b1b29858cd215e15ecb04a8209fba212ed2c308008f17a",
+    "experiments/textvqa200/prepare.py": "861999036d3dbef25dda860010dfdc95a125c95a1c3506b524cbec0b1521b46a",
+    "experiments/textvqa200/run.py": "7029fb4585e5aab93a675eddbeb9afcee874555cf9659b265503f0d08e9857db",
+    "experiments/textvqa200/subset.json": "641f0ef0696068da8f3b6d9284c02049893a98579430c844bb15ab40045a572a",
+    "experiments/textvqa200/summarize.py": "ebfa59fa4a44683f19d7c1d42f30488585487e11d1ebc6294047e95b7841edcf",
+    "third_party/information-horizon/llava/model/language_model/modeling_llama_self.py": "ba85cfc646b2f624d41f02c5fd7b93177b42380d886c81269225e1e65250713c"
+  },
+  "original_artifact_sha256": {
+    "full/answers.jsonl": "e0e5a7a54d5870897ab89ec527a5058479cb59f05081cb806bf90270fc75d45b",
+    "full/per_example.json": "78f24ccef8c335c74741679eacfc14722162e724cdd736f6d0680919b6514a7f",
+    "full/summary.json": "b302331e97c2455d92c6d35ca5f2676af15518703833d429947d1774e8f51643",
+    "full/pip-freeze.txt": "3b24561c799ae5517ab1b0e88d68dcc7364f4f9a1f222b44e92941ec37847e19",
+    "divprune/answers.jsonl": "333dd195ed087e24ff963dba9c45a8eab1b1b446ba03ee72316e625b3dbfc0ca",
+    "divprune/per_example.json": "5bdc0a7178e864babb6f7cfaef06d2fb633ce876d2c7a926b8ef946173dc9264",
+    "divprune/summary.json": "e25834857a9495c550469ae99d12807244b9deb233956bb6130ac0b7d9a4ef74",
+    "divprune/pip-freeze.txt": "3b24561c799ae5517ab1b0e88d68dcc7364f4f9a1f222b44e92941ec37847e19",
+    "divprune_random-0/answers.jsonl": "0988d70dd3b402a348707eb62e62c71eb59091fe2b562ea98db9d04ea25256d9",
+    "divprune_random-0/per_example.json": "8f7041e49d2ea7b3ca45d151d9aedbe792bd5a23273cda31a5781440e3a9efb6",
+    "divprune_random-0/summary.json": "bf62b955fbc4b628b090bee93b917fc4fa37a64aeec6e7c25eb2405b3da5d7a3",
+    "divprune_random-0/pip-freeze.txt": "3b24561c799ae5517ab1b0e88d68dcc7364f4f9a1f222b44e92941ec37847e19",
+    "divprune_random-1/answers.jsonl": "95885620dd07f5fcb62ab4df2c4ee2a3d68e7a7702e3ed1bc1b2f07638130c10",
+    "divprune_random-1/per_example.json": "4ad80ac226957f83dd134d03ab52d93427533d3ce90fd8c7ae37890228d2aafe",
+    "divprune_random-1/summary.json": "48924f78cea0d165e29b13dc7cd5a968b2b6ae14e658407ac914ffb04b444148",
+    "divprune_random-1/pip-freeze.txt": "3b24561c799ae5517ab1b0e88d68dcc7364f4f9a1f222b44e92941ec37847e19",
+    "divprune_random-2/answers.jsonl": "5180f4804d79a90375015f695c674dc625c81d92b333040d41349f451d6991b5",
+    "divprune_random-2/per_example.json": "26a2c9027cf0843c49b102f6465857ac9d8a36706691424a9aa76a769ae471d3",
+    "divprune_random-2/summary.json": "eb5480ae7fc921ee2c6aa995b3ba88665d74dc66b4b7fb1eecd7602d748aed22",
+    "divprune_random-2/pip-freeze.txt": "3b24561c799ae5517ab1b0e88d68dcc7364f4f9a1f222b44e92941ec37847e19",
+    "comparison.json": "9f614b685961d92daaa927edd30348df50cd914d5bcc4034b82dc897052d270b",
+    "verification.txt": "b69f9ab9efe1b340c2b41dd7e674f28637ead4c35310d2a881f57185ae978197",
+    "pbs-final.json": "8ce33ecb04e62defbcc08f5ba72ba7bef324729c91febc4f518dac08762eb7be",
+    "gpu-assignment.json": "818318c301c39e8e890226c95b879d0edec2ef4a1d0ca831b76507006daa352b"
+  },
+  "export": {
+    "byte_identical": [
+      "answers.jsonl",
+      "per_example.json",
+      "comparison.json",
+      "verification.txt"
+    ],
+    "summaries": "Checkpoint paths made repository-relative.",
+    "environment": "Identical freezes consolidated. The local FlashAttention wheel URI was replaced by the installed version.",
+    "scheduler_and_gpu": "Selected fields exported from the original reports.",
+    "validation": "Recomputed 1,000 official TextVQA scores, checked manifest alignment and regenerated the original comparison."
+  }
+}

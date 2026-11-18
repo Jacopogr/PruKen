@@ -1,0 +1,8 @@
+full 200 scores verified; tokens 3 15
+divprune 200 scores verified; tokens 3 18
+divprune_random-0 200 scores verified; tokens 3 18
+divprune_random-1 200 scores verified; tokens 3 18
+divprune_random-2 200 scores verified; tokens 3 18
+Timing totals: {'load_seconds': 73.96039583813399, 'inference_seconds': 133.53900904394686, 'preprocessing_seconds': 23.051102425903082}
+Projected 5000, five runs, inference+preprocessing minutes: 65.24587977910414
+All checks passed: 1000 official scores, hashes, paired alignment and pruning traces.

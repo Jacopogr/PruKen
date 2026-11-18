@@ -1,0 +1,123 @@
+{
+  "count": 200,
+  "runs": [
+    {
+      "run": "full",
+      "accuracy_percent": 56.09999999999998,
+      "load_seconds": 63.763650045730174,
+      "inference_seconds": 26.86801880877465,
+      "mean_ms": 134.34009404387325,
+      "median_ms": 130.8555705472827,
+      "preprocessing_seconds": 5.22973083332181,
+      "peak_allocated_gib": 14.244822025299072
+    },
+    {
+      "run": "divprune",
+      "accuracy_percent": 53.25,
+      "load_seconds": 2.5402310574427247,
+      "inference_seconds": 26.30078030284494,
+      "mean_ms": 131.5039015142247,
+      "median_ms": 126.29369087517262,
+      "preprocessing_seconds": 4.466861444525421,
+      "peak_allocated_gib": 13.926697254180908
+    },
+    {
+      "run": "divprune_random-0",
+      "accuracy_percent": 51.24999999999999,
+      "load_seconds": 2.547449949197471,
+      "inference_seconds": 26.895279218442738,
+      "mean_ms": 134.4763960922137,
+      "median_ms": 127.4453354999423,
+      "preprocessing_seconds": 4.577683576382697,
+      "peak_allocated_gib": 13.810518741607666
+    },
+    {
+      "run": "divprune_random-1",
+      "accuracy_percent": 50.59999999999999,
+      "load_seconds": 2.5959246959537268,
+      "inference_seconds": 26.89600668102503,
+      "mean_ms": 134.48003340512514,
+      "median_ms": 127.06569349393249,
+      "preprocessing_seconds": 4.507215964607894,
+      "peak_allocated_gib": 13.810518741607666
+    },
+    {
+      "run": "divprune_random-2",
+      "accuracy_percent": 52.39999999999999,
+      "load_seconds": 2.5131400898098946,
+      "inference_seconds": 26.578924032859504,
+      "mean_ms": 132.89462016429752,
+      "median_ms": 126.90723221749067,
+      "preprocessing_seconds": 4.26961060706526,
+      "peak_allocated_gib": 13.810518741607666
+    }
+  ],
+  "paired": [
+    {
+      "run": "full",
+      "baseline": "divprune",
+      "delta_accuracy_pp": 2.85,
+      "better": 10,
+      "worse": 6,
+      "equal": 184
+    },
+    {
+      "run": "divprune",
+      "baseline": "full",
+      "delta_accuracy_pp": -2.85,
+      "better": 6,
+      "worse": 10,
+      "equal": 184
+    },
+    {
+      "run": "divprune_random-0",
+      "baseline": "full",
+      "delta_accuracy_pp": -4.8500000000000005,
+      "better": 6,
+      "worse": 14,
+      "equal": 180
+    },
+    {
+      "run": "divprune_random-0",
+      "baseline": "divprune",
+      "delta_accuracy_pp": -2.0,
+      "better": 1,
+      "worse": 5,
+      "equal": 194
+    },
+    {
+      "run": "divprune_random-1",
+      "baseline": "full",
+      "delta_accuracy_pp": -5.5,
+      "better": 5,
+      "worse": 15,
+      "equal": 180
+    },
+    {
+      "run": "divprune_random-1",
+      "baseline": "divprune",
+      "delta_accuracy_pp": -2.65,
+      "better": 1,
+      "worse": 7,
+      "equal": 192
+    },
+    {
+      "run": "divprune_random-2",
+      "baseline": "full",
+      "delta_accuracy_pp": -3.6999999999999997,
+      "better": 8,
+      "worse": 13,
+      "equal": 179
+    },
+    {
+      "run": "divprune_random-2",
+      "baseline": "divprune",
+      "delta_accuracy_pp": -0.8500000000000001,
+      "better": 4,
+      "worse": 5,
+      "equal": 191
+    }
+  ],
+  "random_seed_mean_accuracy_percent": 51.41666666666666,
+  "caveat": "One uniform question sample, possibly repeated images; three random-pruning seeds are not independent dataset replicates. Descriptive comparisons only. Timings include audit hooks; load order and filesystem cache can affect measurements."
+}

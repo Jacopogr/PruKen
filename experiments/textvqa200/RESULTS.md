@@ -6,6 +6,8 @@ on `hpc3-g05-n01.unitn.it`. It started at **00:17:28 CET** and ended at
 All five runs completed, producing **1,000 answers** on the same 200 questions.
 Original artifacts: `artifacts/pilot200-524559.hpc3-head1.unitn.it/` from the
 repository root (local, Git-ignored).
+The [versioned results archive](results/2026-11-15/README.md) contains the
+answers, per-example measurements and evidence needed to check the comparison.
 
 ## GPU allocation and environment
 
@@ -146,6 +148,4 @@ cat artifacts/pilot200-524559.hpc3-head1.unitn.it/comparison.json
 python3 experiments/textvqa200/summarize.py artifacts/pilot200-524559.hpc3-head1.unitn.it
 ```
 
-Detailed answers, traces and logs are still Git-ignored under `artifacts/`.
-This report and the pilot scripts/manifest are versionable; no commit or push
-was performed during the audit.
+The complete cluster logs are stored with the original run under `artifacts/`.

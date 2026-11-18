@@ -1,0 +1,29 @@
+{
+  "job_id": "524559.hpc3-head1.unitn.it",
+  "pbs_version": "2025.2.2.20260209105947",
+  "job_state": "F",
+  "Exit_status": 0,
+  "queue": "shortGPUQ",
+  "qtime": "Sat Nov 14 18:14:19 2026",
+  "stime": "Sun Nov 15 00:17:28 2026",
+  "obittime": "Sun Nov 15 00:24:49 2026",
+  "exec_vnode": "(hpc3-g05-n01:ncpus=4:mem=67108864kb:ngpus=1)",
+  "Resource_List": {
+    "mem": "64gb",
+    "ncpus": 4,
+    "ngpus": 1,
+    "nodect": 1,
+    "place": "excl",
+    "select": "1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100",
+    "walltime": "01:00:00"
+  },
+  "resources_used": {
+    "cpupercent": 45,
+    "cput": "00:03:19",
+    "mem": "1341296kb",
+    "ncpus": 4,
+    "ngpus": 1,
+    "vmem": "36348044kb",
+    "walltime": "00:07:20"
+  }
+}
