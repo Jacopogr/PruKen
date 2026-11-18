@@ -44,3 +44,13 @@ For step-by-step checkpoint and dataset downloads, see the
 The [versioned baseline evidence](experiments/textvqa20/results/2026-11-13/README.md)
 includes all 80 answers, individual measurements and provenance; no model weights
 or image files are included.
+
+## TextVQA-200 pilot
+
+The [200-question pilot](experiments/textvqa200/README.md) uses a fixed random
+sample to compare the full model, DivPrune alone and DivPrune + Random with
+three seeds. It has separate data and outputs from the verified 20-question
+baseline. See the pilot guide for preparation, PBS submission and validation.
+
+The [verified pilot results](experiments/textvqa200/RESULTS.md) are available:
+1,000 answers across five runs on 200 questions, completed on 2026-11-15.

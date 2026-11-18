@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -N pruken-pilot200
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=01:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+export PYTHONHASHSEED=0
+run="artifacts/pilot200-${PBS_JOBID}"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+cp experiments/textvqa200/run.py experiments/textvqa200/subset.json "$run/"
+cp experiments/textvqa200/baseline.pbs experiments/textvqa200/prepare.py experiments/textvqa200/summarize.py "$run/"
+git rev-parse HEAD > "$run/git-head.txt"
+git diff > "$run/source.patch"
+sha256sum third_party/information-horizon/llava/model/language_model/modeling_llama_self.py > "$run/source.sha256"
+cp experiments/textvqa200/gpu_guard.py "$run/"
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu-assignment.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+hostname
+nvidia-smi
+module list
+.venv/bin/python -m pip check
+.venv/bin/python experiments/textvqa200/run.py --method full --seed 0 --output "$run/full"
+.venv/bin/python experiments/textvqa200/run.py --method divprune --seed 0 --output "$run/divprune"
+for seed in 0 1 2; do
+  .venv/bin/python experiments/textvqa200/run.py --method divprune_random --seed "$seed" --output "$run/divprune_random-$seed"
+done
+
+.venv/bin/python experiments/textvqa200/summarize.py "$run"

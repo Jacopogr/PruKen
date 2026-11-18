@@ -1,0 +1,1413 @@
+{
+  "count": 200,
+  "seed": 20261114,
+  "population": 5000,
+  "criterion": "random.Random(seed).sample(range(population), count), sorted source indices; no filtering by outcomes",
+  "source_sha256": "9f60db6fb89e369263ed676dc26b48d00d4a462e73f0930c09d23394e9dcf3a3",
+  "annotation_sha256": "4ceb5aadc1a41719d0a3e4dfdf06838bcfee1db569a9a65ee67d31c99893081d",
+  "subset_sha256": "30100d876e49bd77c0e2273f199d46100dcc451d655adb7fa300a7451d79cf53",
+  "unique_images": 199,
+  "overlap_textvqa20_question_ids": [],
+  "examples": [
+    {
+      "source_index": 59,
+      "question_id": 34661,
+      "image_id": "1cc318956b4e27ff",
+      "image_sha256": "ef3fdd136412955f4826ef4d7a6bc2b70926709a9a508f48c9cbd3c17a386b2c",
+      "prompt": "What year is the coin?\nReference OCR token: PAG\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 96,
+      "question_id": 34698,
+      "image_id": "753b097c94a2fb4d",
+      "image_sha256": "5cc8180755fa6a9b2eb685ada2d146c7f8597bee4b3c7d6be3aac9f499eb6a6f",
+      "prompt": "What is the name of this comic?\nReference OCR token: ANC, STARTLING, MAR., 25\u00b0, STORIES, THRILLING, PUBLICATION, FEATURING, ThE, Lady, is, A, WITCH, An, Astonishing, Novel, BY, NORMAN, DANIELS, MEN, MUST, DIE, Hall, of, Fame, Novelet, by, WARD, HAWKINS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 161,
+      "question_id": 34763,
+      "image_id": "0927336eea258d3e",
+      "image_sha256": "94f96eb9a29412eba6cb54bb4e2542b3adad15eeb87adf61740386083d54a1aa",
+      "prompt": "What brand is the lunchbox?\nReference OCR token: Price, 98, LUNCHBOX, Stix, FAVORITE!, Stix, LUNCHBOR, AVORITE, KO8HONO, H, SIRGEN, Sx1p-al, Stix, FAVOHRR, HBOX\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 201,
+      "question_id": 34803,
+      "image_id": "dfa67f40988e73b5",
+      "image_sha256": "65db0f1355378fc148681c9b3ffc825c4ab30d0cacfff4b69a66cf0944464a69",
+      "prompt": "What does it say underneath the japanese characters?\nReference OCR token: JRRB*TI, UR, JR, JRIVDANA, JR, HIGHWAY, DIAZ, FIRE, BUS, KIRIN, OUEBus, FIREL, ARG\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 217,
+      "question_id": 34819,
+      "image_id": "43d24d5cd7aa9792",
+      "image_sha256": "fc341bffa983d21fe6080bf2e336d94cbd781e14ab6330974c0d9ff8557fa8a3",
+      "prompt": "What time does the clock say?\nReference OCR token: A, STAFF, WORKING, 4, COMPLY, TRACK, TIONS, STEP, NYRAIL, M, KEEPSHOT, Autstelephone, PREA, E, 02, Tigeet, PrivetS, Private, Train, information, TranOperator\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 231,
+      "question_id": 34833,
+      "image_id": "443c0b31a360e242",
+      "image_sha256": "30152a651a4adf91e58973e164f295d97dc9ab427a65bbdcb18abc8ed3135233",
+      "prompt": "What club do they represent?\nReference OCR token: Jeals, DEMARCO, D, Scal\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 234,
+      "question_id": 34836,
+      "image_id": "7a78d24f2568f19c",
+      "image_sha256": "01dab383c384f5ac061ea5d2f9bd694b617895da378d10e7654e2f70da9051f6",
+      "prompt": "Are the books in english?\nReference OCR token: ETE, SUAN, C, ES, SUE, LE, T, SALL, VIRO, JA, TIAN, I, 3\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 249,
+      "question_id": 34851,
+      "image_id": "c9f3cd12043e95de",
+      "image_sha256": "2306b4a822ada1be2c3e2036d49dccf90d1b00682e762c7713622d654fda1984",
+      "prompt": "What city is mentioned on the post card?\nReference OCR token: OPEN, ROASTING, FIRES, AS, OF, YORE, \"THE, BRASS, RAIL, 7TH, AVE., AT, 49TH, ST.., 430, YORK, \"THE, ENGLISH, ROASTING, ROASTING, JACK\", JACK\", AT, THE, BRASS, RAIL, NEW, YORK, CITY, 60430\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 281,
+      "question_id": 34883,
+      "image_id": "0559c42c72ec4ffa",
+      "image_sha256": "a18824f9e1fabd232a692ab5a0fc3983fa8f2276b33d0d8209bef25f587d183a",
+      "prompt": "What brand is this laptop?\nReference OCR token: Quecrees, renterome, creyendoe, MOTOROLA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 310,
+      "question_id": 34912,
+      "image_id": "46c273e42904e6f3",
+      "image_sha256": "4c9809d35cd1c60224206d41e0d5855cd795e50a35d74adb4887bb62a3d747fa",
+      "prompt": "What kind of wine it this?\nReference OCR token: organically, grown, nature's, harvest, 2009, shiraz, We, 750ml\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 322,
+      "question_id": 34924,
+      "image_id": "d5ccd36c19120929",
+      "image_sha256": "38510d3db02aa76340a4a97d16062483a5848bcdcf1802465eeb7c21e80ea658",
+      "prompt": "What is the name of the bar?\nReference OCR token: 2450, 15, BAR\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 370,
+      "question_id": 34972,
+      "image_id": "f93dff5e31fd2342",
+      "image_sha256": "ccc400f056113cb0e492444b099a67c6e9e59bad65245816909eb4002b504f92",
+      "prompt": "What is the sticker telling us to stop?\nReference OCR token: STOP, GLOBAL, WARMING, 0A:, YOPIX, MY\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 445,
+      "question_id": 35047,
+      "image_id": "3bd698fbb57028c2",
+      "image_sha256": "6f097822acfec37413bf455dd8a9bd63d67981d5f95bc5f7a7e3c2e30ec647c5",
+      "prompt": "The shirt says that the baby has a big what?\nReference OCR token: litte, DULET, BIG, 38, LNE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 460,
+      "question_id": 35062,
+      "image_id": "970631402c548b5f",
+      "image_sha256": "a26ce30c06fe8b804ade755444f1a6df405fbddf24c2d79db60e152936ab36c9",
+      "prompt": "What video game is this?\nReference OCR token: Pomer, Monger, PRESS, START, Licensed, by, Sega, Enterprises, Ltd\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 471,
+      "question_id": 35073,
+      "image_id": "00780778116614e0",
+      "image_sha256": "d935b796186cfce89459806e9d4fa8d4eed34e0efc45dcd1343c86b98a3282f3",
+      "prompt": "What is written on the door of the toilet?\nReference OCR token: TOiLET, TOILET, GENTLE, LA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 498,
+      "question_id": 35100,
+      "image_id": "03beecd7a9676cc2",
+      "image_sha256": "dc09b98855e44fef25a33d42df0e2397b02e646832307820455bddbea3a90dde",
+      "prompt": "What airline is this?\nReference OCR token: RRARGENEES, LLD, QANTAS, SpiritofAustralia\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 524,
+      "question_id": 35126,
+      "image_id": "c74791981d5340bb",
+      "image_sha256": "475d148e452b31d885c371f5e9ca20eb9c66dee1c47252553b7367706ac2cae5",
+      "prompt": "What store can you buy this from displayed on the top of the can?\nReference OCR token: BSLCD, ORanee, 0, Mat, anach-, CXTBXE*, 831000, naspsepede, ATRR, HPSY, IVITO, XTTOO0, IC, 724\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 597,
+      "question_id": 35199,
+      "image_id": "c5830e157900928b",
+      "image_sha256": "abe1072c1ee6b61839e838567d949dfe764f3cae407359a438fae5f30bb341e5",
+      "prompt": "What country is mentioned on the jersey of the person on the right/?\nReference OCR token: Guide, RUSSIA, KHAVLIN, #boost\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 607,
+      "question_id": 35209,
+      "image_id": "93d62ff716bf7a75",
+      "image_sha256": "df2d8b9bd86711a4297d559b17d678c32b28cbfc4197522858322166ceb2f31a",
+      "prompt": "What word is in quotes?\nReference OCR token: aGreen, peacc, RACK, LOB, IT, $, POING, OF, SALE, MC, WD, OFFEE, BANKS, SHOPS, -, GAR, NETWORK, NodS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 726,
+      "question_id": 35328,
+      "image_id": "288c5995ecf7188e",
+      "image_sha256": "3b2770b3781d28b272a8d6be0ae5b191fc6d082d0c438b198fcbed5e121fd7ff",
+      "prompt": "What is the name of the company on the van?\nReference OCR token: NOWA, BIGLOTS/, Edible, ARRANGEMENTS, NTS, Bristol,C, NewBritain,C, 860, 583-9800, 860, 860-223-008, 223, 0085\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 839,
+      "question_id": 35441,
+      "image_id": "0677710c25164882",
+      "image_sha256": "e11cf01d33d77afd58e3cc0fcfb991a0c02ec5f23da2af2678daa969f3a40460",
+      "prompt": "What year is printed on the right?\nReference OCR token: ELINGENIOSO, HIDALGO, DON, QVI-, XOTE, MANCHA,, Compuefto, por, Miguel, de, Ceruantes, Saauedra, DIRIGIDO, AL, DVOVE, EEIAR;, Gibraleon,, Benalcacan, Bana-, cozer,Scrord, villas, Capilla,, Curiel,, urguillos, Ano,, 1605., Don, Quixote, Sanch, Panza, EN, ADRID, PorTn, Vendefeeacf, fibrerode!, cynfof.5or,\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 877,
+      "question_id": 35479,
+      "image_id": "3441bbf19a60fb55",
+      "image_sha256": "7024486c1c06a284276e45888a985ae30ec1d87fd5bec6dc9cef0759dd3ea063",
+      "prompt": "What is the woman's name on this business card?\nReference OCR token: NMCS, Jeju3, aoeds, xpeg, ajaaa, gIC, KICKSTARTER, everyone, drcult, design, available, funof, now, Shimizu, hinya@agic., http://agic.c, http://agic.cc/kickstart, Shinya, Contact:, e, ue, Hamn, dp\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 897,
+      "question_id": 35499,
+      "image_id": "33decd0b95fc3646",
+      "image_sha256": "2b6190799e2ae463ab35d362ffd70fbf09111cd7c16a703243691da365bcca4d",
+      "prompt": "How many worlds are represented in the stories?\nReference OCR token: S2003, 75c, SEPNLEY, 3, SO, Best, SF, MO, Stories, from, MEE, SEE, New, Worlds, 5, Edited, by, Michael, Moorcock, Norman, Spinrad, J., G., Ballard, Brian, W., Aldiss, Langdon, Jones, Charles, Platt\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 924,
+      "question_id": 35526,
+      "image_id": "48271db95ff3670c",
+      "image_sha256": "7480e23b7ac08da9f4663d5dbdb6d87bb8c2fe13b4f76e8f7a2ccd1769466b8a",
+      "prompt": "What is the license plate number?\nReference OCR token: MAY, FUCK, Californma, X6839812, 2016, 8Z62131, FUEL, ECONOMY\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 926,
+      "question_id": 35528,
+      "image_id": "2f8be2b2de5573dc",
+      "image_sha256": "ee3a20511743523d8fe272afb301e39636f183568619a7d5f93cdf2490ff11fa",
+      "prompt": "What year is this song written?\nReference OCR token: GONZALES, SOLO, PIANO, 11, 22:35, 41:01, Gonzales,, Solo, Piano, (2004)\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 957,
+      "question_id": 35559,
+      "image_id": "6826dfc884d7dea9",
+      "image_sha256": "90f9178b01cd326dbfbe1b5f3a3cf405ce97e162436eaab3d5131a56647daa2a",
+      "prompt": "What does the plate say?\nReference OCR token: 19, LFF, USA, 880, WLA, 45\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1010,
+      "question_id": 35612,
+      "image_id": "d9326e5ca4a41dd7",
+      "image_sha256": "ce031d2794ce245ccd4c7c7c0cd61b46d8c7b38fd4692e5cac3ad959d43bea09",
+      "prompt": "What form of public transport is referenced on this sign?\nReference OCR token: Toilets, Doctor, Museum, Abattoir, Bus, and, Coach, Stop, 13/03/20051, 10:07\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1020,
+      "question_id": 35622,
+      "image_id": "13e6ed67ec4567f5",
+      "image_sha256": "59a27aa33940d5327396c7f5802ef51f4c15d66fc3bbc25d27c3b1d81e02dfac",
+      "prompt": "What are the initials on the hat?\nReference OCR token: KC, Ro, 6, yals\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1023,
+      "question_id": 35625,
+      "image_id": "015efa517e260a6c",
+      "image_sha256": "414d7f44f526d544bdc0fac3bb72a7eef57332c037f901c6c87600c07dd6de46",
+      "prompt": "What does it say on the wall above the players?\nReference OCR token: PETROBRAS, vivas, RGMAN\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1056,
+      "question_id": 35658,
+      "image_id": "47261692d3858889",
+      "image_sha256": "fc8fbc65b71c44379e6de9703d31fc7067d0320a69594ed7065ab13196194ead",
+      "prompt": "What is the woman's name?\nReference OCR token: g0, 0, 10, MINUTOS, ROSE, MARIE, RIE, Tucuman, erio2015\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1147,
+      "question_id": 35749,
+      "image_id": "01fbb47ed3360107",
+      "image_sha256": "5e82362f095b1336e996675e58a226bcbd3807818924b122d5315d744f7a5320",
+      "prompt": "What menu is on the top of the screen?\nReference OCR token: chaine, with, mayon, **N, MEE, 0762, Ma, Tue, WO'ST, sa/ejd, REE, Menu, Homescreen, Camera, Gravity, Web, Email, La, Calendar, Options\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1155,
+      "question_id": 35757,
+      "image_id": "0ea805e477a62f48",
+      "image_sha256": "ea3935024bb56b7965384b64a52d22ba9380c27b7c54ecc3c3a57c7682665544",
+      "prompt": "What food is mentioned on the watch face on the left?\nReference OCR token: 12, Eggb, 31, Bagels\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1161,
+      "question_id": 35763,
+      "image_id": "05b9e8bb174bc788",
+      "image_sha256": "c5cc461de392b332897a48ead32dbf1342cf72a5a8211463f7dc2ded482baf1f",
+      "prompt": "What team do the players in blue jerseys play for?\nReference OCR token: TEX\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1200,
+      "question_id": 35802,
+      "image_id": "72eb8b366b9d1b9c",
+      "image_sha256": "bedcc45b15beedff7017027a6e7072365d6393f3fa4b12687f5d8f3962183d9f",
+      "prompt": "What is the new name of the drink?\nReference OCR token: We've, changed, TaB, TRADEMARKREG., Now, it, actually, tastes, better., SUGAR, IN!, amat, Enough, sugar, even, taste., lbefore,, CALORIE, CYCLAMATE, OUT!, started, minute, there, about, cyclamate, littlesugar,, cyclamate, delighted, BEST, TASTE, YET, FOR, CALORIE-, REDUCED, DIETS., watching?, sugar, intake., enjoy, B, doctor., Look, specially, marked, bottles, STILL, FOR, CALORIE-REDUCED, DIETS!, O-RETUR, Now, on, Sale!\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1209,
+      "question_id": 35811,
+      "image_id": "acd7649af3a05139",
+      "image_sha256": "79b7178d0e27e6c122586278b66b86c2914280722e75666b02504235ecaaadf1",
+      "prompt": "What is the number of the player throwing the ball?\nReference OCR token: 0, 0, B, ogas, 19\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1214,
+      "question_id": 35816,
+      "image_id": "14744f551dcff2b9",
+      "image_sha256": "85331bd6b5daffec8d5a02b9b60e5f4af57f51ae1fb136b77e76f9a520786483",
+      "prompt": "Where is the country komazawa?\nReference OCR token: JINGU, STADIUM, ASIA, TIME, JUDGE, LOT, AV, KOMAZAWA, 2:39, HR, E, E, D, JII, 6., H, 2, 8, O, -, *#, 0, 0, 5, 6, T, JII, R, 7, *, *, &, KO00040000, K, #, H, B, 8, &, W, 3, 9, +, :, B, B, *, E, 3, *, 5, 3, 2*, E, E, 2, 0, 9., EA, P, P, Pt, W, E#\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1221,
+      "question_id": 35823,
+      "image_id": "a7fabb3bd4936e1d",
+      "image_sha256": "109f9611a2a07bc67135aef943411bdce0f7c7b0e0ab1e9c72a87c6701219b7e",
+      "prompt": "Does it read 45?\nReference OCR token: TR, 3511\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1225,
+      "question_id": 35827,
+      "image_id": "8f57ce71836fef2d",
+      "image_sha256": "d4c22a5203c8018c051b01f3cec51b1a618e34130a0d66379fc898b635215d3d",
+      "prompt": "What s the brand of the second drink?\nReference OCR token: 0, Croft, HAR, HARVEY, LUCKBOME, REOLC\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1231,
+      "question_id": 35833,
+      "image_id": "0673a09f8320a362",
+      "image_sha256": "f2befe6cb4d482987efec034c5bf67ec8f8586f77649404f8c6036ae227eed21",
+      "prompt": "Who designed this mountain dew?\nReference OCR token: CHOOSE, THE, NEXT, DEW, YPEOMER, 8.50, wwirs, 82-8418, DE, OFTROPICAL, TYPHOON, PUNCH, SHANEA, WISLE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1233,
+      "question_id": 35835,
+      "image_id": "eb92d60d390619f1",
+      "image_sha256": "ae9fcab72608e0263abd1478fe475d3492e3a50cca3eae018ba3275623c3aecc",
+      "prompt": "Look at us, we're what?\nReference OCR token: CACKE, We, ran, 2994, yards!, y, ItnL, I, didn', fall, I, didn, t, fall, DIG, once!, onge, wither!, Hoy., look, 03, us!, Soul, Mates, 9\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1259,
+      "question_id": 35861,
+      "image_id": "26b61c42bfb9d9bc",
+      "image_sha256": "3b2a1393a645e857a193d23c93489a2f6ad7db3f22a51ce854a52fca0f5fc827",
+      "prompt": "What state does this mug have on it?\nReference OCR token: DAYTONA, BEACH, FLA, G, 5\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1264,
+      "question_id": 35866,
+      "image_id": "a5a79a5811b8b602",
+      "image_sha256": "d49b95fc6fea9e7798c3b17c7962c71643e7542d930ce14e1d541ee6d824859a",
+      "prompt": "What kind of beer?\nReference OCR token: Shiner, BOC, PZ, Microsoft\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1307,
+      "question_id": 35909,
+      "image_id": "ec01eaf185559102",
+      "image_sha256": "65d74119a27c8728c0b0a1d902576a975211f84647fe767d15adabd3952f2424",
+      "prompt": "How should one proceed?\nReference OCR token: PROCEED, WITH, CAUTION\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1340,
+      "question_id": 35942,
+      "image_id": "af081acf3f6798ea",
+      "image_sha256": "0876f97cf874e738766369247208fc22b94f922b2e27ea66a474dab98aa9af7c",
+      "prompt": "What machine is this?\nReference OCR token: MON, cr, 15\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1383,
+      "question_id": 35985,
+      "image_id": "021889a4d8d3bd64",
+      "image_sha256": "7abd767e85af04d82a9aca7ef920b4e2c416e25f9968433fca4e8e59ffd476c0",
+      "prompt": "What type of laptop is this?\nReference OCR token: nytmeUpgrade, MacBook, Air, -\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1385,
+      "question_id": 35987,
+      "image_id": "97d814b5fcf487af",
+      "image_sha256": "beaeeca36884ecc97498e42c6b3dab3877646d05026d935880b74c8a40c6dfb2",
+      "prompt": "Preload what kind of hit?\nReference OCR token: Smarch, Suggestions, Preload, Top, Hit\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1410,
+      "question_id": 36012,
+      "image_id": "40075f98e66f4370",
+      "image_sha256": "93a570d9026d65776cac9cd366d4f2a0a333251984292b36b6d6334eecb487a7",
+      "prompt": "What player number is shown in the visible jersey?\nReference OCR token: 37\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1435,
+      "question_id": 36037,
+      "image_id": "083c02085e0eb939",
+      "image_sha256": "d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808",
+      "prompt": "What did someone write after road ends?\nReference OCR token: ROAD, ENDS, L0101, FT, DOWN, 500, SLOW\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1441,
+      "question_id": 36043,
+      "image_id": "0112d7f151517f35",
+      "image_sha256": "f01a14cc7e1b0cfd887b6f3a62403e72dd3b33f96d76178c9cf3f0517165d512",
+      "prompt": "What is the bus number?\nReference OCR token: REFRIGERATORS, TTERAIND, 39, FRED, BROWN, UMBERLANDST,\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1443,
+      "question_id": 36045,
+      "image_id": "0017c0c45277ee1a",
+      "image_sha256": "d98a9dcce0ef8c62e311526ea1206f6f09d529e0bf9b679283a662fbbe1ff120",
+      "prompt": "What is the name of the first city listed?\nReference OCR token: KET, QUA, TAM, T, oi, CUOC, BAU, CU, TONG-THONG, NHIEM, KY, 1961, 966, LIEN, DANH, NGUYEN-DINH-QUAT, LIEN, DA, NH, TONG-THONG, UU-DINT, PHOTONGS-THONG, THONG, GUYEN-NG, HUE, DALAT, DA-NANG, BINH-DINH, THUAN, KHANH-HOA, KHANH.H, PHU-, NAM, QUANG, TRI, QUANG-T, KONTUM, MDONG, QUANG., IANG, BIEN-HO, BINH-DU, GIA-DINE, ONG, PHONG, ONG, PHUDO\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1445,
+      "question_id": 36047,
+      "image_id": "f0256606e601cf21",
+      "image_sha256": "d199c16ea4de2b7a68159cecf7a0e84558622b286bdf3080fa363981ce2df6c8",
+      "prompt": "Who adopted this bin?\nReference OCR token: PITCH, IN!, T, dopt-a-stop, Call, Metro, at(206), 553, 553-3060, Adopted, By, Tony, &, Mary, Scandifio, Sons, of, Italy, Lodge, Post, 1390\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1453,
+      "question_id": 36055,
+      "image_id": "0c9f6ea418ef845c",
+      "image_sha256": "549474ca56d90f127a606e024e7eda430ce5358f33808cff570d4a0f232fb0b9",
+      "prompt": "What is the number on the player on the right?\nReference OCR token: FOUCE, 43\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1463,
+      "question_id": 36065,
+      "image_id": "8bd349d5e4a5f155",
+      "image_sha256": "2d5cd91d57c9ec060f27202c771ce275f00dd4ae277e9d63c2118f2fa706a9f3",
+      "prompt": "What team is in the dugout?\nReference OCR token: neweracap.c, neweracap.com, neweracap.com, JACOBS, OBS, indians, Neil, OORIGUEZ, 7\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1473,
+      "question_id": 36075,
+      "image_id": "fe2f51ed151aab30",
+      "image_sha256": "a83baa89b16ada858e3e896b1d1ad4ba5879bdf5965856f5aa600aef079dc165",
+      "prompt": "What is in the can?\nReference OCR token: Asani, ***, Orion, ELT, 2009, \u20b9O\u00a3E-], ALL, MALT, &, AROMA, HOP, *, 3100%\u00a32-U, RE70RE, EA, 100%, [EE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1502,
+      "question_id": 36104,
+      "image_id": "93b42d46403459f0",
+      "image_sha256": "5294c90301ce8cee35bcc1cc12847a32ca4f9f6c8c3c59777bf631b676547a22",
+      "prompt": "What is one of the brand names?\nReference OCR token: EALTHNUT, Iralian, Italian\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1503,
+      "question_id": 36105,
+      "image_id": "1c2ef54c7711dc7b",
+      "image_sha256": "d2051d8c813af6c79bacf872a89d18a4489dfe74691bc98ee2100dd6092e4fcc",
+      "prompt": "What brand is the bottom right?\nReference OCR token: Dynavector, ector, SHEK, ogunserfsst, KARAT, Ae, H\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1511,
+      "question_id": 36113,
+      "image_id": "e153cbe601bf65aa",
+      "image_sha256": "e502327d1243b5d545439ac010d5c990318a85893bdbd1684ea2e29199f9d8f2",
+      "prompt": "What is the time?\nReference OCR token: 6\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1564,
+      "question_id": 36166,
+      "image_id": "8bb8ecbd65b3e2ae",
+      "image_sha256": "96386b98364fbbcdf462e2f931daf33c58057e32e09a6f7d650112ed4e6f16c9",
+      "prompt": "What does the insignias say?\nReference OCR token: COUNTY, kayadams.com\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1583,
+      "question_id": 36185,
+      "image_id": "4d2352f7ba658261",
+      "image_sha256": "cc34c2004ed554256d4c95de38cc27477887addf9b435d26d9ab550bc10570e1",
+      "prompt": "What is the website listed on the banner?\nReference OCR token: Hiper, iperBarrio, Mistorias, locales,, Audiencia, Global, http://hiperbarrio.org/\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1602,
+      "question_id": 36204,
+      "image_id": "86c4adf1b1f0e35d",
+      "image_sha256": "29673c726d24dad27539e158de257f8fecb29ed91132209f0ffd3a7bbd0be14f",
+      "prompt": "What game is this?\nReference OCR token: M, REPCONN, MUSEUAE, Continuer, inver, Nouvelle, FALLOUT:, Sireer, PULT, ROCKETS!, Charger, NEW, VEGAS, IS, OUT, OF, THIS, SOLARSISTEM, WORLD, andMORE, Options, Come, Credits, Credit, WENRY, TT, MODELF, elechargeable, PRA1, Quitter, TE, TOLY, NIZ2C, 20\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1626,
+      "question_id": 36228,
+      "image_id": "90ca854541e275bf",
+      "image_sha256": "1e4c3ca30192e55d3e67e516713effa96a72d2a715fc6ce66407ed1655d83368",
+      "prompt": "Is she the number 2 player?\nReference OCR token: 2, anD\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1666,
+      "question_id": 36268,
+      "image_id": "8e257482d86e2ece",
+      "image_sha256": "2cf897899173d99f983b68cc8a16a24a74cf4bd7b7e40e5a294a1dfc65929c0a",
+      "prompt": "What's the title of the book on the desk?\nReference OCR token: NTEGRATIVE, NUTRITION, ON, folto, VOTIN, blink, JoshuaRoeenth, Fregs, regs\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1676,
+      "question_id": 36278,
+      "image_id": "4f567afa3ea9f026",
+      "image_sha256": "2d9bc6430ba31c1d5e6f053f4a744ee9e3d86db094b444d685f019009d47d37a",
+      "prompt": "What manufacturer made that phone?\nReference OCR token: acer, SETTINGS, about, er, ce, phone, ACERINC, Vindows.Phone, information, Model, Update, Carrier, Windows, 53.1.00000.01212, Radio, acer, Bootloader, ChipSOc, arsion:, 480x800, 3-01-84-73, Screen, resolution:, ace, MAC, address, 60010465, registered, help, Cashaln., contacts, 9\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1683,
+      "question_id": 36285,
+      "image_id": "51ef555f40481c15",
+      "image_sha256": "f0b4a9c545da06ad3976c4d450db6e84ac20473d49ef25dc07cde2e01f4d3490",
+      "prompt": "The paper says topsy's what?\nReference OCR token: OASLA, ROST, OPjY, PLEPOOCTA, TOPSYS, FAMILY, ENDERLO, 60, serving, STEAK, MEHO-CHICKEN, AMOUS, TENDERLOIN, CHICKEN, 50, TOPSY's, ROOS7, THEEAH, GOOCKINS, 7, oe, 500, ALRBAILY, LOuky, Petutyar, Piti\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1688,
+      "question_id": 36290,
+      "image_id": "7f9d5b57ae7f5677",
+      "image_sha256": "0b08d11f90c54f1b37b1e6768ae833d0c78a5056de14fdab7c284ff54d5ce117",
+      "prompt": "What remote jacket is it?\nReference OCR token: Nintendo, Wii, Remote, Jacket, Wii, +, Wii\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1728,
+      "question_id": 36330,
+      "image_id": "f9274821ee154508",
+      "image_sha256": "3eaa1eccd43ade899f9fca1df9ed3a0b9f5a061c91700c78bc9ccaa668da3afa",
+      "prompt": "What is the page number?\nReference OCR token: u, Crienit, las, sole, l, sale, all, KiSl, a, lrie, los, ,, udy., lel,, asmey, ii, yanl, ials, iis, Splbi, Jyaal, il,,,,, elodtS, ull, tl,, oni, is, JJ, spicy, Sjilay, ialil, Uj, tanll,, sly, Laiy, JsjeJl, ymall, i,N, Gil, Gll, shatiNl,, sUilla, Seapeyi, Lgols, ilee, (Jls), ioe, ihil, in, Galll, wisi, of, Ua, Blammii, ale, iey, ill, tew, sille, il., i, Sel\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1799,
+      "question_id": 36401,
+      "image_id": "dd3eaed3ab17e4f1",
+      "image_sha256": "eabbc562c12ecc5900d4e974ea98139d58cfc2807cc474f295b3ef7e7a3f1964",
+      "prompt": "What state does the man play for?\nReference OCR token: TEXAS, EKAS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1804,
+      "question_id": 36406,
+      "image_id": "32ec42158c53eb66",
+      "image_sha256": "7a77cafc210a4e1191398365d756bee1851ed80b06c8a0e8404b1d80b8588302",
+      "prompt": "What city is written above the tire?\nReference OCR token: UNLINERS)\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1849,
+      "question_id": 36451,
+      "image_id": "0affdf85ae6f4fa6",
+      "image_sha256": "57b6928a86382f8e8a349e0a918e6c5a8fcfb96b1a3890522c2d5a360409b995",
+      "prompt": "What bank is seen here?\nReference OCR token: ME!, Bank\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1930,
+      "question_id": 36532,
+      "image_id": "bd86878e04fcaeae",
+      "image_sha256": "d2caeab7b8fb6dde6154f4b0634387f57dfb03bb133f2cdf0f673508ed0cc58a",
+      "prompt": "What time is it?\nReference OCR token: 2, 9, 8, T2w, 11, 7, 6, 5, 10, 2, 9, 3, 8, T2w, 4, 7, 11, 1R, 6, 5, 10, 9, 8, T2W, 12, 7, 11, 1, 6, 5, 2, 3\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1932,
+      "question_id": 36534,
+      "image_id": "839179e9747b4390",
+      "image_sha256": "00296730e5cdc0a107dc5eff34e3145d830acf73fd099caba3bda97bfa6b40f7",
+      "prompt": "What is the bank called?\nReference OCR token: RANDA, BT, BANCA, TRANSILVANIA, FIRMA?\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1936,
+      "question_id": 36538,
+      "image_id": "281b45bb46be691b",
+      "image_sha256": "57744cd3a9ffa0881b003f4a55b097c086d4f221c5cbd6ba6c85b01999b50ba0",
+      "prompt": "What brand of computer is this?\nReference OCR token: It5um, Daney, SAMSUNG\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1956,
+      "question_id": 36558,
+      "image_id": "c7372c2a157e69c5",
+      "image_sha256": "5ad1c6b57849f4380f9995fe409c975b8a719bd45968b92a9d76acd6a785c3c1",
+      "prompt": "What is the author of the books name?\nReference OCR token: ZORBA, 18, FABER, Mat, THE, GREEK, GRROS, a, novel, by, Nikos, Kazantzakis, F, FABER\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1973,
+      "question_id": 36575,
+      "image_id": "114902a59f068716",
+      "image_sha256": "babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640",
+      "prompt": "What is the name on the formost bottle?\nReference OCR token: Entrada, ENS, NATIVA, Tirney, MALBEC, RESERVA, TOTE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 1990,
+      "question_id": 36592,
+      "image_id": "a33f8844790a1af0",
+      "image_sha256": "ba516ab0ec1bd688eebad1d8718fc9884716f0ad4e88efdfe063c996c10b308c",
+      "prompt": "What is the volume of the beez neez?\nReference OCR token: RETHE, MATIL, MATILCA, HAND, CRAFTED, BEEZ, NEEZ, 345mL, HONEY, WHEAT, BEER\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2057,
+      "question_id": 36659,
+      "image_id": "02062d203a421358",
+      "image_sha256": "6e1643cea1b649f171682295461e68bde119471ac26de0837b9e37666e658f7b",
+      "prompt": "What number is shown at the top of the left poster?\nReference OCR token: GDC, VIDEOGAME, MUKELIM, CONNECT, &, SHARE!, SHARE!, Videogame, Museumis, TWITTER, GTWEETSWITHAGOC, FACEBOOK, VISIOn, \"Thave, PHOTOS/, ACTIVISION, ATA, Museum, preserv, Dreamcast, INtELLi, INtELLiVISiON, caonl\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2072,
+      "question_id": 36674,
+      "image_id": "3c5da59852fcad8b",
+      "image_sha256": "75433601c85016fbf9e3ba3962998d0d8832dd4e4f8f9a28f34c583f63e6488d",
+      "prompt": "What is this womans number in the race?\nReference OCR token: ELS, sweatshop, 250, A3TAVE8\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2079,
+      "question_id": 36681,
+      "image_id": "e237a557ee9e7916",
+      "image_sha256": "6103e2a9e4730c255453a27ed3ad7fbfed8e4f127c65cae6ecc4cec5229867de",
+      "prompt": "What is the name on the jersey?\nReference OCR token: LEE, HOHHA, MOTT, 15721149, KING, 12\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2083,
+      "question_id": 36685,
+      "image_id": "6abddbef746c81d1",
+      "image_sha256": "91d192f8acb8377981ecfa3538f09d7157257687f749fccf7ca33304b831e184",
+      "prompt": "What brand is the computer?\nReference OCR token: ttn\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2107,
+      "question_id": 36709,
+      "image_id": "0e74e435fca31ff0",
+      "image_sha256": "d0b4c1addd2205f4f81f62c3610029837c22645f8fe1079b92f298ab8c0d433a",
+      "prompt": "What brand of watch is this?\nReference OCR token: 2, 18, 0, 20, WAA, CAR, 400, Ohmlna, hul, PS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2109,
+      "question_id": 36711,
+      "image_id": "9550f172ccfe9291",
+      "image_sha256": "8cfdfe39906a5728720d0b32571f32e606d97a8fd67d0cc96693e1bb4ead6893",
+      "prompt": "What is the cell phone carrier?\nReference OCR token: SAT, 10:06AM, MAYS, Blackserry, xcingular, AT&T, EDGE, 2, G, Mossagen, telenay\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2169,
+      "question_id": 36771,
+      "image_id": "7691cf949d4ab899",
+      "image_sha256": "d5cd063aba435d409e4eb08874ff9eba6c2577d521de5ab0e024ba86912fad3c",
+      "prompt": "What roman numeral is opposite of the current hour?\nReference OCR token: \nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2176,
+      "question_id": 36778,
+      "image_id": "7169d4b27387ed73",
+      "image_sha256": "488bd916790901bde3a4e0de71d21f36c87a27634611b2a5b53f301eeca6d8c8",
+      "prompt": "What does the mug say?\nReference OCR token: MPOERNA, CLASS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2209,
+      "question_id": 36811,
+      "image_id": "cd8cc54debd9ff8b",
+      "image_sha256": "cac3a6f466742df84202a56bde8e92b2fc001c8e8bc2abcceb3488ffe58d8b43",
+      "prompt": "What is the brand of the watch?\nReference OCR token: 12, B, BLA, BLANCPAIN, PAIN, St, 3, Fifty, oms, 300m/1, Oft, 30, SWISS, 6, MADE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2221,
+      "question_id": 36823,
+      "image_id": "de6c60548526861a",
+      "image_sha256": "de10aca0592995e5ceef05db7573b32d42aefbb03f20d406b4e466db592153b0",
+      "prompt": "What is the zip code of google inc.?\nReference OCR token: Welcome, Glass, Glass, Explorer, We're, thrilled, to, havey, here, special, pair, of, Glass, Shades., Glass, rocks, the, outdoors, To, help, make, most, of, Optics, to, design, this, unique,, color, enhancing, unique,, olor-enhancing, impact-resistant, optical, quality., It's, made, Japan, from, -friendly, materials., So, go, on., Take, outside., Manufactured, for, Google, Inc.,, Mountain, View,, CA, 94043\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2226,
+      "question_id": 36828,
+      "image_id": "0eaec11e9457642f",
+      "image_sha256": "63a927eb9f79b58ae9cb5cb6869fcfa108eb09fc1579b9cbded4f88696665312",
+      "prompt": "What date is on the billboard?\nReference OCR token: Southway, THE, FINAL, COURTDOWN!, OWN!, Housing, Trust, IT'S, COUNT, Launches, 26th, November, Working, Partnership, MANCHESTER, 68, 10D\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2234,
+      "question_id": 36836,
+      "image_id": "dcc5cbc9e4825377",
+      "image_sha256": "e921bce3fb1a5b56027ecbb3af0323df61301e95b3924e0a852fbd50e0593cc2",
+      "prompt": "When was this brand established?\nReference OCR token: SMOKED, CONDITI, CONDIT, OTTLE, CONDITIONED, Bo, EA!!, ESTD, @, U, YOUNG, YOUN, PEC, NL, YOUNG'S, LOND, AL, LOND, SPECIAL, ALE, STEBUTTLE, LONDON, SPECIAL, ALE, ALE, MATUREDLIVE, TEEBeTL, MATURED-LVEICOS, BOTTLE, FRESIS, ALE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2249,
+      "question_id": 36851,
+      "image_id": "6e216247183421fd",
+      "image_sha256": "cfda6b26dbb1332c6643afc1b22a9c13c63cb89b86d4fd302035c36db54f1a59",
+      "prompt": "What type of beverage is this?\nReference OCR token: \nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2288,
+      "question_id": 36890,
+      "image_id": "3b83c9045221a18b",
+      "image_sha256": "51687734607b2339b27063a11b64dc2d9e022033cf341ba70f09d9ff2b10b1fd",
+      "prompt": "What is the paper saying?\nReference OCR token: REDENE, pht, 20, 2, EBRUAN, life, JoN, Dr, UOTOS, DE, LN, S\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2307,
+      "question_id": 36909,
+      "image_id": "58eec0b35fbbbc6d",
+      "image_sha256": "ae558776d40ec93ab27da2d68087791e74c497f37eb3c9354340bf8e3429f418",
+      "prompt": "What year is displayed on his shirt?\nReference OCR token: LAGRS, 201, XPLUNE, 200, S\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2376,
+      "question_id": 36978,
+      "image_id": "cab45d8e7a5d8094",
+      "image_sha256": "9577f3d55a61d4c0a640eb52d8418bacb10811c2a03c8768036ec9e2b852c719",
+      "prompt": "What company name is advertised in the background?\nReference OCR token: morrow's, Prever., LDIES, GrangE, LUGNUTS, BA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2384,
+      "question_id": 36986,
+      "image_id": "fb3c4ee4de650af6",
+      "image_sha256": "b365b8b8f902dbbccada0e8fc73187eddf699ddcd7ea12cafcddbffda25d12d2",
+      "prompt": "What is mr. walters first name?\nReference OCR token: political, stock, better, on, was, One,, to, make, will, aspires, purposes,, of, Defend, Alan, prio, live, in, be, \"They, Council, Walter., housing.', and, alter, only, this, Housing,, lifelong, those, get, out., working-clas, It, was, those, who, who, homeowner,, promote, idea, S, owning, all, part, of, can, live, on, anyone, emuldbe, to, surrender., who, a, feel, two-fold, who, poople, Labour, Yes,, had, New, resisted, Labour', might, of, those, Cabiner, former, Labour', ilustrates, a, real, the, strategy, of, think, inadequate, and, New, w.com, Thatcher, H, they\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2396,
+      "question_id": 36998,
+      "image_id": "0516b96f324d3185",
+      "image_sha256": "8a5fa6eb14127ae128faefd8f552b9481f5ae7106aac1f6935f3dc4a59196030",
+      "prompt": "What was built?\nReference OCR token: THIS, WORKSHOP, WAS, BUILT, WITH, THE, HELP, OF, TEARFUND, UK, AND, WAS, OPENED, ON, 20th, SEPT., 1982, BY, THE, MOST, REV., TREVOR, HUDDLESTON, CR.DD., ARCHBISHOP, OF, THE, PROVINCE, OF, THE, INDIAN, OCEAN\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2406,
+      "question_id": 37008,
+      "image_id": "2d79f46fe590fa4a",
+      "image_sha256": "26bffc18c91a91c124f7132c015096b3ff15da9b0782342af3b5f39b3f0f2c64",
+      "prompt": "What brand of soda is advertised on the side?\nReference OCR token: 16, amd, LOTON, ECTV, CocaCola, MUNICIPALIDAD, IEA, MIRAFL, ORES, DI, POWERADE, ON45, LABEBIDADEPORTIVA.COMPLETA, PORTIVA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2421,
+      "question_id": 37023,
+      "image_id": "ff3ead2112f2f3f7",
+      "image_sha256": "223d5bbc38dac58baef657c4f383faf24845d02aa7573bccf2259a99991ef67c",
+      "prompt": "What does the white card say?\nReference OCR token: LSE, DEDT, SKP, EER, encro, 80, astas, SOTE., No, te, gnoro, Estoy, notas, 5.0, Esto, SLOy, e0, naciend, haciendo, Ever, not\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2453,
+      "question_id": 37055,
+      "image_id": "f6c0f9282064585a",
+      "image_sha256": "a56f708fa33ddd9b0948cf8d04f77a64a5f1d132453aacb3c33b94bb5161abbe",
+      "prompt": "What is at the top of the sign?\nReference OCR token: Lightfoots\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2457,
+      "question_id": 37059,
+      "image_id": "4fec049ce9dde806",
+      "image_sha256": "7b70b74b194b0e646b84a01bffbe750f192ac9cfed21b34c61da4dc46e58aade",
+      "prompt": "What date was the memo released?\nReference OCR token: DEPARTMENT, JUSTICE, enESPANOL, RESOURCE, meOfficeofPublicAffairs, JUSTICENEWS, Department, Justice, OfficePublicAffairs, FORIMMEDIATERELEASE, Thursday,, December18, 2014, Attorney, General, Holder, Directs, Identity, Sex, Employment, New, Department, Justice, andU.S., Attorneys, Attorney, General, announce, thatthe, Departmentof, Justice, ketheposition, litigation, thatthe, protection, ofheCivi, imination, individual's, identity, including, transgender, informed, Department, component, United, prohibition, against, discrimination, basedon, identity, including, crimination,, reversing, Department, position, employers, discriminatein, employment, ensure, protections, Actof196, extended, thosewhosuffer, discrimination, identity., aidAttorney, General, GeneralHolder., treatment, allclaimants, Anditreaffirms, Justice, Department's, commitment, protecting, civilrights, Americans.\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2481,
+      "question_id": 37083,
+      "image_id": "5a4d1f725db30b12",
+      "image_sha256": "b4f95b7aa873e047e5b219513dabed3a11bdfbb1dfcbbbe3e23f399be4d8b707",
+      "prompt": "What is number 12's team called?\nReference OCR token: Met, 12\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2493,
+      "question_id": 37095,
+      "image_id": "724d582a1fb6c06d",
+      "image_sha256": "706a0ed7831f80f20dae6300b74ebb17744e7fc67ad10d5e68acb6f00984d9fb",
+      "prompt": "What's written on the crowd barrier?\nReference OCR token: OSENAL, OM/J, MIOR, GUNNERS, WW.WA, A\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2504,
+      "question_id": 37106,
+      "image_id": "45047ffd01cfb29d",
+      "image_sha256": "d45df139d50a1c28a944c2e63a4ad4f752adaa8f4734319f26dfd7852c5e1ff8",
+      "prompt": "What make is this remote?\nReference OCR token: 380/687, L, PRUHI\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2634,
+      "question_id": 37236,
+      "image_id": "48f54514302d1298",
+      "image_sha256": "e1d3151e6d58677d8442c12d2da87585a84946e8f8d723c47109ddf64356238e",
+      "prompt": "How to get to south ogden?\nReference OCR token: EXIT, 324, NORTH, NORTH, EAST, EAST, 89, Ogden, Oqden, South, Ogden, Ogden, EXIT, ONLY, RS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2648,
+      "question_id": 37250,
+      "image_id": "dfa14cad3255c3cd",
+      "image_sha256": "b9b159830e71eefb371c75a98e77c6080cfef27df18795bafa799eea75711028",
+      "prompt": "Where is this drink from?\nReference OCR token: Maker's, Mark, BOURBON, WHISKY, KENTUCKY, STRAIGHT, Distilled, aged, and, bottled, HANDMADE, the, Star, Maker's, Mark, Distillers, Hill, Farm,, etto,, Ky., USA, 70cl., 45%alc./vol., /vol.\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2670,
+      "question_id": 37272,
+      "image_id": "0837dd5c9895cf65",
+      "image_sha256": "065c08419b66bfd3524b6b867c78fa9c90120b1c005668f1dad1ce4c6557b5ad",
+      "prompt": "What's the number on the right side?\nReference OCR token: ARKADA, SOCIAL, *, DES-KONTROL, FAIDOSKADA, BOE, CINDUSAHUP, ANTI, TI-SOZI, AL, OG-XI-183, Jam, aretoa, 22:.30h, Aurrez, 7\u20ac, Takilan, 100\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2724,
+      "question_id": 37326,
+      "image_id": "540dc44fffa3c95f",
+      "image_sha256": "247d2b3385861ab09fd832258d9a1eba9c5a5c23717d878d4ff897427a1b9cad",
+      "prompt": "What is the percent alcohol by volume?\nReference OCR token: hOMAS, BE, EC, Blumde, ne, Iurgngne, aThomas, RECKET, telaboriselon, nethodes, aditionnelles, absencede, naturellement, salied, 33d\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2736,
+      "question_id": 37338,
+      "image_id": "19f3889aa7056ccb",
+      "image_sha256": "9a9829501f1ba4147301fb73d20290143584e234e854bd153dcb50dba39a095b",
+      "prompt": "What are the letters after tc?\nReference OCR token: SunExpress, Sun, COS, \"\u25cf\u25cf\u25cf\u25cf\u25cf!, ....., TC-SND\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2871,
+      "question_id": 37473,
+      "image_id": "2824436037dbb694",
+      "image_sha256": "ce1c747d0ddda47e98b9d50efdf777e60a3ef15e9178f1ad17a25fedac0cb094",
+      "prompt": "What state is the player in the red shirt from?\nReference OCR token: KANSAS, 5\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2895,
+      "question_id": 37497,
+      "image_id": "2f39a8f0171a2e82",
+      "image_sha256": "7f6559f3570782d037560806887017c820ad3806d9b3e2afb9def8fdaa6c70f0",
+      "prompt": "What food is sold to the left of the shop?\nReference OCR token: SHOEGASM, oeu, onis, PIZZA, 8149383414, AREHOUS, SALE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2921,
+      "question_id": 37523,
+      "image_id": "f8418c45981468e9",
+      "image_sha256": "d5cb06d0ce41672c1b5033aebffd547d33fb4821f2a9e85e058d283f545dc72e",
+      "prompt": "What app is the one with a white background and a lightening bolt?\nReference OCR token: Photos, Camera, Fantastical, Maps, Hipstamatic, Messages, Apple, Watch, Notes, tominder, Instagram, AOP, SHGNE, Netcaal, D, H06\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2926,
+      "question_id": 37528,
+      "image_id": "3f9235a71c8ea0ee",
+      "image_sha256": "456583f5e20eebb0251a80c13723be295b648cc73ac3d9b206ced1cc652a7aa8",
+      "prompt": "What date is the event over?\nReference OCR token: HSHL, JMN, BRITISH, DESIGN, IMARCH-12AUCUST, AUGUST2012, 1948, 2012, OVATIONINTHE, DERNSTAYOUNG, CsttmatonDesk, avi\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2967,
+      "question_id": 37569,
+      "image_id": "00618561e219c7f8",
+      "image_sha256": "b1a24cee3c81b91c94978cd4acaa2163b144cf4bb269a0bb69a87603e71f19dd",
+      "prompt": "What day is it?\nReference OCR token: ORNAMENT\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2977,
+      "question_id": 37579,
+      "image_id": "627320ba46373ab9",
+      "image_sha256": "318eaa13e837c1e0828220b026058b264b7a2766cb0a33e5ab9105a9fca954ed",
+      "prompt": "What movie title is in the background?\nReference OCR token: HRANA, GINSENG, H, ROCKST, ENERGYC, COL, F, hP, AR, I, 500ml\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2984,
+      "question_id": 37586,
+      "image_id": "a56b17c45ac1ac06",
+      "image_sha256": "b0b9b66fc10b141b8f6e5ba2f97b0a4a6cd77d8594b3ed6d40b092d3adf18277",
+      "prompt": "Where were these doughnuts bought?\nReference OCR token: 0OOS, NOEGES, LIRIHOOOO, NSHOLAVEEIO, LHod, I1Z, 4, GOOD, THINGS, COD0O, DOUGANUT, COME, IN, PINK, BOXES\u00ae\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 2998,
+      "question_id": 37600,
+      "image_id": "f77ae0bc1eb9aaba",
+      "image_sha256": "b87b3c9351b4152ed4f82f00167a500e40f766cfeefc1d421575af57e9489850",
+      "prompt": "What is the title of the book?\nReference OCR token: 88g8, Millions, 750L$, 6250L$, PLAY, PLAY, M, MONEY, DINSELL, FNLIGNDIOSELL, LAY, MONEY, Vi, rtual, edition, tion, RL, edi, tion!, and, Virtual, Edition\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3009,
+      "question_id": 37611,
+      "image_id": "190d115c6f68ca26",
+      "image_sha256": "07f570c2b7733999b23476c695f7cadd04036dec208463ab75bc2d4642cac0a5",
+      "prompt": "The print says to have what kind of holiday?\nReference OCR token: HOWIE, MANDEL, INTERVIEW!, 2009, WALL, CALENDAR!, GROSSOUT, KiDS, GAGS!, MAL, ZADAI, Tilkroo, SUPPER-, TIME, CLONE, WARS, HAVE, A, HOLIDAY, !, MADKIDS#13, DECEMBER2006, DISPLAYUNTIL, EBRUARY12\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3034,
+      "question_id": 37636,
+      "image_id": "03e1f9d4a0d592ba",
+      "image_sha256": "73cbfade1a272ae10f5c40db965fa8108ffba0c49a41561aee2dd38dae41a382",
+      "prompt": "What are the names of the sodas represented by these bottles?\nReference OCR token: GPL8, PINUT, PEPSI-COU, Pirato, Pepsi, RO, CocaCol, Coke, SMFLOZ, DEPOSIT*, 10\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3037,
+      "question_id": 37639,
+      "image_id": "2d71dc57d9b8ad68",
+      "image_sha256": "5b0a98e71499d00efc2fc2ca9d7fecae82ad924458e3690bdcf0a6de27a3ecca",
+      "prompt": "What team is the jersey from?\nReference OCR token: Hel, SC, RBNKS, 5, 5\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3043,
+      "question_id": 37645,
+      "image_id": "c31085d8f3cde533",
+      "image_sha256": "69a42bf7d352ec0ef29b0274be9b5d1418bcb23cc7b656340aff408efa2cc378",
+      "prompt": "What letter is in the green block?\nReference OCR token: ARISExpress2, [(Untitled)], Insert, Arrange, Window, Y60E, X5G0, B, 120%, 45, oceslandscape1, Process, nsertSmart, SmartDesign', Proces, Process, Process\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3055,
+      "question_id": 37657,
+      "image_id": "6646b6dc34dc4ad6",
+      "image_sha256": "4d6f0c5393e834e4a700693fc25fd6adbdf2f841f6eda8d7c4a3ef17ba1e81cb",
+      "prompt": "What brand is the beer in the green and silver cans on the top shelf?\nReference OCR token: In, CRONFTINC, SE-t, STOP!, POR, tOE, R, REO, Caiu, SEOK, BLeth., DV, cataatt, Duuel, ED, PoensEenter\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3056,
+      "question_id": 37658,
+      "image_id": "1e829ff28332f23c",
+      "image_sha256": "effb43e3d3180670ca6f816bb1280ccdfb9fdd133b8f4dee91128d5152bcfa63",
+      "prompt": "What should drivers in the area be on the look out for?\nReference OCR token: Pedestrians, str, crossing\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3061,
+      "question_id": 37663,
+      "image_id": "748c5210af12fd1c",
+      "image_sha256": "d10ac11039722a18863a507b8a51e6cf33eee6d5309f2cca6607336c588360fc",
+      "prompt": "What is written on the bottom left?\nReference OCR token: S, St, 3OoSdoH,, equow, ajew, SRON, oappr, Owned\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3079,
+      "question_id": 37681,
+      "image_id": "c8d8ca60388bc975",
+      "image_sha256": "9fb94e318663dfe5e52d1dd2bd8f0342657f9506d74cc69c999071dd31bf1e4e",
+      "prompt": "Where can you cruise to?\nReference OCR token: inidane, O;, NSWSY, SiveRibroG, miw, DENMARK'S, MAMUIMAUOY, Cruise, Legoland, I1, aminiariane, worldf, family, VIAN, ALDAVA, ETUAH\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3088,
+      "question_id": 37690,
+      "image_id": "f76db9cbeb6634c4",
+      "image_sha256": "ff89587269f5446678439160eab783288789ee0f44c1ec6e57efa39f7cbad6d8",
+      "prompt": "What does the quote say?\nReference OCR token: dawn, I'S, NOT, ENOVH, STEPH, TOBE, BE, COMPASSION, OU, MUST, AT\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3104,
+      "question_id": 37706,
+      "image_id": "a105a120c618af3f",
+      "image_sha256": "3f09ab852a2adacdc0c185c0309b439b9ecfec40bad2e0990dd2f1718e7c57b9",
+      "prompt": "What is the name on the ablum?\nReference OCR token: rammopher, TE, HERBERT, VON, KARAJAN, BEETHOVEN, VERTU, LEONORE, SJAIKOWSKY, OEMENWALS, LISZT, HONGAAR, ARSE, RAPSODIE, NR2, OHANN, JOHANN, STRAUSS, TSCH-TRATSCH, POLKA, DERSCHONEN, ENDONAL, BERLINER, PHILHARMONIKER, STEREO\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3145,
+      "question_id": 37747,
+      "image_id": "5482d668eb955708",
+      "image_sha256": "d146e0f71bb815e851c2bcdd05aeeba65f127c0ba9a07395f884031122a326ef",
+      "prompt": "What does the sign say?\nReference OCR token: A, H, A, R, 919, N., STONE, APARTMENTS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3200,
+      "question_id": 37802,
+      "image_id": "f14dc0dbe9515756",
+      "image_sha256": "ca2fc5304389d86f0fd84db221705e7fb86064c28dbc5365493f7a6a3cecab7c",
+      "prompt": "What brand is this clock?\nReference OCR token: \nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3214,
+      "question_id": 37816,
+      "image_id": "46759c073f68adb2",
+      "image_sha256": "17b0bc30fe202effe2c6891ba0a81949d28458278039f8dec53c2a00e00e2a1c",
+      "prompt": "What time is it on the clock in the upper right of the monitor?\nReference OCR token: temetExplerer, renleep, WindowsEiplerer, WE, ATS, 59911I3, 12, Containerbestellen, ministratie, Nieuwtabblad-G, FUJITSUMENS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3224,
+      "question_id": 37826,
+      "image_id": "2dd89e89e3a39efd",
+      "image_sha256": "748b34496a4d540ba976e635bb8da5a18ef98032e7c3380ee1055ba89599d28f",
+      "prompt": "What event is this athlete competing in?\nReference OCR token: WEST, LOTHIAN, RIATHLO, LOTHIAN, RIATHLO, 147, INB, RACING, Dianrob, htography201, 2012\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3233,
+      "question_id": 37835,
+      "image_id": "27c16e037819a596",
+      "image_sha256": "26486c16cf9555ec1cf6c4618356019e25f75613a339ef4cb12c39ac18d3a80e",
+      "prompt": "Who many movies do you get with the dvd in the back?\nReference OCR token: CAPITULOS, EN., SUGESTINO\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3252,
+      "question_id": 37854,
+      "image_id": "50431dd2e2a3818e",
+      "image_sha256": "e2077ffc61c145d40b152bd5a8ae371ba62c16a761125bcb87f2f4b28c752387",
+      "prompt": "What is the image on the mans shirt?\nReference OCR token: A, S0OCHRONE, PONIEE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3303,
+      "question_id": 37905,
+      "image_id": "01c4f4a2bb5bae43",
+      "image_sha256": "39e64d9c7008019d70ac961e6b7c7e0ccae23e256a839ceaa0d255ca3fd2ade1",
+      "prompt": "What is the title?\nReference OCR token: ZARZUELAS, FAMOSAS, T, YAWEKA, AGU, A,, AZUCARILLOSY, AGU, AMBOR, GRANADEROS, LA, REVOLTOSA, LA, VERBENA, DE, PALOMA, DONA, FRANCISQUITA, MARINA, BODA, DELUIS, ALONSO, BOHEMIOS, OTRASMAS..., ORQUESTAIBERIO, ORQU, DECON, CIERTOS., DIREC, MTRO, MORENO, ORROBA, COROSO, NTORES, MADRID, DIRECT, PEREDA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3319,
+      "question_id": 37921,
+      "image_id": "f692dc5bea9a6b33",
+      "image_sha256": "5992ba29ea64d1fddabcb59e3dd4595c329ca2df271914e0b9b040c44264a18c",
+      "prompt": "What year was this edition written?\nReference OCR token: HOBLE, The, EDITION, 1611, Vesion, ANDCOTS, James, LEATH, King, GENUINE, HOLY, DELUxE, Elegant, faleaia\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3325,
+      "question_id": 37927,
+      "image_id": "d0e4f6fd93c5b282",
+      "image_sha256": "66717d6483c8e8363e03a08882e73b8fb02f9d56bda07afee079b5999a8c960a",
+      "prompt": "What time is it?\nReference OCR token: METRARINO, FOREERN, MOTOROLA, 7:18PM, Verizo, 7:18, PM, Wednesda, esday,January, Q, Thu, 2:58, pm, &, 208\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3364,
+      "question_id": 37966,
+      "image_id": "40882a42d8d66b36",
+      "image_sha256": "dc1086528a474124f809ce36aad8e2f3e73e3b55bfab9e9566e8a1cacce8dae4",
+      "prompt": "This root beer is the what for thirst?\nReference OCR token: Kayc, Drink, TheFIRST, for, THIRS, ROOT, DELICIOUS, BEER\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3439,
+      "question_id": 38041,
+      "image_id": "e1a85708af778b92",
+      "image_sha256": "3f3dbc4032ccd264dc66f154134c4224d97bf9ab6ba8566092288d01a51ee08a",
+      "prompt": "What color is the text pie?\nReference OCR token: PLE, E, P, PR, PIE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3446,
+      "question_id": 38048,
+      "image_id": "803e0332090b144f",
+      "image_sha256": "cefd33cddbab195ef0ac0d28d5d0101e056507d3adc3c4617adb6d6e4a64c239",
+      "prompt": "What pages are they reading?\nReference OCR token: Problems, Changing, liberal, American, intellectuals, helped, like, and, about, whatever, advised, them., How, Such, was, Frederick, judgment, expressed, described, The, Indo-, unconscious, walks, riumph, democracy, Europeans-, brainchild, counterinsurgency, awareness, theorists, problems, analyzed, Vietnam, population, were, stop, overnment, authority, provinces, (And, became, destroyed, American, soon, they, plun-, planned, movement, peasants, history, \"South, Vietnamese, officials, confirm, plunder, novement, between, torture, million, peasants., sheep,\", higher, concerned, willingness, move.\", Furthermore,, hungry., technologi, consciousness., sure,, example,, ettlement,, Berrigan, further, expose, contribute, accumulate, svirtually, mitting\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3461,
+      "question_id": 38063,
+      "image_id": "cae70efd6016a666",
+      "image_sha256": "86622aee88610737cfc76d825b9299409539fec695253114f5d0378d5c8a3ba8",
+      "prompt": "What armed forces is on airplane?\nReference OCR token: 2168, 30, UNIT, INAVY, VRC-\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3478,
+      "question_id": 38080,
+      "image_id": "0c92b40f1cbcebca",
+      "image_sha256": "3c4bee51e4100ec0659f11b2eeead8bcd5a35bd250aa03342780699f8e8bbe32",
+      "prompt": "What phone number is on the back of this bus?\nReference OCR token: SCHOOL, SHERGENCYEVIT, BUS, 845, 895, 2525, B51, &, 8, 50047-BA, RISVEN, NOT, NRED, :\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3479,
+      "question_id": 38081,
+      "image_id": "52c8f56ad2ec6168",
+      "image_sha256": "7ceda4814a7e9f200a21f22c6ed574f4462038a9651ece0a06f19e186d280f4c",
+      "prompt": "What website is being visited on the screen on the left?\nReference OCR token: Lashdod, S\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3521,
+      "question_id": 38123,
+      "image_id": "218505bf452b22e5",
+      "image_sha256": "00763f695e5f652481e3f283ef37310755f5742b9d32c376f6fbcaa9f122b57d",
+      "prompt": "What does the sign say after command model?\nReference OCR token: u.S, R, fichal, COMMAND, MODULE, SERVICE, MODULE\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3540,
+      "question_id": 38142,
+      "image_id": "a90039ba8a060a2e",
+      "image_sha256": "ed36859bdcbde1257a691c991394eb342566f5d91b0f296a3f12b64d90a8d44e",
+      "prompt": "What is the brand of perfume?\nReference OCR token: dream, angels, dream, angels, desire, heavenly, Weaunstoe, REE, LAER\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3544,
+      "question_id": 38146,
+      "image_id": "079e8c6c050b34f6",
+      "image_sha256": "401f7b274897057b105e4ace16dd21f195289c0e749be10e1b2fd3c6813a6117",
+      "prompt": "What is the building number to the left of the man?\nReference OCR token: 23, Attpapier\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3547,
+      "question_id": 38149,
+      "image_id": "416735f0c7dda0f4",
+      "image_sha256": "f889db5b396c81b3f972d30f983987de07c75172811400c7b7df75cb722af2aa",
+      "prompt": "What is the jersey number of the player in the middle?\nReference OCR token: OHS, OHS, 62, OHS, $2, 60\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3549,
+      "question_id": 38151,
+      "image_id": "aff45eb75b9e7a6a",
+      "image_sha256": "442260d5b7770d47047818fac537efad91830b1f19eb5c720d96bd05c5d8bee6",
+      "prompt": "Is this some type of alcohol?\nReference OCR token: Provence, MEDAILLE, Estandon, ARLENT, Depuis, 1947, A.O.C, Provence, Costralce, Cotes, Cates, de, de, Proreace, Appellation, 2010\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3584,
+      "question_id": 38186,
+      "image_id": "4fab1e1f60726a68",
+      "image_sha256": "15a731a505192a93f92ff56b36a6646ed5508a2e05f3f86c94ae65ba1f380064",
+      "prompt": "Are they part of team dolmix?\nReference OCR token: TEAM, DOLMIX\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3585,
+      "question_id": 38187,
+      "image_id": "4fab1e1f60726a68",
+      "image_sha256": "15a731a505192a93f92ff56b36a6646ed5508a2e05f3f86c94ae65ba1f380064",
+      "prompt": "What is written on the plane wing?\nReference OCR token: TEAM, DOLMIX\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3589,
+      "question_id": 38191,
+      "image_id": "fca0891051e3ad6b",
+      "image_sha256": "e53211d30762b5f507aca9adea1f860bd2fc6a5a3f241f7919286917c70c02e3",
+      "prompt": "What number is visible below the gold sign?\nReference OCR token: \nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3595,
+      "question_id": 38197,
+      "image_id": "c8c92c8b9250020a",
+      "image_sha256": "0c38721c6b9d5f3c9e7434f664c1dfccd819053062476f9fc91d354c0b8be10c",
+      "prompt": "What greeting is written on the letter?\nReference OCR token: good, oye, D\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3606,
+      "question_id": 38208,
+      "image_id": "0021804a9f9d5db6",
+      "image_sha256": "52daa5bd1340c4d7e8f0ac800c1ac1668f494f3c70e4b6f3d72c347e311d3cd5",
+      "prompt": "What is the full plate number?\nReference OCR token: KP-52-HH, HH\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3635,
+      "question_id": 38237,
+      "image_id": "3f2cf3a41f5038ad",
+      "image_sha256": "92c3277b8f10e7aba3b14be0c3c8602f4c805f79d8c084a77bcf06b53db27e17",
+      "prompt": "What is written on the burger box?\nReference OCR token: \nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3684,
+      "question_id": 38286,
+      "image_id": "951184493cdcc5bb",
+      "image_sha256": "e1df4775189e0401944c97b5cadefb23c50d91b7b1e8c0042b1d678bae7e34f8",
+      "prompt": "What festival is being advertised on the taxi?\nReference OCR token: ANYWHITE, ESHIRTS, HATS, 5, ATV, YcTAXI\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3708,
+      "question_id": 38310,
+      "image_id": "016a97b23b613882",
+      "image_sha256": "8a47e42b9995be627f1764521b836e547df32f7aeea47d75501c6995de2674fe",
+      "prompt": "What type of lab is the car from?\nReference OCR token: NATIONAL, SEVERE, STORMS, ABORATORY\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3725,
+      "question_id": 38327,
+      "image_id": "37749ac2f2f8693c",
+      "image_sha256": "1f2cf084fbabdf012cde0c1603aa5071663d61dff2aaa5acb960339657f5b7bd",
+      "prompt": "What year is this wine?\nReference OCR token: POKTO, Comte, de, Bosredons, Chiteau, Belry, BERGERA, ROSE, APPELLATIO, 125%vol, 2013, COMTE, DEBOSREDON,, Mis, EN, BOUTEILLE, AU, POMPORT, ATEAR\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3728,
+      "question_id": 38330,
+      "image_id": "c775efbcdd3c874b",
+      "image_sha256": "882fd3ec5aa49d527ff61496ba108ed5ecbdb96377a0ff37ef5c2b36ed542806",
+      "prompt": "What is kajiya's number?\nReference OCR token: t5, 9, SHINIZD, 2781, 12\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3746,
+      "question_id": 38348,
+      "image_id": "8c7f0f3cb77d9a96",
+      "image_sha256": "bdead61ebbd3395137d7b7c2c5ea9e6c5baa8b9c304b10e6a769e75c57b2dbf8",
+      "prompt": "What type of phone is shown on the right?\nReference OCR token: Jl)Ase!, \"WUl, \"ohi, ajld!, Qatar, Domains, Registry, Maosw, !il, Jseall, dalA, lc, jubill, Je, DownboadCatarDomainsmobileapp, MMishlabuat, WfudGdJeR, ANDROD, hhii, Ragterpr.DensiaINodl, Registeryour, mainNowl!, Www.d\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3770,
+      "question_id": 38372,
+      "image_id": "f1b4532de184af7e",
+      "image_sha256": "b6b10312539bed528c78eefc0eeb7f84f432cf0058aaedf6ba089c3ff612904e",
+      "prompt": "Who signed this letter?\nReference OCR token: srolaheo, Petre, repivento, di, anni, cimgnunds, Prepis, entrambi, residenti, in, questo, Comune., psimalses, Isy, Geunafa, elly, llalvinenis, ha, paie, all, le, Jull, Harhvizie, alte, Spruiuta, nylishtenalLunnag, smite, Hallasaullla, Shue, lit, Giovena, fenlemie, ere, Pola, Culo, kelango, Petia, Audy\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3824,
+      "question_id": 38426,
+      "image_id": "3f627247c3b8b068",
+      "image_sha256": "503f7a7a340212b314b036550babd492c63d2ebc0a060de79c961774514fb41d",
+      "prompt": "What kind of brick does the box mention?\nReference OCR token: pugouy, Arto\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3910,
+      "question_id": 38512,
+      "image_id": "8736dac667e8caa5",
+      "image_sha256": "59610f6978eb61f3083ba4276ca52150eddcab2a8665b0161a77f1b1526cc5b0",
+      "prompt": "Is this a virtual system?\nReference OCR token: Computer, Blessing, Blessings, this, machine,, May, clean., Let, files, stay, where, they're, put,, Away, from, disk, drives, keep, soot., From, shall, no, spikes, on, power, lines., As, oaks, were, sacred, the, Druids,, not, the, keyboard, suffer, fluids., Disk, shall, more, than, rarity,, The, memory, shall, miss, parity., From, shall, come, wonders,, line, noise,, blunders., May, never, virus,, And, software, stay, desirous., Oh, printer, never, jam,, And, turn, output, into, spam., Eris,, noble, queen,, Keep, Murphy, from, machine., Zhahai, Stewart\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3939,
+      "question_id": 38541,
+      "image_id": "ee223ca336449259",
+      "image_sha256": "7e1238a0396d2e33a6342fba3e264381ca56d523876a5a53b4a338ad128af311",
+      "prompt": "What size are the sparklers at the bottom right?\nReference OCR token: Handara, WORKS, JO, Srandard, Chak, Sentened, w\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3941,
+      "question_id": 38543,
+      "image_id": "1fa57dfbfb65a945",
+      "image_sha256": "5af099cc17aedbe208bde45d4f7c9bc8c3590042ce52f9dbe45c4d7a888f0887",
+      "prompt": "What is the title of the poster with the army man in it?\nReference OCR token: X, F, 1th, They, TA=, RISE, A**B*, 30, OF, ASIA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3953,
+      "question_id": 38555,
+      "image_id": "7b8375a82374f0f6",
+      "image_sha256": "2ebb1142730846495fde8f516be2863a0af7dc1bb874777d4fe22f285a9d80ef",
+      "prompt": "What does the checkout sign read?\nReference OCR token: BONUS, cn, BONUS, 7937, BeY, Jbbots, SEPOOOOO, 32393, 33333339, 333733, wh.722200\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3967,
+      "question_id": 38569,
+      "image_id": "885268cde91c955c",
+      "image_sha256": "b2fc9dcb9beb7986a5df57ba0b31e32f7b1afb88677635f6bab52df27b611968",
+      "prompt": "What brand of phone is being advertised?\nReference OCR token: ARENA, LG\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3989,
+      "question_id": 38591,
+      "image_id": "0575ba5a0f293756",
+      "image_sha256": "6b406bba1c0ce648dd61bfc92e0ffee30632a8df46bfac43dc36e63a78d74e52",
+      "prompt": "What is the number of the license plate?\nReference OCR token: WAY, KRONGONE, NEWS, stops, Breaking, News., 5R96672, KRON4.COM\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 3993,
+      "question_id": 38595,
+      "image_id": "b34be2e8d59288be",
+      "image_sha256": "1c19afc3b320ce0b322a1f07e7c8d0ec29e229a95b2284a8ac5e49aefe02eb20",
+      "prompt": "What is on their shirts?\nReference OCR token: BoS, NOV, BRASTL, BOSS, BRASIL, S, NOVA, PiANO, BOP, SHOW\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4037,
+      "question_id": 38639,
+      "image_id": "c0aa4be8d0dd95aa",
+      "image_sha256": "1bf5ba34a1c37ebf8b60e615c727e32b64e808d83bdcc0567fc1227e95b091da",
+      "prompt": "What brand of mac is that?\nReference OCR token: creativestyle, E, WARD-WINNING, WEB, AGENCY, FOR, ORGERMA, MARKE, EADERS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4040,
+      "question_id": 38642,
+      "image_id": "d3006fae309edba7",
+      "image_sha256": "b525377c21c451774b86759e9c5f90d97ef2bcb074e4465773299ec006a79db1",
+      "prompt": "What is the name of the publication?\nReference OCR token: LIUFAU, NEEDS, PROTECTION,, Sports, 1D, BocoDeals, Daily, Camera, NEWMOON, Localtrensures., Full, Pedicure, Chefs, plan, sustainable, summit,, Essentials, 1B, Superior, candidates', forum,, Local, 1C, Wednesday,, September, 24,2014.51.00www.dailycamera.com, 2014, Boulder, to, expand, smoking, ban, ByEricaMeltzer, City, process, start, next, week;, broader, smoking, ban, expected, by, year's, end, Verde, Food, opening, and, mortar, staurant, Boulder, Boulder, Marathon, Director:\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4054,
+      "question_id": 38656,
+      "image_id": "2d1999870f41b5ce",
+      "image_sha256": "82caf398e01eefc2ad454442a6c417ac7ae211ec42b69f6f20a661d44dc1a4cb",
+      "prompt": "What is the name on the sign?\nReference OCR token: BAARA, Uh, Like, **, .E, TINE, ILAGRA, CLIE, @#:*%295\u20ac, ., 63245843, 14\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4072,
+      "question_id": 38674,
+      "image_id": "1b3c95d8cb764265",
+      "image_sha256": "fcb102d0470749d2f5dcecb4b045e050a02c9dd3e7335be4c0b98bc93c9642ee",
+      "prompt": "What type of literature is the barron book about?\nReference OCR token: DEATHWATCH, JEAN, GENET, FABER, SELECTEDWRIN, GSOF, GERTRUDE, STEIN, Albert, Camus, MOSH, HORROR, LITERATURE, YOU, DON'T, HAVE, TO, FUCK, PEOPLE, OVER, TO, SURVIVE, SETH, TOBOCMAN, SOFT, SKULL, PRESS\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4098,
+      "question_id": 38700,
+      "image_id": "a85c9148747ada87",
+      "image_sha256": "6ea5fb09e6fd28ce863013946710e13cf9cb5af2f6ddac3659580bef22324573",
+      "prompt": "What is the name of this beer?\nReference OCR token: aRt, dt, SAPPORO, ARUS, CENTUR, WITH, POL, ERNON, KRTTEN, BREWED, SINCE, 1876, IN, HOKKAIDO, CLASSIC, #9*o, isan, brewedwith, carefully, selected, ingredients, SapporoCless, eminently, drinkable, flavor, extravagance, #100, \u00a3E-\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4115,
+      "question_id": 38717,
+      "image_id": "9bf9315a8c80f5d7",
+      "image_sha256": "0eac612d42129411bd78f9ce05b02ffddad47b29a94dcddec6c7c60748c84bcd",
+      "prompt": "What city is 69 km away?\nReference OCR token: 69, KM, IXTLAN, DEL, RIO, GUADALAJARA, 210, KM, 782, KM, CD., DE, MEXICO\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4137,
+      "question_id": 38739,
+      "image_id": "c2cd2acc77c02ad4",
+      "image_sha256": "48080bf412fbf6febd2701f4ec5a5526b4fecd46fc94e34b3299297223e82789",
+      "prompt": "Who is the author of this book?\nReference OCR token: As, British, Best, Seller, was, called:, Best, Science, Fiction, Storiesof, brian, W., aldiss, who, can, replace, 300, a, man, ?, He, is, the, last, man, Earth, His, only, weapon, RE, world, robots, his, human, voice, VIRTUOSO, PERFORMANC, brand-new, startling, about, brilliantly, brought, -The, TheSaturda, Saturday\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4140,
+      "question_id": 38742,
+      "image_id": "3d70197ad2bd245c",
+      "image_sha256": "afd2d4a8f3d9784e839fc6b44fb618a589da3b1c17468aa1ef7eafee78437ce3",
+      "prompt": "What is coming up in 900 metres?\nReference OCR token: 12, Herning, Esbjerg, T, 5, 5, Ringkobing, 18, Holstebro, Messecenter, 900, m\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4160,
+      "question_id": 38762,
+      "image_id": "d6a13284abb93a52",
+      "image_sha256": "9d71a22d104660e034ce7b87aa9bbd09af3b07cbc4bedb4082d6d56060eac6af",
+      "prompt": "What is in the bottles?\nReference OCR token: STOLICHNAY, OLICHNAY, STOLICHNAY, STOLICHNAY, STOLICH, MOHE, lichnay, Lichnay, voduca, olichnay, Stoliche, RUSSIANVO, iNes, ThreeOlives, hreeOlives, tolichne, odprser, SALE, SANY, NVO, RUSHAI, VODK, RUSSIAN, SALE, TOLICHNAYA, MTL/500, Stoli, RATED, WORLD'S, VODKA, RUSSIAN, VODKA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4187,
+      "question_id": 38789,
+      "image_id": "80740ae529323402",
+      "image_sha256": "ef020368f4cd171f06368910487c90c86bb088aa3de698f6a4d38dd8b4b473c0",
+      "prompt": "What is the percentage off on the refrigerator?\nReference OCR token: 20%, \u00ae\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4197,
+      "question_id": 38799,
+      "image_id": "e1d1952b478e89ec",
+      "image_sha256": "4511596154cf266fa8290c99e88c0c1ed8db49068dd9e08a24baf9b82c2992bf",
+      "prompt": "What brand of phone is being used?\nReference OCR token: PREVIOU, Ooooooo, 0xXXXXX, lfft, calculator, EnterNEW, ResponseRate, analy, from, 00.00, creativelif, lift, Your, Response, 00.00\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4246,
+      "question_id": 38848,
+      "image_id": "039832d67de29788",
+      "image_sha256": "9bd2bad5187dda744405fa94736d58443293a3b63bfc5445e69d968d24a96327",
+      "prompt": "What kind of emergency vehicle is this?\nReference OCR token: GCEH, Sel, UMA2, RNICIPALD, *, AIDNAJUAMA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4249,
+      "question_id": 38851,
+      "image_id": "da47d6dd9cc5ed0d",
+      "image_sha256": "4cd66004c590ddf54507b1a76ae9d6a8f3b582ed8e6c8aaceb1d02eadb03ed34",
+      "prompt": "What kind of technology?\nReference OCR token: O), Cart, Zeiss, 41MPsensor, /LELS00/S0/S96LS, JonWodJo, 208-Wd, 208-WaNad, adAl, ppow, VIXON, Hphtay, GH, FG, Sense, Applied, Demystifying, Technology\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4276,
+      "question_id": 38878,
+      "image_id": "638959deb5a9ee65",
+      "image_sha256": "4e8167600c13a042a163523bec3c8cef4d8ae125abd73e1ff035706efeac4346",
+      "prompt": "What kind of box is this?\nReference OCR token: WW\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4281,
+      "question_id": 38883,
+      "image_id": "3d647d914e314ba8",
+      "image_sha256": "e242b6bbf280785cea953d5e681a008627cf1ec2ba7ae776cf4ad2b6e93c5e26",
+      "prompt": "What kind of wine is this?\nReference OCR token: RIESLING, TROCKEN\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4312,
+      "question_id": 38914,
+      "image_id": "03cf788293866e59",
+      "image_sha256": "7ecf2fae80eaab7d2f4eb9e86ba04aef522221cef6599aab2d2b93ce4e005dc9",
+      "prompt": "Does the phone on the left's name end in \"u\"?\nReference OCR token: IZBu, ba\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4313,
+      "question_id": 38915,
+      "image_id": "151baa8554a73267",
+      "image_sha256": "e4671186feec897537641894fe417ec2e83f568a9515e960cec86da86a3ee463",
+      "prompt": "What is inside the trash can?\nReference OCR token: general, litter, TERBOROUG, Cn, COUNCH, ecycle, here, CocaCola, I\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4335,
+      "question_id": 38937,
+      "image_id": "3cabd5faa931f343",
+      "image_sha256": "38338112351b102c3f034c363bfdbb19c2e5e6ad726a3e2ab394219c4840cba9",
+      "prompt": "On the bottom bottle what does the label say?\nReference OCR token: QUAD, ILLE, BALENCIAGA, QUARCI\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4383,
+      "question_id": 38985,
+      "image_id": "09d87af81aa6b8cd",
+      "image_sha256": "c2a733b6d92e8e55ab2259c785b6bd8c3e35699701aa863b160bec45f5d44dee",
+      "prompt": "What word does it say on the bins in white?\nReference OCR token: TEEMI!IL, NILH, !!I, Mjanmgn, wittt, Glass,, Cans, Paper, Plastic, Bottles, Glass,Cans, &PlasticBottes, Bolton, Bolton, recycle, Crecycle, bolton, recycle, cle, for, bolton\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4424,
+      "question_id": 39026,
+      "image_id": "cde910e31ca76087",
+      "image_sha256": "5e4edccddeb824ed80ec0b7ad687d0b867aeeae9968b9a849a820c9e65edc669",
+      "prompt": "What brand of clock is this?\nReference OCR token: 12, 9, MoMA, 3, 6\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4534,
+      "question_id": 39136,
+      "image_id": "6e339a4edabe2bbf",
+      "image_sha256": "a07ff380fae26db80f6c2d63036d0050cfdf1956745d361e938f5edf8d5b3588",
+      "prompt": "What kind of street sign is this?\nReference OCR token: STOP\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4555,
+      "question_id": 39157,
+      "image_id": "21f2209e5e4975fb",
+      "image_sha256": "629bd140306f6a5306af8c765944474feaf0096dc69bf272b552f63294cd55b4",
+      "prompt": "What is the name on the can?\nReference OCR token: THEBREWERTA, BREW, PRESENTS, RESURREC, 12Fluid, (355m), i, 0OXD, \u2022\u20220\u2022\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4561,
+      "question_id": 39163,
+      "image_id": "552d4d5f6ebff600",
+      "image_sha256": "2f12e3b74bace07cc41be7b442e1e2c1574dc8f3e7f9356a7378fda32d595774",
+      "prompt": "What year was this wine made?\nReference OCR token: Siss, 200, Pinot, Blanc, OREGON, Willamette, Valley, 13%.BvVs, A\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4617,
+      "question_id": 39219,
+      "image_id": "124004bbd1b656be",
+      "image_sha256": "0ca041e3ce84f66c96c6d98dda20108bb3212be50875c7b1faff08d153880fa7",
+      "prompt": "Is mercedes referring to a name or the car?\nReference OCR token: Monedas, perforadas, en, 1944, para, que, circularan, exclusivamente, en, el, Lazareto, Las, Mercedes, y, en, el, Sanatorio, Duran, 1, colon,, 1935\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4631,
+      "question_id": 39233,
+      "image_id": "9f8ff7d76a47943f",
+      "image_sha256": "7d7083084bff5fe7a0e03e1dc98690e473a3837cb9b2c56c255b7b69624ba6a3",
+      "prompt": "Does this laptop have a k key?\nReference OCR token: \nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4639,
+      "question_id": 39241,
+      "image_id": "0ce9cc328b874813",
+      "image_sha256": "def4cdb723a36942b30cf016affeff4d69f3c9bbabee2db87417baf285ea38c8",
+      "prompt": "Who's office is shown?\nReference OCR token: TIME, The, Ray, A., Kroc, Office, Exhibit, at, Hamburger, University\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4644,
+      "question_id": 39246,
+      "image_id": "daf1e1835dfeb276",
+      "image_sha256": "77b5d056f83c4a2b632ade21d624a51997377579affd57233deb11d2d24d75fc",
+      "prompt": "What animal does this person's team represent?\nReference OCR token: Breilla, VG, 2, ORGE, MEJIA, PERALTA, TA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4713,
+      "question_id": 39315,
+      "image_id": "ca279fcde178427f",
+      "image_sha256": "2de57c34e1f081ee42d57c9f0cc6c574e87ea0a0d47b2fd58199e8d0783fcb2f",
+      "prompt": "What edition is this book?\nReference OCR token: WASHINGTON, SCRAMBLES, Selected, Nontechnical, Ascents, 2nd, edition, M, MOUNTAINEERS, BOOKS, PEGGY, GOLDMAN\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4732,
+      "question_id": 39334,
+      "image_id": "20b4fd2a4da264c9",
+      "image_sha256": "6cb8833340d1dc3ab15390f5e4380efa3394d950a9992fb430a1fa69e490eca6",
+      "prompt": "Does y love df?\nReference OCR token: #ABp8p, rovee\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4763,
+      "question_id": 39365,
+      "image_id": "c631aaa23a493d28",
+      "image_sha256": "8f1779245afcab23d68d745fda3cab60163dd0cfc9534d9848d7acecaf41a642",
+      "prompt": "What is the number by the camera lens?\nReference OCR token: MEGA, SAMSUNG, SUNG\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4808,
+      "question_id": 39410,
+      "image_id": "2ee9c57cae6b426a",
+      "image_sha256": "1863c3e10f02a077b447280fbf3d8395f1e375beb8b762f512823042218da765",
+      "prompt": "In the jar next to the mustard on the bottom shelf of the refrigerator door, how it that item cut?\nReference OCR token: ONGA, CccaCata, zera, zero, mLW\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4885,
+      "question_id": 39487,
+      "image_id": "07552784ea72df13",
+      "image_sha256": "fb6e734aaa37be8d73df76325e80c1c4ac89490bc01b12fa2097e1c4f19d6941",
+      "prompt": "Name one of the brands of wine that he is buying?\nReference OCR token: KNM, ENETEPN, HHAR, 0%, DJJIEKUMA, SAMOHLLAND, Garlan\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4899,
+      "question_id": 39501,
+      "image_id": "e0cfbe1c13372905",
+      "image_sha256": "4124b2771f68daf68cfd14859802499de31c03dee387762d106d50df02daa817",
+      "prompt": "What is the name of the blue cd?\nReference OCR token: HAR, NITU, MAERSK, TItt**Ht, XORCISN, NUTA\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4948,
+      "question_id": 39550,
+      "image_id": "e081deec0d8211a0",
+      "image_sha256": "e9836579bb65aef89ae26624d744529ba8afe7658ec427ea3881bc40571f7775",
+      "prompt": "Who are the authors?\nReference OCR token: Jesse, Dubliners, Young, Russell,, ps, Ronald, Cohn, ANSE, S\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4960,
+      "question_id": 39562,
+      "image_id": "44c0ab731912e8e4",
+      "image_sha256": "fd18cf878bece02a9f8a19c39f47ab7fec66d059de6558f3ca6c33eaf9885bc7",
+      "prompt": "What brand is the beer?\nReference OCR token: brewed, (E), s, P, ##100, ZEZE-, Alc.5%, ROLER, VAL, 887, BREW, TRADITIONAL, CEOSU, BORN, BL, YEBSU, BO, 1887, PS, m, SU, Premiui, #, YE, EER, YEBISU, K, premium, beer, YEBISU, BEER, nd, seleet, hope, ALL, MALT, BEER, NSU, REER, brewed, from, al, art., inied, from, 100%, fine, malt, and, selecthp, rich, and, mellow, premium, with, with\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4977,
+      "question_id": 39579,
+      "image_id": "fbac42c3a2ee2a21",
+      "image_sha256": "c7a0a52f45fc2e26fc262a5ff8362aa855bdeaffddfd4279c2b45dea4e3fa6da",
+      "prompt": "What kind of trouble is this wine?\nReference OCR token: DOUBL, LOVE, ROUBLL\nAnswer the question using a single word or phrase."
+    },
+    {
+      "source_index": 4996,
+      "question_id": 39598,
+      "image_id": "8cfd3916eac85404",
+      "image_sha256": "d9dd2aae77878c6a1150b294216458085bbfe66a161f67f9d88a49390aa37505",
+      "prompt": "What brand is on the red and black jerseys?\nReference OCR token: R, Reebo, Ex\nAnswer the question using a single word or phrase."
+    }
+  ]
+}
