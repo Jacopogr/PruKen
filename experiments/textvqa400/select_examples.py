@@ -41,18 +41,35 @@ def main(run):
     changed = [dict(question_id=q, old_text=old[q][1], new_text=t, old_score=old[q][0], new_score=s)
                for q, s, t in shared if (s, t) != old[q]]
 
+    # Runs from before the token-id fix only have the answer text; they stay readable
+    # but cannot serve as teacher-forcing references (re-tokenizing is not equivalent).
+    has_ids = all('reference_ids' in r for r in records)
+    if not has_ids:
+        print('WARNING: no generated token ids in this run; rerun the full model before using '
+              'score1_examples.json as teacher-forcing references.')
+
     manifest_by_id = {x['question_id']: x for x in manifest['examples']}
-    usable = [dict(question_id=r['question_id'], image_id=r['image_id'], score=r['score'],
-                   answer=a['text'], prompt=a['prompt'], rendered_prompt=r['rendered_prompt'],
-                   output_tokens=r['output_tokens'],
-                   in_textvqa200=manifest_by_id[r['question_id']]['in_textvqa200'])
-              for r, a in zip(records, answers) if r['score'] >= 1 - 1e-9]
+    usable = []
+    for r, a in zip(records, answers):
+        if r['score'] < 1 - 1e-9:
+            continue
+        entry = dict(question_id=r['question_id'], image_id=r['image_id'], score=r['score'],
+                     answer=a['text'], prompt=a['prompt'], rendered_prompt=r['rendered_prompt'],
+                     output_tokens=r['output_tokens'],
+                     in_textvqa200=manifest_by_id[r['question_id']]['in_textvqa200'])
+        if has_ids:
+            assert r['reference_ids'], f"empty reference for score-1 question {r['question_id']}"
+            entry.update(reference_ids=r['reference_ids'], output_ids=r['output_ids'],
+                         retokenization_matches=r['retokenization_matches'])
+        usable.append(entry)
     scores = [round(x['score'], 2) for x in records]
     result = dict(run=str(run), pbs_job=summary['pbs_job'], count=400,
         accuracy_percent=100*summary['accuracy'],
         score_distribution={str(v): scores.count(v) for v in sorted(set(scores))},
         score1_total=len(usable), score1_in_textvqa200=sum(x['in_textvqa200'] for x in usable),
         textvqa200_shared_identical=200-len(changed), textvqa200_shared_changed=changed,
+        token_ids_available=has_ids,
+        score1_retokenization_mismatches=sum(not x['retokenization_matches'] for x in usable) if has_ids else None,
         criterion='full-model official TextVQA score == 1 (at least 4 of 10 annotators agree); sample order')
     (run/'selection.json').write_text(json.dumps(result, indent=2)+'\n')
     (run/'score1_examples.json').write_text(json.dumps(usable, indent=2)+'\n')

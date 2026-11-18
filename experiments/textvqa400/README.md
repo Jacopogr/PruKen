@@ -33,8 +33,28 @@ Output goes to `artifacts/baseline400-<PBS_JOBID>/`. At the end the job runs
   `textvqa200/results/2026-11-15/full/` (reproducibility check; differences are
   listed, not fatal);
 - writes `selection.json` (score distribution, counts) and
-  `score1_examples.json` (score-1 examples in sample order, with answer and
-  rendered prompt, ready to be used as teacher-forcing references).
+  `score1_examples.json` (score-1 examples in sample order, with answer,
+  rendered prompt and generated token ids).
+
+## Teacher-forcing references
+
+Use `reference_ids` from `score1_examples.json`, not a re-tokenization of
+`answer`. LLaMA's tokenizer can split the decoded text differently from the
+generated sequence (notably the leading-space piece), so the "first answer
+token" would no longer be the one the model produced. `run.py` therefore stores
+per example:
+
+- `output_ids`: raw generated ids (generation from `inputs_embeds` returns only
+  new tokens), including the final `</s>`;
+- `reference_ids`: `output_ids` without a leading `<s>` or trailing `</s>`/pad;
+  decoding it reproduces `answer` (asserted during the run);
+- `retokenized_ids` and `retokenization_matches`: diagnostic comparison with
+  `tokenizer(answer, add_special_tokens=False)`.
+
+`selection.json` reports `token_ids_available` and how many score-1 examples
+would get a different reference if re-tokenized. Runs made before this change
+contain no ids: `select_examples.py` still works on them but prints a warning,
+and the full model must be rerun before the examples are used as references.
 
 Expected cost: about 1 minute of inference plus model loading (the 200-question
 full run took 26.9 s of inference).

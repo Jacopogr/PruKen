@@ -135,6 +135,14 @@ with (out/'answers.jsonl').open('w') as answers, (out/'per_example.jsonl').open(
         torch.cuda.synchronize()
         elapsed = time.perf_counter()-t0
         text = tokenizer.batch_decode(output, skip_special_tokens=True)[0].strip()
+        # Teacher-forcing reference = the exact generated ids. Re-tokenizing `text` can split
+        # it differently (e.g. the leading-space piece), changing the "first answer token".
+        output_ids = output[0].tolist()
+        reference_ids = output_ids[1:] if output_ids[:1] == [tokenizer.bos_token_id] else output_ids[:]
+        while reference_ids and reference_ids[-1] in (tokenizer.eos_token_id, tokenizer.pad_token_id):
+            reference_ids.pop()
+        assert tokenizer.decode(reference_ids, skip_special_tokens=True).strip() == text
+        retokenized_ids = tokenizer(text, add_special_tokens=False).input_ids
         ntext = ids.shape[1]-1
         expected = {i:ntext+(576 if args.method=='full' else (284 if args.method=='divprune' or i<20 else 38)) for i in range(32)}
         assert trace == expected, (trace, expected)
@@ -154,7 +162,9 @@ with (out/'answers.jsonl').open('w') as answers, (out/'per_example.jsonl').open(
         answers.write(json.dumps(answer)+'\n'); answers.flush()
         results.append(dict(index=index, question_id=gt['question_id'], image_id=row['question_id'],
             score=score, inference_seconds=elapsed, preprocessing_seconds=prep,
-            output_tokens=output.numel(), peak_allocated_bytes=torch.cuda.max_memory_allocated(),
+            output_tokens=output.numel(), output_ids=output_ids, reference_ids=reference_ids,
+            retokenized_ids=retokenized_ids, retokenization_matches=retokenized_ids == reference_ids,
+            peak_allocated_bytes=torch.cuda.max_memory_allocated(),
             peak_reserved_bytes=torch.cuda.max_memory_reserved(), visual_offset=35,
             prefill_layer_lengths=trace.copy(), kept_indices=kept, rendered_prompt=prompt))
         records.write(json.dumps(results[-1])+'\n'); records.flush()
