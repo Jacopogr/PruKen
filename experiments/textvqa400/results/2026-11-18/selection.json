@@ -1,0 +1,20 @@
+{
+  "run": "artifacts/baseline400-551315.hpc3-head1.unitn.it",
+  "pbs_job": "551315.hpc3-head1.unitn.it",
+  "count": 400,
+  "accuracy_percent": 57.07500000000002,
+  "score_distribution": {
+    "0.0": 155,
+    "0.3": 14,
+    "0.6": 14,
+    "0.9": 13,
+    "1.0": 204
+  },
+  "score1_total": 204,
+  "score1_in_textvqa200": 99,
+  "textvqa200_shared_identical": 200,
+  "textvqa200_shared_changed": [],
+  "token_ids_available": true,
+  "score1_retokenization_mismatches": 3,
+  "criterion": "full-model official TextVQA score == 1 (at least 4 of 10 annotators agree); sample order"
+}
