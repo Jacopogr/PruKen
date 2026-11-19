@@ -81,8 +81,7 @@ def process(model, ex, layer, token_budget):
     skipped = [c for c, g in [('primary', primary), ('context', secondary)] if not g]
     new = [s for s in plan_sets(primary+secondary, context, eligible) if s not in table]
     conditions += [dict(windows=list(s), **r) for s, r in zip(new, M.evaluate(model, ex, h, layer, new, token_budget))]
-    import torch
-    torch.cuda.synchronize()
+    M.synchronize()
     return dict(question_id=ex.question_id, layer=layer, reference_ids=ex.reference_ids,
                 width=ex.width, height=ex.height, eligible=eligible,
                 gains_p_first=[gains[w] for w in range(P.NWIN)], ranked=ranked,

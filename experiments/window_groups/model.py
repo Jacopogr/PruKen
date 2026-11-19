@@ -113,6 +113,11 @@ def prepare_example(tokenizer, model, processor, example, images_dir):
                    embeds, teacher, positions, targets, n)
 
 
+def synchronize():
+    import torch
+    torch.cuda.synchronize()
+
+
 def _mask(layer, h):
     """None for FlashAttention (causal inside the kernel), additive causal mask otherwise."""
     import torch
