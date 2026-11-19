@@ -2,7 +2,6 @@
 #PBS -N pruken-base400
 #PBS -q shortGPUQ
 #PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
-#PBS -l place=excl
 #PBS -l walltime=00:30:00
 #PBS -r n
 #PBS -j oe
@@ -23,9 +22,12 @@ cp experiments/textvqa400/baseline.pbs experiments/textvqa400/prepare.py experim
 git rev-parse HEAD > "$run/git-head.txt"
 git diff > "$run/source.patch"
 sha256sum third_party/information-horizon/llava/model/language_model/modeling_llama_self.py > "$run/source.sha256"
-cp experiments/textvqa200/gpu_guard.py "$run/"
-.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu-assignment.json" --env-file "$run/gpu.env"
-source "$run/gpu.env"
+# Shared node: PBS does not set CUDA_VISIBLE_DEVICES, so use the H100 with the most free memory.
+# Answers and scores are unaffected by co-tenants; only per-example timings may be noisy.
+nvidia-smi --query-gpu=uuid,name,memory.free --format=csv,noheader,nounits > "$run/gpu-candidates.csv"
+export CUDA_VISIBLE_DEVICES=$(grep H100 "$run/gpu-candidates.csv" | sort -t, -k3 -nr | head -1 | cut -d, -f1 | tr -d ' ')
+test -n "$CUDA_VISIBLE_DEVICES"
+echo "CUDA_VISIBLE_DEVICES=$CUDA_VISIBLE_DEVICES"
 hostname
 nvidia-smi
 module list

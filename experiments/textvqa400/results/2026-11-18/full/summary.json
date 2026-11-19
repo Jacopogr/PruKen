@@ -1,0 +1,46 @@
+{
+  "method": "full",
+  "seed": 0,
+  "count": 400,
+  "accuracy": 0.5707500000000002,
+  "load_seconds": 32.403179071843624,
+  "load_peak_allocated_bytes": 14801155072,
+  "inference_seconds": 57.100176689215004,
+  "peak_allocated_bytes": 15361432064,
+  "versions": {
+    "torch": "2.1.2",
+    "torchvision": "0.16.2",
+    "transformers": "4.37.2",
+    "flash-attn": "2.5.9.post1",
+    "numpy": "1.26.4",
+    "accelerate": "0.21.0"
+  },
+  "gpu": "NVIDIA H100 NVL",
+  "gpu_memory_bytes": 99949805568,
+  "pruning": {
+    "layers": [],
+    "retained": []
+  },
+  "sample_seed": 20261114,
+  "cuda": "12.1",
+  "models": {
+    "liuhaotian/llava-v1.5-7b": {
+      "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+      "path": "artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+    },
+    "openai/clip-vit-large-patch14-336": {
+      "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+      "path": "artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+    }
+  },
+  "precision": "float16, no quantization",
+  "attention": "flash_attention_2",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128
+  },
+  "warmup_examples": 1,
+  "pbs_job": "551315.hpc3-head1.unitn.it",
+  "subset_sha256": "a54db2f2905981508209d74f99a6ff4fd84ba635a2d219e2fae90bf2ef16cd1e"
+}

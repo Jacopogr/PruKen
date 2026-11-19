@@ -13,7 +13,7 @@ model is run; the pruning comparisons stay in `textvqa200`.
 - Runner identical to `textvqa200/run.py` apart from paths and sample size:
   LLaVA-1.5-7B, original OCR prompts, `vicuna_v1`, FP16, batch 1, greedy decoding,
   max 128 tokens, official TextVQA evaluator.
-- GPU allocation reuses `textvqa200/gpu_guard.py` (exclusive node, one H100).
+- Runs on a shared node: the job uses the H100 with the most free memory (no exclusivity guard). Answers and scores are unaffected; per-example timings may be noisy.
 
 ## Run
 
@@ -55,6 +55,14 @@ per example:
 would get a different reference if re-tokenized. Runs made before this change
 contain no ids: `select_examples.py` still works on them but prints a warning,
 and the full model must be rerun before the examples are used as references.
+
+## Results
+
+The [2026-11-18 run](results/2026-11-18/README.md) (PBS job `551315`) scored
+57.08% on the 400 questions and yielded 204 score-1 examples (99 of them in
+TextVQA-200). All 200 answers shared with the TextVQA-200 baseline were
+identical. The selected examples are in
+[`score1_examples.json`](results/2026-11-18/score1_examples.json).
 
 Expected cost: about 1 minute of inference plus model loading (the 200-question
 full run took 26.9 s of inference).
