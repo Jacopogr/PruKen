@@ -19,7 +19,8 @@ import time
 
 import protocol as P
 
-ROOT = Path(__file__).resolve().parents[2]
+# PRUKEN_ROOT lets the frozen copy in artifacts/<run>/source find the repository.
+ROOT = Path(os.environ.get('PRUKEN_ROOT', Path(__file__).resolve().parents[2]))
 MANIFEST = Path(__file__).with_name('manifest.json')
 
 

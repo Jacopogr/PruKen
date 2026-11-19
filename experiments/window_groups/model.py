@@ -20,7 +20,8 @@ import numpy as np
 
 from protocol import EOS, NWIN, OFFSET, PATCHES, tokens_of, window_tokens
 
-ROOT = Path(__file__).resolve().parents[2]
+# PRUKEN_ROOT lets the frozen copy in artifacts/<run>/source find the repository.
+ROOT = Path(os.environ.get('PRUKEN_ROOT', Path(__file__).resolve().parents[2]))
 UPSTREAM_ENV = ['SAVE_NUM_LIST', 'PRUNED_LAYER_LIST', 'METHOD_PRE', 'PRUNE_STG', 'METHOD_LLM',
                 'SIZE', 'X', 'Y', 'DATASET']
 

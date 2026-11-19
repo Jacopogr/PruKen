@@ -1,0 +1,26 @@
+#!/bin/bash
+# One shard of the window-group main run. Submitted by launch.sh with
+#   qsub -l walltime=HH:MM:SS -v RUN_DIR=...,SHARD=i,SHARDS=n experiments/window_groups/run.pbs
+# A resubmitted shard resumes from its records.jsonl.
+#PBS -N pruken-wg-main
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=shared
+#PBS -l walltime=06:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+: "${RUN_DIR:?}" "${SHARD:?}" "${SHARDS:?}"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0 PRUKEN_ROOT="$PBS_O_WORKDIR"
+out="$RUN_DIR/shard-$SHARD"
+mkdir -p "$out"
+exec >> "$out/job.log" 2>&1
+echo "=== job ${PBS_JOBID} on $(hostname) at $(date -Is)"
+.venv/bin/python experiments/textvqa200/gpu_guard.py --gpu-type H100 --output "$out/gpu-assignment-${PBS_JOBID}.json" --env-file "$out/gpu.env"
+source "$out/gpu.env"
+.venv/bin/python "$RUN_DIR/source/run.py" --manifest "$RUN_DIR/source/manifest.json" \
+  --shard "$SHARD" --shards "$SHARDS" --output "$out"
