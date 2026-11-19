@@ -35,3 +35,13 @@ def test_single_gains_and_condition_lookup():
     assert table[()] is void and table[(4,)] is one
     gains = R.single_gains(table, base=(), windows=[4])
     assert abs(gains[4]-(0.36787944-0.13533528)) < 1e-6
+
+
+def test_append_after_truncated_line_keeps_new_record(tmp_path):
+    path = tmp_path/'records.jsonl'
+    path.write_text(json.dumps(dict(question_id=1, layer=0))+'\n'+'{"question_id": 1, "lay')
+    R.prepare_append(path)
+    with path.open('a') as out:
+        out.write(json.dumps(dict(question_id=1, layer=1))+'\n')
+    assert R.completed_keys(path) == {(1, 0), (1, 1)}
+    R.prepare_append(tmp_path/'new.jsonl')          # missing file: no error

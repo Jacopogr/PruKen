@@ -14,6 +14,7 @@ import argparse
 import json
 import math
 import os
+import random
 from pathlib import Path
 import sys
 import time
@@ -26,10 +27,25 @@ ROOT = Path(os.environ.get('PRUKEN_ROOT', Path(__file__).resolve().parents[2]))
 LOGIT_TOL = .0625          # FP16 logit tolerance used by measurement_validity
 LOGPROB_TOL = 2*LOGIT_TOL  # a log-softmax difference is bounded by twice the logit difference
 UPSTREAM_P_TOL = .005
-TEST_SETS = [(), (66,), (66, 67), (54, 55, 66, 67), (40, 41, 52, 53, 54, 55, 66, 67),
-             tuple(range(60, 72))]
+CHECK_SIZES = (2, 4, 8, 12)   # 8 = largest group, 12 = context + largest group
+SETS_PER_SIZE = 10
 UPSTREAM_WINDOWS = [0, 66, 67, 143]
 MAX_WALLTIME_H = 7+59/60
+
+
+def test_sets(rng):
+    """Sets batched like production: the void, all 144 singles, 10 random sets per group size.
+
+    Returns (all sets, subset compared one by one with Engine and with B=1).
+    """
+    sets = [()]+[(w,) for w in range(P.NWIN)]
+    for k in CHECK_SIZES:
+        chosen = set()
+        while len(chosen) < SETS_PER_SIZE:
+            chosen.add(tuple(sorted(rng.sample(range(P.NWIN), k))))
+        sets += sorted(chosen)
+    checked = [()]+[(w,) for w in range(0, P.NWIN, 18)]+[s for s in sets if len(s) > 1]
+    return sets, checked
 
 
 def logprobs_of(logits, targets):
@@ -84,10 +100,12 @@ def main():
             T1 = ex.targets.shape[0]
             for layer in args.layers:
                 h = M.prefix(model, ex, layer)
-                batched = M.evaluate(model, ex, h, layer, TEST_SETS, args.token_budget)
-                single = M.evaluate(model, ex, h, layer, TEST_SETS, token_budget=1)
+                sets, checked = test_sets(random.Random(f'{P.SEED}:probe:{ex.question_id}:{layer}'))
+                batched = dict(zip(sets, M.evaluate(model, ex, h, layer, sets, args.token_budget)))
+                single = M.evaluate(model, ex, h, layer, checked, token_budget=1)
                 with torch.inference_mode():
-                    for s, b, o in zip(TEST_SETS, batched, single):
+                    for s, o in zip(checked, single):
+                        b = batched[s]
                         ref = engine.forward(ex.teacher, ex.positions, layer, P.tokens_of(s), last=T1)
                         lp = logprobs_of(ref, ex.targets).tolist()
                         err = max(abs(x-y) for x, y in zip(lp, b['logprobs']))
@@ -96,7 +114,7 @@ def main():
                               max_abs_logprob_error=err, argmax_flag_differences=flips)
                         err = max(abs(x-y) for x, y in zip(o['logprobs'], b['logprobs']))
                         check('batch_invariance', ex, layer, err <= LOGPROB_TOL, windows=list(s), max_abs_logprob_error=err)
-                    for s in TEST_SETS[1:4:2]:
+                    for s in [checked[1], next(c for c in checked if len(c) == 4)]:
                         tokens = P.tokens_of(s)
                         with engine.intervention(ex.positions, layer, tokens):
                             hooked = model(inputs_embeds=ex.teacher, position_ids=ex.positions, use_cache=False,

@@ -125,7 +125,7 @@ def _mask(layer, h):
         return None
     q = h.shape[1]
     allowed = torch.ones(q, q, dtype=torch.bool, device=h.device).tril()
-    return torch.zeros(q, q, device=h.device, dtype=h.dtype).masked_fill(~allowed, torch.finfo(h.dtype).min)[None, None]
+    return torch.zeros(q, q, device=h.device, dtype=h.dtype).masked_fill(~allowed, torch.finfo(h.dtype).min)[None, None].expand(h.shape[0], 1, q, q)
 
 
 def _run_layers(layers, h, positions):

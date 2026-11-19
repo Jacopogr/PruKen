@@ -38,6 +38,16 @@ def completed_keys(path):
     return keys
 
 
+def prepare_append(path):
+    """Drop a truncated last line (interrupted write) so the next record starts on its own line."""
+    path = Path(path)
+    if not path.exists():
+        return
+    data = path.read_bytes()
+    if data and not data.endswith(b'\n'):
+        path.write_bytes(data[:data.rfind(b'\n')+1])
+
+
 def plan_sets(groups, context, eligible):
     """Distinct sorted window sets needed after the singles (phase C)."""
     context = sorted(context)
@@ -135,6 +145,7 @@ def main(argv=None):
     records = args.output/'records.jsonl'
     done = completed_keys(records)
     examples = select_examples(manifest, args.shard, args.shards, args.limit)
+    prepare_append(records)
     with records.open('a') as out:
         for e in examples:
             todo = [layer for layer in args.layers if (e['question_id'], layer) not in done]
