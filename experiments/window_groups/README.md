@@ -74,3 +74,12 @@ Every distinct window set is evaluated once and shared by all groups that use it
 - Teacher forcing reads the model's own answer; there is no free generation.
 - With the OCR prompt the answer can be copied from text, so visual effects may be
   smaller than without OCR (earlier `group_interactions` runs dropped OCR).
+
+## Results
+
+The [2026-11-20 run](results/2026-11-20/README.md) (probe `558724`, main run `558795`)
+passed all 1575 probe checks and produced all 1020 records. In the primary comparison,
+groups are sub-additive: the joint `p_first` gain stays close to the best single
+window, so the excess is negative and grows with group size. Spatial groups are the
+most redundant. Relative to the top-4 context, the excess is ≈ 0. The aggregate tables
+and the compressed raw records are in [`results/2026-11-20`](results/2026-11-20/).

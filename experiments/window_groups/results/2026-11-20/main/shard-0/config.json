@@ -1,0 +1,55 @@
+{
+  "manifest": "artifacts/window-groups-main-20261120-112213/source/manifest.json",
+  "manifest_sha256": "da335e87fad186f2705c0f8f19550d38b58d4c0180dd751897445693857a5269",
+  "shard": 0,
+  "shards": 1,
+  "layers": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "limit": 0,
+  "token_budget": 65536,
+  "backend": "flash_attention_2",
+  "dtype": "torch.float16",
+  "pbs_job": "558795.hpc3-head1.unitn.it",
+  "host": "hpc3-g05-n02.unitn.it",
+  "gpu": "NVIDIA H100 NVL",
+  "cuda": "12.1",
+  "models": {
+    "liuhaotian/llava-v1.5-7b": {
+      "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+      "path": "artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+    },
+    "openai/clip-vit-large-patch14-336": {
+      "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+      "path": "artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+    }
+  },
+  "versions": {
+    "torch": "2.1.2",
+    "transformers": "4.37.2",
+    "flash-attn": "2.5.9.post1",
+    "numpy": "1.26.4"
+  },
+  "protocol": {
+    "sizes": [
+      2,
+      4,
+      8
+    ],
+    "context_size": 4,
+    "random_draws": 5,
+    "seed": 2026111901,
+    "criteria": [
+      "spatial",
+      "similar",
+      "diverse",
+      "pertinence"
+    ],
+    "max_padding": 0.5
+  },
+  "teacher_forcing": "prompt + all reference tokens; logprobs of reference then EOS; prefix before the boundary unpruned"
+}
