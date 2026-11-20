@@ -5,7 +5,7 @@
 #PBS -N pruken-wg-main
 #PBS -q shortGPUQ
 #PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
-#PBS -l place=shared
+#PBS -l place=excl
 #PBS -l walltime=06:00:00
 #PBS -r n
 #PBS -j oe
