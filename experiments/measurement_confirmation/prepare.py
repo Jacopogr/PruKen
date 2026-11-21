@@ -18,6 +18,31 @@ def save(path,value):
     path.write_text(json.dumps(value,indent=2)+'\n')
 
 
+def targets(e,gt,normalize,evaluator,sp):
+    counts=Counter(normalize(x) for x in gt['answers'])
+    target=sorted(counts,key=lambda x:(-counts[x],x))[0];assert target
+    variants=set()
+    for answer in gt['answers']:
+        normalized=normalize(answer)
+        variants.update([answer.strip(),normalized,normalized[:1].upper()+normalized[1:]])
+    bytokens={}
+    for text in sorted(variants):
+        if not text:continue
+        ids=sp.encode(text);assert ids and sp.eos_id() not in ids
+        score=evaluator.eval_pred_list([dict(pred_answer=text,gt_answers=gt['answers'])])
+        assert score>0
+        key=tuple(ids+[sp.eos_id()])
+        if key in bytokens:
+            assert bytokens[key]['textvqa_weight']==score
+            bytokens[key]['aliases'].append(text)
+        else:bytokens[key]=dict(text=text,aliases=[text],token_ids=list(key),textvqa_weight=score)
+    e.update(target_answer=target,reference_token_ids=sp.encode(target),
+             initial_boundary=sp.encode(target)[0]==29871,reference_answers=gt['answers'],
+             diagnostic_only=False,answer_variants=list(bytokens.values()))
+    assert tuple(e['reference_token_ids']+[sp.eos_id()]) in bytokens
+    return e
+
+
 def main():
     spec=importlib.util.spec_from_file_location('official',ROOT/'third_party/information-horizon/llava/eval/m4c_evaluator.py')
     official=importlib.util.module_from_spec(spec);spec.loader.exec_module(official)
@@ -43,29 +68,6 @@ def main():
             empty_targets.append(dict(image_id=imageid,question_id=gt['question_id']))
             del byimage[imageid]
     picked=random.Random(SEED).sample(sorted(byimage),500)
-    def targets(e,gt):
-        counts=Counter(normalize(x) for x in gt['answers'])
-        target=sorted(counts,key=lambda x:(-counts[x],x))[0];assert target
-        variants=set()
-        for answer in gt['answers']:
-            normalized=normalize(answer)
-            variants.update([answer.strip(),normalized,normalized[:1].upper()+normalized[1:]])
-        bytokens={}
-        for text in sorted(variants):
-            if not text:continue
-            ids=sp.encode(text);assert ids and sp.eos_id() not in ids
-            score=evaluator.eval_pred_list([dict(pred_answer=text,gt_answers=gt['answers'])])
-            assert score>0
-            key=tuple(ids+[sp.eos_id()])
-            if key in bytokens:
-                assert bytokens[key]['textvqa_weight']==score
-                bytokens[key]['aliases'].append(text)
-            else:bytokens[key]=dict(text=text,aliases=[text],token_ids=list(key),textvqa_weight=score)
-        e.update(target_answer=target,reference_token_ids=sp.encode(target),
-                 initial_boundary=sp.encode(target)[0]==29871,reference_answers=gt['answers'],
-                 diagnostic_only=False,answer_variants=list(bytokens.values()))
-        assert tuple(e['reference_token_ids']+[sp.eos_id()]) in bytokens
-        return e
     image_dir=ROOT/'artifacts/measurement-confirmation/images';image_dir.mkdir(parents=True,exist_ok=True)
     examples=[]
     with zipfile.ZipFile(ROOT/'artifacts/train_val_images.zip') as archive:
@@ -77,7 +79,7 @@ def main():
             else:path.write_bytes(data)
             e=dict(source_index=index,question_id=gt['question_id'],image_id=imageid,
                 image_path=str(path.relative_to(ROOT)),image_sha256=hashlib.sha256(data).hexdigest(),prompt=row['text'],groups=[])
-            examples.append(targets(e,gt))
+            examples.append(targets(e,gt,normalize,evaluator,sp))
     metadata=dict(seed=SEED,layers=[0,8,16,24,28],ocr=True,kinds=['uniform','diverse','question_top'],
         diagnostic_examples=[],max_new_tokens=128,variants=True,
         variant_scope='Empty, full and six complete quartets; original metrics/generation on every subset',
@@ -90,7 +92,7 @@ def main():
     probe=[]
     for original in oldprobe:
         e=dict(original);e['image_path']='artifacts/textvqa200/images/'+e['image_id']+'.jpg'
-        probe.append(targets(e,annid[e['question_id']]))
+        probe.append(targets(e,annid[e['question_id']],normalize,evaluator,sp))
     save(HERE/'probe_manifest.json',dict(metadata,examples=probe,sampling='Five previously explored calibration images, excluded from new confirmation'))
     summary=dict(seed=SEED,eligible_images=len(byimage),excluded_images=len(excluded),empty_reference_exclusions=len(empty_targets),
         sample500=len(examples),sample200=200,

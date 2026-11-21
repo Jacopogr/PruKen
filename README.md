@@ -22,6 +22,7 @@ the individual windows?
 |---|---|
 | Group size and decoder depth | [Size–depth figure](experiments/group_interactions/analysis/size_depth.png) · [Matched subset analysis and data](experiments/group_interactions/analysis/README.md) |
 | Choice of measurement on new images | [Primary comparison and depth figure](experiments/measurement_confirmation/results200/oracle_comparison.png) · [Results and paired interval](experiments/measurement_confirmation/RESULTS.md) · [Ablations and precision checks](experiments/measurement_confirmation/STUDY_SUMMARY.md) |
+| Simple sequence criterion on 336 new images | [Prespecified comparison](experiments/simple_criterion/PROTOCOL.md) · [Results and per-image choices](experiments/simple_criterion/RESULTS.md) |
 | Complementarity in generated answers | [Pilot design](experiments/joint_coding/PROTOCOL.md) · [Minimal successful subsets](experiments/joint_coding/case_followup/ORIGINAL_FINDINGS.md) · [FP32 comparison](experiments/joint_coding/case_followup/results/comparison.json) |
 | Deleting quartets with visual context | [V100 pilot outcomes](experiments/contextual_removal/RESULTS.md) · [Frozen protocol](experiments/contextual_removal/PROTOCOL.md) |
 

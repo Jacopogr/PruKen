@@ -1,0 +1,27 @@
+#!/bin/bash
+#PBS -N pruken-simple
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=01:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+study=experiments/simple_criterion
+run="artifacts/simple-criterion/$PBS_JOBID"
+mkdir "$run"
+exec > "$run/job.log" 2>&1
+git rev-parse HEAD > "$run/git-head.txt"
+sha256sum "$study"/*.py "$study"/*.md "$study"/input.json "$study"/run.pbs experiments/measurement_validity/*.py experiments/measurement_confirmation/{ablations,variants,prepare}.py experiments/semantic_groups/{build_manifest,policies}.py experiments/representation_groups/selection.py > "$run/source.sha256"
+cp "$study"/{PROTOCOL.md,input.json,analyze.py} "$run/"
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu-assignment.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+.venv/bin/python experiments/semantic_groups/build_manifest.py --confirmation --mode explore --input "$run/input.json" --output "$run/manifest.json"
+.venv/bin/python experiments/measurement_validity/run.py --manifest "$run/manifest.json" --mode calibration --output "$run/results"
+.venv/bin/python experiments/measurement_validity/verify.py --manifest "$run/manifest.json" "$run/results"
+.venv/bin/python "$study/analyze.py" "$run" "$run/analysis"

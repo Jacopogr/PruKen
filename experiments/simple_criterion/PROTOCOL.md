@@ -1,0 +1,11 @@
+# Conferma prospettica del criterio semplice a K0
+
+Una coorte fissa di 336 immagini TextVQA validation. Sulle 200 immagini precedenti la SD campionaria della differenza individuale fra semplice e primo token è 0,231775 (selezioni K0 in ../measurement_confirmation/ablations_results/selections.jsonl). Per una semiampiezza orientativa di 2,5 pp al 95%, il calcolo normale dà (1,96 × 0,231775 / 0,025)² = 330,19. Fissiamo 336 prima dell’inferenza. La precisione effettiva dipende dalla nuova distribuzione.
+
+Campionamento uniforme senza reinserimento per immagine con seed 2026112104, domanda con ID minimo, riferimento canonico normalizzato non vuoto. Esclusione per ID immagine delle coorti precedenti incluso il pool da 500, TextVQA400 e la replica del ripristino. Nessuna selezione per correttezza. Si conservano prompt OCR, checkpoint, FP16 FlashAttention, decoding greedy fino a EOS o 128 token, score ufficiale e sei candidati della procedura originale (due uniformi, due diversi e due per attenzione). Controlli vuoto e pieno. Un solo punteggio generato per insieme distinto. Nessun arresto in base agli esiti.
+
+Ogni misura sceglie il massimo. A parità si prende il primo nell’ordine uniforme, diverso, attenzione e poi per ripetizione crescente. Le definizioni sono quelle di metric_values nella precedente ablation. Il semplice somma le probabilità dei percorsi distinti del riferimento canonico e della sua forma con iniziale maiuscola, ciascuno terminato da EOS. Il completo include tutte le varianti congelate con i pesi TextVQA. Tutti e tre utilizzano le annotazioni.
+
+Primario: differenza media di score semplice meno primo token. Successo se il limite inferiore del bootstrap percentile bilaterale al 95% supera zero. Secondario descrittivo: completo meno semplice, stesso intervallo puntuale, nessun criterio di equivalenza. Bootstrap appaiato per immagine, 10.000 estrazioni con seed 2026112105. Si riportano medie, miglioramenti, pareggi, peggioramenti e cambi di quartetto. Include tutti i casi, anche output al limite di generazione.
+
+Per riprodurre, dalla radice usare l’ambiente Python documentato in run.pbs, eseguire prepare_cohort.py, poi qsub experiments/simple_criterion/run.pbs. Gli output dettagliati sono in artifacts/simple-criterion/JOBID.

@@ -1,0 +1,36 @@
+{
+  "images": 336,
+  "score_percent": {
+    "first_probability": 40.11904761904761,
+    "canonical_case_eos": 45.714285714285715,
+    "all_variants_weighted_eos": 46.75595238095238
+  },
+  "contrasts": {
+    "primary": {
+      "left": "canonical_case_eos",
+      "right": "first_probability",
+      "difference_pp": 5.595238095238094,
+      "ci95_pp": [
+        2.9166666666666665,
+        8.422619047619047
+      ],
+      "better": 23,
+      "equal": 310,
+      "worse": 3,
+      "different_choices": 220
+    },
+    "secondary": {
+      "left": "all_variants_weighted_eos",
+      "right": "canonical_case_eos",
+      "difference_pp": 1.0416666666666665,
+      "ci95_pp": [
+        -0.35714285714285715,
+        2.5595238095238093
+      ],
+      "better": 9,
+      "equal": 323,
+      "worse": 4,
+      "different_choices": 74
+    }
+  }
+}
