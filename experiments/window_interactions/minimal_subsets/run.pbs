@@ -1,0 +1,33 @@
+#!/bin/bash
+#PBS -N pruken-winsets
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=04:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+[[ "$PART" =~ ^part-[0-3]$ ]]
+base=artifacts/window-subsets
+run="$base/$PART-$PBS_JOBID"
+study=experiments/window_interactions/minimal_subsets
+measure=experiments/measurement_validity
+manifest="$base/$PART.json"
+mkdir "$run"
+exec > "$run/job.log" 2>&1
+py=.venv/bin/python
+"$py" -c 'import hashlib,json,sys; assert hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest()==json.load(open(sys.argv[2]))["shards"][sys.argv[3]]' "$manifest" "$study/selection.json" "$PART"
+sha256sum "$manifest" "$study"/{run.pbs,selection.json,prepare_cases.py} "$measure"/{protocol,engine,run,verify}.py experiments/measurement_confirmation/variants.py > "$run/source-hashes.txt"
+"$py" experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+for precision in fp16 fp32; do
+    backend=flash_attention_2
+    if [[ "$precision" == fp32 ]]; then backend=eager; fi
+    "$py" "$measure/run.py" --mode calibration --manifest "$manifest" --output "$run/$precision" --dtype "$precision" --backend "$backend"
+    "$py" "$measure/verify.py" --manifest "$manifest" "$run/$precision"
+done

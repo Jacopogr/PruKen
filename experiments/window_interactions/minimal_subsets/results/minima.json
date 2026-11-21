@@ -1,0 +1,2102 @@
+{
+  "jobs": {
+    "part-0": "558976.hpc3-head1.unitn.it",
+    "part-1": "558977.hpc3-head1.unitn.it",
+    "part-2": "558978.hpc3-head1.unitn.it",
+    "part-3": "558979.hpc3-head1.unitn.it"
+  },
+  "conditions_per_profile": 3853,
+  "overlap": {
+    "rows": 194,
+    "token_differences": 0,
+    "score_differences": 0,
+    "max_mass_difference": 0.0
+  },
+  "cases": [
+    {
+      "question": 38021,
+      "image": "1926cfc9165c9a9e",
+      "repeat": 1,
+      "windows": [
+        131,
+        81,
+        84,
+        105,
+        50,
+        20,
+        87,
+        108
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Margaret",
+          "score": 0.0,
+          "mass": 0.021020431384005233,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Mary Margaret",
+          "score": 1.0,
+          "mass": 0.023693152246687967,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            50,
+            87
+          ],
+          [
+            87,
+            105
+          ]
+        ],
+        "min_match": 7,
+        "match_sets": [
+          [
+            20,
+            50,
+            81,
+            87,
+            105,
+            108,
+            131
+          ],
+          [
+            50,
+            81,
+            84,
+            87,
+            105,
+            108,
+            131
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              20,
+              50,
+              81,
+              87,
+              105,
+              108,
+              131
+            ],
+            "text": "Mary Margaret",
+            "score": 1.0,
+            "mass": 0.022133105416635927,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Margaret",
+          "score": 0.0,
+          "mass": 0.021073618067494308,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Mary Margaret",
+          "score": 1.0,
+          "mass": 0.023830532265326252,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            50,
+            87
+          ],
+          [
+            87,
+            105
+          ]
+        ],
+        "min_match": 7,
+        "match_sets": [
+          [
+            50,
+            81,
+            84,
+            87,
+            105,
+            108,
+            131
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              50,
+              81,
+              84,
+              87,
+              105,
+              108,
+              131
+            ],
+            "text": "Mary Margaret",
+            "score": 1.0,
+            "mass": 0.02577229560733252,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 37771,
+      "image": "a56edf96dc42ae8e",
+      "repeat": 0,
+      "windows": [
+        57,
+        15,
+        105,
+        27,
+        46,
+        81,
+        126,
+        44
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Yes",
+          "score": 0.0,
+          "mass": 0.12976959609138985,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Game",
+          "score": 1.0,
+          "mass": 0.14022821254803086,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            27,
+            126
+          ],
+          [
+            46,
+            126
+          ],
+          [
+            57,
+            126
+          ],
+          [
+            81,
+            126
+          ],
+          [
+            105,
+            126
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            27,
+            126
+          ],
+          [
+            46,
+            126
+          ],
+          [
+            57,
+            126
+          ],
+          [
+            81,
+            126
+          ],
+          [
+            105,
+            126
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              27,
+              126
+            ],
+            "text": "Game",
+            "score": 1.0,
+            "mass": 0.10584667415572718,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Yes",
+          "score": 0.0,
+          "mass": 0.1296995196288191,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Game",
+          "score": 1.0,
+          "mass": 0.14034277956201646,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            27,
+            126
+          ],
+          [
+            46,
+            126
+          ],
+          [
+            57,
+            126
+          ],
+          [
+            81,
+            126
+          ],
+          [
+            105,
+            126
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            27,
+            126
+          ],
+          [
+            46,
+            126
+          ],
+          [
+            57,
+            126
+          ],
+          [
+            81,
+            126
+          ],
+          [
+            105,
+            126
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              27,
+              126
+            ],
+            "text": "Game",
+            "score": 1.0,
+            "mass": 0.10711445773085641,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 34809,
+      "image": "a59bb7f78afc83a5",
+      "repeat": 1,
+      "windows": [
+        76,
+        138,
+        32,
+        139,
+        38,
+        91,
+        115,
+        117
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Same",
+          "score": 0.6,
+          "mass": 0.09130384519182812,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Same same",
+          "score": 1.0,
+          "mass": 0.11420951848540743,
+          "truncated": false
+        },
+        "max_single": 0.6,
+        "event": true,
+        "min_improve": 4,
+        "improve_sets": [
+          [
+            32,
+            76,
+            138,
+            139
+          ],
+          [
+            32,
+            115,
+            138,
+            139
+          ]
+        ],
+        "min_match": 4,
+        "match_sets": [
+          [
+            32,
+            76,
+            138,
+            139
+          ],
+          [
+            32,
+            115,
+            138,
+            139
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              32,
+              76,
+              138,
+              139
+            ],
+            "text": "Same same",
+            "score": 1.0,
+            "mass": 0.11057340224132073,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Same",
+          "score": 0.6,
+          "mass": 0.09096236047553495,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Same same",
+          "score": 1.0,
+          "mass": 0.11461191401779693,
+          "truncated": false
+        },
+        "max_single": 0.6,
+        "event": true,
+        "min_improve": 4,
+        "improve_sets": [
+          [
+            32,
+            76,
+            138,
+            139
+          ],
+          [
+            32,
+            115,
+            138,
+            139
+          ]
+        ],
+        "min_match": 4,
+        "match_sets": [
+          [
+            32,
+            76,
+            138,
+            139
+          ],
+          [
+            32,
+            115,
+            138,
+            139
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              32,
+              76,
+              138,
+              139
+            ],
+            "text": "Same same",
+            "score": 1.0,
+            "mass": 0.11093508051459763,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 36492,
+      "image": "fe1f2382d66996da",
+      "repeat": 1,
+      "windows": [
+        29,
+        80,
+        99,
+        56,
+        54,
+        13,
+        93,
+        81
+      ],
+      "fp16": {
+        "empty": {
+          "text": "1",
+          "score": 0.0,
+          "mass": 0.007206904332986088,
+          "truncated": false
+        },
+        "eight": {
+          "text": "14",
+          "score": 1.0,
+          "mass": 0.15062760089475782,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            80,
+            93
+          ],
+          [
+            81,
+            93
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            80,
+            93
+          ],
+          [
+            81,
+            93
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              80,
+              93
+            ],
+            "text": "14",
+            "score": 1.0,
+            "mass": 0.15509020123119308,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "1",
+          "score": 0.0,
+          "mass": 0.007131559514187936,
+          "truncated": false
+        },
+        "eight": {
+          "text": "14",
+          "score": 1.0,
+          "mass": 0.15309795462020387,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            80,
+            93
+          ],
+          [
+            81,
+            93
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            80,
+            93
+          ],
+          [
+            81,
+            93
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              80,
+              93
+            ],
+            "text": "14",
+            "score": 1.0,
+            "mass": 0.15680210554108776,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 39049,
+      "image": "73bddc12bb0e2f04",
+      "repeat": 0,
+      "windows": [
+        117,
+        100,
+        94,
+        90,
+        91,
+        29,
+        33,
+        1
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Focus",
+          "score": 0.0,
+          "mass": 0.18263755870681914,
+          "truncated": false
+        },
+        "eight": {
+          "text": "53251080",
+          "score": 1.0,
+          "mass": 0.31284647753363787,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            1,
+            117
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            1,
+            117
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              1,
+              117
+            ],
+            "text": "53251080",
+            "score": 1.0,
+            "mass": 0.331054628168342,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Focus",
+          "score": 0.0,
+          "mass": 0.18344697241139632,
+          "truncated": false
+        },
+        "eight": {
+          "text": "53251080",
+          "score": 1.0,
+          "mass": 0.3224361896606185,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            1,
+            117
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            1,
+            117
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              1,
+              117
+            ],
+            "text": "53251080",
+            "score": 1.0,
+            "mass": 0.3405030795201566,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 37329,
+      "image": "04ab31205c0ffdf8",
+      "repeat": 1,
+      "windows": [
+        138,
+        71,
+        10,
+        23,
+        33,
+        86,
+        41,
+        98
+      ],
+      "fp16": {
+        "empty": {
+          "text": "AirPort",
+          "score": 0.0,
+          "mass": 0.12689362782388341,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Airport extreme",
+          "score": 1.0,
+          "mass": 0.38721478723892094,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            10,
+            138
+          ],
+          [
+            23,
+            138
+          ],
+          [
+            33,
+            138
+          ],
+          [
+            71,
+            138
+          ],
+          [
+            86,
+            138
+          ],
+          [
+            98,
+            138
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            10,
+            138
+          ],
+          [
+            23,
+            138
+          ],
+          [
+            33,
+            138
+          ],
+          [
+            71,
+            138
+          ],
+          [
+            86,
+            138
+          ],
+          [
+            98,
+            138
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              10,
+              138
+            ],
+            "text": "AirPort Extreme",
+            "score": 1.0,
+            "mass": 0.2577199083734321,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "AirPort",
+          "score": 0.0,
+          "mass": 0.12678416244934743,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Airport extreme",
+          "score": 1.0,
+          "mass": 0.3897984531591518,
+          "truncated": false
+        },
+        "max_single": 1.0,
+        "event": false,
+        "min_improve": 1,
+        "improve_sets": [
+          [
+            138
+          ]
+        ],
+        "min_match": 1,
+        "match_sets": [
+          [
+            138
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              138
+            ],
+            "text": "AirPort Extreme",
+            "score": 1.0,
+            "mass": 0.2592659631113787,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 34983,
+      "image": "cccc856a7ca1d5eb",
+      "repeat": 0,
+      "windows": [
+        37,
+        39,
+        16,
+        32,
+        5,
+        142,
+        107,
+        42
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Bayard",
+          "score": 0.0,
+          "mass": 0.0394240724387476,
+          "truncated": false
+        },
+        "eight": {
+          "text": "March",
+          "score": 1.0,
+          "mass": 0.21464204366159664,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 5,
+        "improve_sets": [
+          [
+            37,
+            39,
+            42,
+            107,
+            142
+          ]
+        ],
+        "min_match": 5,
+        "match_sets": [
+          [
+            37,
+            39,
+            42,
+            107,
+            142
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              37,
+              39,
+              42,
+              107,
+              142
+            ],
+            "text": "March",
+            "score": 1.0,
+            "mass": 0.2004275908367853,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Bayard",
+          "score": 0.0,
+          "mass": 0.03867025476769254,
+          "truncated": false
+        },
+        "eight": {
+          "text": "March",
+          "score": 1.0,
+          "mass": 0.21380947444232504,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 5,
+        "improve_sets": [
+          [
+            37,
+            39,
+            42,
+            107,
+            142
+          ]
+        ],
+        "min_match": 5,
+        "match_sets": [
+          [
+            37,
+            39,
+            42,
+            107,
+            142
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              37,
+              39,
+              42,
+              107,
+              142
+            ],
+            "text": "March",
+            "score": 1.0,
+            "mass": 0.1997937970386472,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 35886,
+      "image": "4ce1f2ee42b89068",
+      "repeat": 0,
+      "windows": [
+        2,
+        116,
+        76,
+        14,
+        24,
+        54,
+        52,
+        79
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Free",
+          "score": 0.0,
+          "mass": 0.0006459584866848254,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Butter",
+          "score": 0.6,
+          "mass": 0.13445708899899628,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            2,
+            14,
+            116
+          ],
+          [
+            2,
+            52,
+            79
+          ],
+          [
+            2,
+            52,
+            116
+          ],
+          [
+            2,
+            54,
+            116
+          ],
+          [
+            2,
+            76,
+            116
+          ],
+          [
+            2,
+            79,
+            116
+          ],
+          [
+            14,
+            52,
+            116
+          ],
+          [
+            14,
+            76,
+            116
+          ],
+          [
+            14,
+            79,
+            116
+          ],
+          [
+            52,
+            76,
+            116
+          ],
+          [
+            52,
+            79,
+            116
+          ],
+          [
+            54,
+            79,
+            116
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            2,
+            14,
+            116
+          ],
+          [
+            2,
+            52,
+            79
+          ],
+          [
+            2,
+            52,
+            116
+          ],
+          [
+            2,
+            54,
+            116
+          ],
+          [
+            2,
+            76,
+            116
+          ],
+          [
+            2,
+            79,
+            116
+          ],
+          [
+            14,
+            52,
+            116
+          ],
+          [
+            14,
+            76,
+            116
+          ],
+          [
+            14,
+            79,
+            116
+          ],
+          [
+            52,
+            76,
+            116
+          ],
+          [
+            52,
+            79,
+            116
+          ],
+          [
+            54,
+            79,
+            116
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              2,
+              14,
+              116
+            ],
+            "text": "Butter",
+            "score": 0.6,
+            "mass": 0.09744095190116915,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Free",
+          "score": 0.0,
+          "mass": 0.0006463748341648211,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Butter",
+          "score": 0.6,
+          "mass": 0.13277682585730385,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            2,
+            14,
+            116
+          ],
+          [
+            2,
+            52,
+            79
+          ],
+          [
+            2,
+            52,
+            116
+          ],
+          [
+            2,
+            54,
+            116
+          ],
+          [
+            2,
+            76,
+            116
+          ],
+          [
+            2,
+            79,
+            116
+          ],
+          [
+            14,
+            52,
+            116
+          ],
+          [
+            14,
+            76,
+            116
+          ],
+          [
+            14,
+            79,
+            116
+          ],
+          [
+            52,
+            76,
+            116
+          ],
+          [
+            52,
+            79,
+            116
+          ],
+          [
+            54,
+            79,
+            116
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            2,
+            14,
+            116
+          ],
+          [
+            2,
+            52,
+            79
+          ],
+          [
+            2,
+            52,
+            116
+          ],
+          [
+            2,
+            54,
+            116
+          ],
+          [
+            2,
+            76,
+            116
+          ],
+          [
+            2,
+            79,
+            116
+          ],
+          [
+            14,
+            52,
+            116
+          ],
+          [
+            14,
+            76,
+            116
+          ],
+          [
+            14,
+            79,
+            116
+          ],
+          [
+            52,
+            76,
+            116
+          ],
+          [
+            52,
+            79,
+            116
+          ],
+          [
+            54,
+            79,
+            116
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              2,
+              14,
+              116
+            ],
+            "text": "Butter",
+            "score": 0.6,
+            "mass": 0.09574346407049078,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 35678,
+      "image": "a4dfd4dbffa11503",
+      "repeat": 1,
+      "windows": [
+        134,
+        89,
+        82,
+        131,
+        129,
+        27,
+        57,
+        126
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Baseball",
+          "score": 0.0,
+          "mass": 0.004682760696542159,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Dodgers",
+          "score": 1.0,
+          "mass": 0.5109820184652197,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            82,
+            126,
+            134
+          ],
+          [
+            82,
+            129,
+            131
+          ],
+          [
+            82,
+            129,
+            134
+          ],
+          [
+            82,
+            131,
+            134
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            82,
+            126,
+            134
+          ],
+          [
+            82,
+            129,
+            131
+          ],
+          [
+            82,
+            129,
+            134
+          ],
+          [
+            82,
+            131,
+            134
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              82,
+              126,
+              134
+            ],
+            "text": "Dodgers",
+            "score": 1.0,
+            "mass": 0.30086397855654234,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Baseball",
+          "score": 0.0,
+          "mass": 0.0046520497295509345,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Dodgers",
+          "score": 1.0,
+          "mass": 0.5091073882423371,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            82,
+            126,
+            134
+          ],
+          [
+            82,
+            129,
+            134
+          ],
+          [
+            82,
+            131,
+            134
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            82,
+            126,
+            134
+          ],
+          [
+            82,
+            129,
+            134
+          ],
+          [
+            82,
+            131,
+            134
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              82,
+              126,
+              134
+            ],
+            "text": "Dodgers",
+            "score": 1.0,
+            "mass": 0.2985987079355968,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 36177,
+      "image": "002b6c5e434980df",
+      "repeat": 0,
+      "windows": [
+        76,
+        108,
+        106,
+        122,
+        6,
+        45,
+        115,
+        124
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Yes",
+          "score": 0.0,
+          "mass": 0.0027692618534053345,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Hangouts",
+          "score": 0.6,
+          "mass": 0.06166069587881762,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            115,
+            122,
+            124
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            115,
+            122,
+            124
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              115,
+              122,
+              124
+            ],
+            "text": "Hangouts",
+            "score": 0.6,
+            "mass": 0.05579484080254075,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Yes",
+          "score": 0.0,
+          "mass": 0.0027897610935144245,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Hangouts",
+          "score": 0.6,
+          "mass": 0.06186518844071432,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            115,
+            122,
+            124
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            115,
+            122,
+            124
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              115,
+              122,
+              124
+            ],
+            "text": "Hangouts",
+            "score": 0.6,
+            "mass": 0.055878560784756975,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 35552,
+      "image": "60fd879040955560",
+      "repeat": 0,
+      "windows": [
+        114,
+        46,
+        54,
+        92,
+        76,
+        43,
+        108,
+        1
+      ],
+      "fp16": {
+        "empty": {
+          "text": "OCR",
+          "score": 0.0,
+          "mass": 0.010253330732832888,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Samsung",
+          "score": 1.0,
+          "mass": 0.40355271586625924,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            76,
+            114
+          ],
+          [
+            92,
+            114
+          ],
+          [
+            108,
+            114
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            76,
+            114
+          ],
+          [
+            92,
+            114
+          ],
+          [
+            108,
+            114
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              76,
+              114
+            ],
+            "text": "Samsung",
+            "score": 1.0,
+            "mass": 0.16200642696401873,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "OCR",
+          "score": 0.0,
+          "mass": 0.00989073938052287,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Samsung",
+          "score": 1.0,
+          "mass": 0.4025856253565298,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            76,
+            114
+          ],
+          [
+            92,
+            114
+          ],
+          [
+            108,
+            114
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            76,
+            114
+          ],
+          [
+            92,
+            114
+          ],
+          [
+            108,
+            114
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              76,
+              114
+            ],
+            "text": "Samsung",
+            "score": 1.0,
+            "mass": 0.16312050304368117,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 36910,
+      "image": "6262c8bcd05dc110",
+      "repeat": 1,
+      "windows": [
+        100,
+        143,
+        72,
+        44,
+        120,
+        23,
+        4,
+        25
+      ],
+      "fp16": {
+        "empty": {
+          "text": "License plate",
+          "score": 0.0,
+          "mass": 0.012396275178822103,
+          "truncated": false
+        },
+        "eight": {
+          "text": "New york",
+          "score": 0.3,
+          "mass": 0.14217472034529838,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            72,
+            143
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            72,
+            143
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              72,
+              143
+            ],
+            "text": "New york",
+            "score": 0.3,
+            "mass": 0.12992575690674898,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "License plate",
+          "score": 0.0,
+          "mass": 0.012323237868464733,
+          "truncated": false
+        },
+        "eight": {
+          "text": "New york",
+          "score": 0.3,
+          "mass": 0.1422920996076931,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            72,
+            143
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            72,
+            143
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              72,
+              143
+            ],
+            "text": "New york",
+            "score": 0.3,
+            "mass": 0.1299239618442314,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 36649,
+      "image": "42eaff6905e7c397",
+      "repeat": 1,
+      "windows": [
+        93,
+        118,
+        77,
+        114,
+        100,
+        55,
+        48,
+        89
+      ],
+      "fp16": {
+        "empty": {
+          "text": "Cola",
+          "score": 0.0,
+          "mass": 0.00024663164848446684,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Gatorade",
+          "score": 0.3,
+          "mass": 0.0366595102577701,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 4,
+        "improve_sets": [
+          [
+            48,
+            55,
+            114,
+            118
+          ],
+          [
+            55,
+            89,
+            114,
+            118
+          ]
+        ],
+        "min_match": 4,
+        "match_sets": [
+          [
+            48,
+            55,
+            114,
+            118
+          ],
+          [
+            55,
+            89,
+            114,
+            118
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              48,
+              55,
+              114,
+              118
+            ],
+            "text": "Gatorade",
+            "score": 0.3,
+            "mass": 0.034259229575903695,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "Cola",
+          "score": 0.0,
+          "mass": 0.00024151966454225346,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Gatorade",
+          "score": 0.3,
+          "mass": 0.03727138951944741,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 4,
+        "improve_sets": [
+          [
+            48,
+            55,
+            114,
+            118
+          ],
+          [
+            55,
+            89,
+            114,
+            118
+          ]
+        ],
+        "min_match": 4,
+        "match_sets": [
+          [
+            48,
+            55,
+            114,
+            118
+          ],
+          [
+            55,
+            89,
+            114,
+            118
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              48,
+              55,
+              114,
+              118
+            ],
+            "text": "Gatorade",
+            "score": 0.3,
+            "mass": 0.034215693068616077,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 36155,
+      "image": "bf682b86659bc94f",
+      "repeat": 0,
+      "windows": [
+        70,
+        92,
+        26,
+        45,
+        3,
+        87,
+        25,
+        37
+      ],
+      "fp16": {
+        "empty": {
+          "text": "BAONA",
+          "score": 0.0,
+          "mass": 0.0012654561565225509,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Bayonetta",
+          "score": 1.0,
+          "mass": 0.3131995957724073,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            25,
+            26
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            25,
+            26
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              25,
+              26
+            ],
+            "text": "Bayonetta",
+            "score": 1.0,
+            "mass": 0.1888292018917425,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "BAONA",
+          "score": 0.0,
+          "mass": 0.0012739367379050214,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Bayonetta",
+          "score": 1.0,
+          "mass": 0.3119755800786585,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 2,
+        "improve_sets": [
+          [
+            25,
+            26
+          ]
+        ],
+        "min_match": 2,
+        "match_sets": [
+          [
+            25,
+            26
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              25,
+              26
+            ],
+            "text": "Bayonetta",
+            "score": 1.0,
+            "mass": 0.18913328921536587,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    },
+    {
+      "question": 36155,
+      "image": "bf682b86659bc94f",
+      "repeat": 1,
+      "windows": [
+        84,
+        8,
+        104,
+        17,
+        44,
+        51,
+        78,
+        79
+      ],
+      "fp16": {
+        "empty": {
+          "text": "BAONA",
+          "score": 0.0,
+          "mass": 0.0012654561565225509,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Bayonetta",
+          "score": 1.0,
+          "mass": 0.21966656187591804,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            17,
+            44,
+            79
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            17,
+            44,
+            79
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              17,
+              44,
+              79
+            ],
+            "text": "Bayonetta",
+            "score": 1.0,
+            "mass": 0.1615182333741035,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      },
+      "fp32": {
+        "empty": {
+          "text": "BAONA",
+          "score": 0.0,
+          "mass": 0.0012739367379050214,
+          "truncated": false
+        },
+        "eight": {
+          "text": "Bayonetta",
+          "score": 1.0,
+          "mass": 0.22078475630357142,
+          "truncated": false
+        },
+        "max_single": 0.0,
+        "event": true,
+        "min_improve": 3,
+        "improve_sets": [
+          [
+            17,
+            44,
+            79
+          ]
+        ],
+        "min_match": 3,
+        "match_sets": [
+          [
+            17,
+            44,
+            79
+          ]
+        ],
+        "witnesses": [
+          {
+            "windows": [
+              17,
+              44,
+              79
+            ],
+            "text": "Bayonetta",
+            "score": 1.0,
+            "mass": 0.1631470815919425,
+            "truncated": false
+          }
+        ],
+        "truncated": 0
+      }
+    }
+  ]
+}

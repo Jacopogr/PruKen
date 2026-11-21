@@ -1,0 +1,29 @@
+#!/bin/bash
+#PBS -N pruken-access100
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=01:20:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+study=experiments/visual_access_confirmation
+base=artifacts/visual-access-confirmation
+run="$base/run-$PBS_JOBID"
+mkdir -p "$base"
+mkdir "$run"
+exec > "$run/job.log" 2>&1
+py=.venv/bin/python
+"$py" "$study/design_replica.py"
+sha256sum "$study"/{design_replica.py,analyze_replica.py,cohort.json,run.pbs,PROTOCOL.md} experiments/window_interactions/visual_access/{measure.py,routes.py,analyze_access.py} experiments/window_interactions/prompt_read/experiment.py experiments/measurement_validity/engine.py experiments/measurement_confirmation/variants.py > "$run/source-hashes.txt"
+"$py" experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+for precision in fp32 fp16; do
+    "$py" "$study/design_replica.py" --run "$run" --precision "$precision"
+done
+"$py" "$study/analyze_replica.py" "$run" > "$run/analysis.log" 2>&1

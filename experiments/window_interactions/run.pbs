@@ -1,0 +1,43 @@
+#!/bin/bash
+#PBS -N pruken-windows
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=04:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+study=experiments/window_interactions
+design=artifacts/window-study/design
+stage="${WINDOW_STAGE:-pilot}"
+[[ "$stage" == pilot || "$stage" =~ ^main-(0[0-9]|1[0-9])$ ]]
+run="artifacts/window-study/${stage}-$PBS_JOBID"
+mkdir "$run"
+exec > "$run/job.log" 2>&1
+echo "$stage" > "$run/stage"
+py=.venv/bin/python
+if [[ "$stage" != pilot ]]; then
+    "$py" "$study/pilot.py" "${WINDOW_PILOT:?Set the completed pilot directory}" --shard "$stage"
+    cp "$WINDOW_PILOT/pilot-report.json" "$run/"
+fi
+"$py" "$study/pilot.py" "$run" --snapshot
+git rev-parse HEAD > "$run/git-head.txt"
+"$py" experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+measure() {
+    local manifest="$1" output="$2" dtype="$3" backend="$4"
+    "$py" experiments/measurement_validity/run.py --mode calibration --manifest "$manifest" \
+        --output "$output" --dtype "$dtype" --backend "$backend"
+    "$py" experiments/measurement_validity/verify.py --manifest "$manifest" "$output"
+}
+measure "$design/$stage.json" "$run/results" fp16 flash_attention_2
+if [[ "$stage" == pilot ]]; then
+    measure "$design/precision.json" "$run/eager16" fp16 eager
+    measure "$design/precision.json" "$run/eager32" fp32 eager
+    "$py" "$study/pilot.py" "$run"
+fi

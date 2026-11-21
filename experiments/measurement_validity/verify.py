@@ -30,7 +30,7 @@ def main():
         if cfg['mode']=='probe':groups=[next(g for g in groups if g['kind']==k) for k in KINDS]
         if cfg['mode']=='precision':groups=[next(g for g in groups if g['kind']=='question_top')]
         for layer in cfg['layers']:
-            sets=retained_conditions(e,m,groups)
+            sets=retained_conditions(e,m,groups,layer)
             expected[qid,layer]=set(sets);byunit[qid,layer]=set()
     count=0;truncated=0
     with (a.results/'conditions.jsonl').open() as stream:
