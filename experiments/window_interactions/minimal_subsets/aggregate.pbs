@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N pruken-sets-cpu
+#PBS -q shortCPUQ
+#PBS -l select=1:ncpus=1:mem=4gb
+#PBS -l walltime=00:10:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+python3 experiments/window_interactions/minimal_subsets/analyze_cases.py

@@ -16,10 +16,11 @@ def coalitions(groups):
     return result
 
 
-def retained_conditions(example, manifest, groups):
+def retained_conditions(example, manifest, groups, layer=None):
     """Use explicit visual sets when supplied by a controlled intervention."""
     if 'retained_sets' in example:
-        sets = [tuple(tokens) for tokens in example['retained_sets']]
+        key = 'context_retained_sets' if layer in manifest.get('context_layers', ()) else 'retained_sets'
+        sets = [tuple(tokens) for tokens in example[key]]
         assert sets and len(set(sets)) == len(sets)
         assert all(tokens == tuple(sorted(set(tokens))) and all(0 <= i < 576 for i in tokens) for tokens in sets)
         assert () in sets and tuple(range(576)) in sets

@@ -103,9 +103,9 @@ def main():
         groups=e['groups']
         if args.mode=='probe':groups=[next(g for g in groups if g['kind']==kind) for kind in KINDS]
         if args.mode=='precision':groups=[next(g for g in groups if g['kind']=='question_top')]
-        chosen_sets=retained_conditions(e,m,groups)
-        expected+=len(chosen_sets)*len(boundaries)
         for boundary in boundaries:
+            chosen_sets=retained_conditions(e,m,groups,boundary)
+            expected+=len(chosen_sets)
             checks=[]
             ordinary=model(inputs_embeds=teacher_input,position_ids=teacher_pos,use_cache=False,return_dict=True).logits[:,-T:,:].float()
             manual=engine.forward(teacher_input,teacher_pos,boundary,list(range(576)),last=T)
@@ -138,6 +138,10 @@ def main():
                             token=model.model.embed_tokens(torch.tensor([[token_id]],device='cuda'))
                             cached=engine.forward(token,torch.tensor([[n+step]],device='cuda'),boundary,selected,cache=cache,prefill=False)
                         del cache
+            if m.get('window_probe') and boundary in (1, 8) and e in examples[:2]:
+                sys.path.insert(0, str(ROOT/'experiments/window_interactions'))
+                from upstream_check import check_windows
+                checks.extend(check_windows(model, engine, embeds, prompt_pos, boundary, reference[0], close))
             validations.append(dict(question_id=e['question_id'],layer=boundary,checks=checks))
             # Explicit suffix/generation warm-up, excluded from recorded timings.
             warm=DynamicCache();engine.forward(embeds,prompt_pos,boundary,[],cache=warm);del warm
