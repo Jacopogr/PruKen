@@ -1,0 +1,30 @@
+#!/bin/bash
+#PBS -N pruken-gpu-diag
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=1:mem=4gb:ngpus=1:gpu_type=H100
+#PBS -l walltime=00:05:00
+#PBS -r n
+#PBS -j oe
+cd "$PBS_O_WORKDIR" || exit 1
+mkdir -p artifacts/gpu-probes
+exec > "artifacts/gpu-probes/${PBS_JOBID}-deep.log" 2>&1
+date -Is
+hostname
+type -a nvidia-smi
+nvidia-smi -L
+ls -l /dev/nvidia* /proc/driver/nvidia/gpus
+lspci -nn | grep -i nvidia
+cat /proc/self/cgroup
+cat /proc/1/cgroup
+mount | grep -E 'cgroup|nvidia'
+nvidia-smi --query-compute-apps=pid --format=csv,noheader,nounits | while read -r gpu_pid; do
+  if [[ "$gpu_pid" =~ ^[0-9]+$ ]]; then
+    echo "GPU process PID $gpu_pid"
+    cat "/proc/$gpu_pid/cgroup"
+  fi
+done
+ls -l /var/spool/pbs/mom_priv/hooks
+journalctl -k --since '1 hour ago' --no-pager 2>&1 | grep -Ei 'nvidia|xid|fallen|permission|not seeing' | tail -20
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+.venv/bin/python -c 'import torch; print("CUDA visible device count:",torch.cuda.device_count())'

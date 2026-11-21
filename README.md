@@ -5,7 +5,7 @@ information horizon in vision-language models.
 
 ## Research question
 
-The proposed final experiment treats each 2×2 window of visual patches as one
+The [window interaction experiment](experiments/window_interactions/PROTOCOL.md) treats each 2×2 window of visual patches as one
 unit and combines 2, 4 or 8 windows (8, 16 or 32 patches). Does the benefit
 of combining windows fade earlier in the decoder than the task utility of
 the individual windows?

@@ -1,0 +1,860 @@
+[
+  {
+    "question_id": 37951,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.00543212890625e-05,
+        "max_abs_target_probability_error": 5.960464477539062e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37951,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.00543212890625e-05,
+        "max_abs_target_probability_error": 5.960464477539062e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37939,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.6702880859375e-05,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37939,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.6702880859375e-05,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38367,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.86102294921875e-05,
+        "max_abs_target_probability_error": 6.752088665962219e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38367,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.86102294921875e-05,
+        "max_abs_target_probability_error": 6.752088665962219e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37953,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 1.5497207641601562e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37953,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 1.5497207641601562e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34918,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.100799560546875e-05,
+        "max_abs_target_probability_error": 8.003553375601768e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34918,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.100799560546875e-05,
+        "max_abs_target_probability_error": 8.003553375601768e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35158,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.337860107421875e-05,
+        "max_abs_target_probability_error": 2.086162567138672e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35158,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.337860107421875e-05,
+        "max_abs_target_probability_error": 2.086162567138672e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35715,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.3365020751953125e-05,
+        "max_abs_target_probability_error": 2.3283064365386963e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35715,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.3365020751953125e-05,
+        "max_abs_target_probability_error": 2.3283064365386963e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35508,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.62396240234375e-05,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35508,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.62396240234375e-05,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37607,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 1.6689300537109375e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37607,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 1.6689300537109375e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34781,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.1961669921875e-05,
+        "max_abs_target_probability_error": 1.141415850725025e-10,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34781,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.1961669921875e-05,
+        "max_abs_target_probability_error": 1.141415850725025e-10,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35044,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.765655517578125e-05,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35044,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.765655517578125e-05,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35890,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.574920654296875e-05,
+        "max_abs_target_probability_error": 1.7881393432617188e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35890,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.574920654296875e-05,
+        "max_abs_target_probability_error": 1.7881393432617188e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38902,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.0517578125e-05,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38902,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.0517578125e-05,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39322,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.384185791015625e-05,
+        "max_abs_target_probability_error": 2.000888343900442e-10,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39322,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.384185791015625e-05,
+        "max_abs_target_probability_error": 2.000888343900442e-10,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39283,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.956390380859375e-05,
+        "max_abs_target_probability_error": 5.602836608886719e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39283,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.956390380859375e-05,
+        "max_abs_target_probability_error": 5.602836608886719e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38506,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 1.3709068298339844e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38506,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 1.3709068298339844e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34890,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.6702880859375e-05,
+        "max_abs_target_probability_error": 5.50062395632267e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34890,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.6702880859375e-05,
+        "max_abs_target_probability_error": 5.50062395632267e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 36805,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.00543212890625e-05,
+        "max_abs_target_probability_error": 3.993511199951172e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 36805,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.00543212890625e-05,
+        "max_abs_target_probability_error": 3.993511199951172e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37009,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 5.7220458984375e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37009,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.528594970703125e-05,
+        "max_abs_target_probability_error": 5.7220458984375e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39400,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.62396240234375e-05,
+        "max_abs_target_probability_error": 8.913048077374697e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39400,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.62396240234375e-05,
+        "max_abs_target_probability_error": 8.913048077374697e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38308,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.47955322265625e-05,
+        "max_abs_target_probability_error": 8.847564458847046e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38308,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.47955322265625e-05,
+        "max_abs_target_probability_error": 8.847564458847046e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35949,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.86102294921875e-05,
+        "max_abs_target_probability_error": 3.5762786865234375e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35949,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.86102294921875e-05,
+        "max_abs_target_probability_error": 3.5762786865234375e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35081,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.24249267578125e-05,
+        "max_abs_target_probability_error": 2.384185791015625e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35081,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.24249267578125e-05,
+        "max_abs_target_probability_error": 2.384185791015625e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38401,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.337860107421875e-05,
+        "max_abs_target_probability_error": 4.291534423828125e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38401,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.337860107421875e-05,
+        "max_abs_target_probability_error": 4.291534423828125e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34821,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.00543212890625e-05,
+        "max_abs_target_probability_error": 8.822098607197404e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34821,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.00543212890625e-05,
+        "max_abs_target_probability_error": 8.822098607197404e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35809,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.814697265625e-05,
+        "max_abs_target_probability_error": 3.3974647521972656e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35809,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.814697265625e-05,
+        "max_abs_target_probability_error": 3.3974647521972656e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37906,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.24249267578125e-05,
+        "max_abs_target_probability_error": 1.7881393432617188e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37906,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.24249267578125e-05,
+        "max_abs_target_probability_error": 1.7881393432617188e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37158,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.956390380859375e-05,
+        "max_abs_target_probability_error": 3.933906555175781e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37158,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.956390380859375e-05,
+        "max_abs_target_probability_error": 3.933906555175781e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 36712,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 5.7220458984375e-06,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 36712,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 5.7220458984375e-06,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35858,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.337860107421875e-05,
+        "max_abs_target_probability_error": 7.62939453125e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35858,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.337860107421875e-05,
+        "max_abs_target_probability_error": 7.62939453125e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37716,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.24249267578125e-05,
+        "max_abs_target_probability_error": 1.1920928955078125e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 37716,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 3.24249267578125e-05,
+        "max_abs_target_probability_error": 1.1920928955078125e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38095,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.6702880859375e-05,
+        "max_abs_target_probability_error": 1.0132789611816406e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 38095,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 2.6702880859375e-05,
+        "max_abs_target_probability_error": 1.0132789611816406e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39279,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.1961669921875e-05,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 39279,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 4.1961669921875e-05,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  }
+]

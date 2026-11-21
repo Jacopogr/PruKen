@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "ocr": true,
+  "questions": 200,
+  "conditions": 114830,
+  "groups": 8000,
+  "note": "Complete subsets, explicit OCR prompt policy, frozen manifest, targets, positions, probabilities and exact interaction reconstruction verified. No GPU recomputation."
+}

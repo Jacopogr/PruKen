@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "count": 500,
+  "probe": "artifacts/measurement-confirmation-probe-538444.hpc3-head1.unitn.it",
+  "input_sha256": "77450bacf0ddbf097a17d6c8709b1f55d4843975bfa2c49dbb0aef281f271a69",
+  "max_conditions": 230000,
+  "variant_passes_upper_bound": 114960,
+  "base_seconds_per_condition": 0.16567151875572694,
+  "seconds_per_variant_including_probe_checks": 0.04817972843431764,
+  "projected_work_seconds": 43643.19089462635,
+  "budget_with_headroom_seconds": 61700.46725247688,
+  "requested_wall_seconds": 72000,
+  "numerical_comparisons": [
+    {
+      "comparison": "FP16 eager minus FP16 FlashAttention",
+      "metrics": {
+        "first_probability": {
+          "conditions": 68,
+          "max_abs_difference": 0.002123930229212645,
+          "mean_difference": -5.870026626077624e-05
+        },
+        "mean_reference_log_probability": {
+          "conditions": 68,
+          "max_abs_difference": 0.006073802709579468,
+          "mean_difference": 0.0002693894456195402
+        },
+        "variant_log_mass": {
+          "conditions": 12,
+          "max_abs_difference": 0.015160922096429275,
+          "mean_difference": 0.002486135711339118
+        },
+        "variant_log_weighted_mass": {
+          "conditions": 12,
+          "max_abs_difference": 0.015160922096429275,
+          "mean_difference": 0.002486135711339118
+        }
+      }
+    },
+    {
+      "comparison": "FP32 eager minus FP16 eager",
+      "metrics": {
+        "first_probability": {
+          "conditions": 68,
+          "max_abs_difference": 0.011496710548238642,
+          "mean_difference": -0.00048731935586936886
+        },
+        "mean_reference_log_probability": {
+          "conditions": 68,
+          "max_abs_difference": 0.17473655194044113,
+          "mean_difference": 0.004605969097739195
+        },
+        "variant_log_mass": {
+          "conditions": 12,
+          "max_abs_difference": 0.03286143783430795,
+          "mean_difference": -0.01393758798092574
+        },
+        "variant_log_weighted_mass": {
+          "conditions": 12,
+          "max_abs_difference": 0.03286143783430795,
+          "mean_difference": -0.01393758798092574
+        }
+      }
+    }
+  ],
+  "note": "Two explored images for precision diagnostics, not a global error bound; no generation FP32 repeat. Probe variant times include extra validation passes."
+}

@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -N pruken-pair-probe
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=00:30:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+run="artifacts/interactions-probe-${PBS_JOBID}"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+cp experiments/token_interactions/{run.py,protocol.py,manifest.json,probe.pbs} "$run/"
+git rev-parse HEAD > "$run/git-head.txt"
+git diff > "$run/source.patch"
+sha256sum third_party/information-horizon/llava/model/language_model/modeling_llama_self.py > "$run/upstream.sha256"
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu-assignment.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+nvidia-smi
+.venv/bin/python -m pip freeze > "$run/environment.txt"
+.venv/bin/python experiments/token_interactions/run.py --mode probe --output "$run/results"

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "images": 500,
+  "unique_images": 500,
+  "nested_fallback": 200,
+  "visual_offset": 35,
+  "checks": "Image hashes/decode, disjointness, question-query token spans, exact reference/variant tokenization, EOS and context length; no model inference",
+  "input500_sha256": "77450bacf0ddbf097a17d6c8709b1f55d4843975bfa2c49dbb0aef281f271a69",
+  "input200_sha256": "e7e2bc6d925e2bf05bfa2f7bd20137ec7538a2945d3c70fb60d0a51e4b04bd13"
+}

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "probe": "artifacts/joint-coding-probe-540406.hpc3-head1.unitn.it",
+  "counts": {
+    "main": {
+      "conditions": 8790,
+      "variant_passes": 72625,
+      "manifest_sha256": "ac7aae5efccc44adfca9b94ca109df29ec0fd63ba9950deeae375b6b168bc27c"
+    },
+    "fp16-eager": {
+      "conditions": 704,
+      "variant_passes": 6522,
+      "manifest_sha256": "5fd72d152da457302e403c069aa1c71c18565216ec2ca7a683d160693a4524bb"
+    },
+    "fp32-eager": {
+      "conditions": 704,
+      "variant_passes": 6522,
+      "manifest_sha256": "5fd72d152da457302e403c069aa1c71c18565216ec2ca7a683d160693a4524bb"
+    }
+  },
+  "profile_work_seconds": {
+    "main": 5010.774737467122,
+    "fp16-eager": 342.7746603647673,
+    "fp32-eager": 1347.2058559644763
+  },
+  "total_work_seconds": 6700.755253796366,
+  "with_50pct_headroom_and_startup_seconds": 10651.13288069455,
+  "requested_wall_seconds": 14400,
+  "probe_cost": {
+    "base_seconds_per_condition": 0.16487791800652357,
+    "seconds_per_variant": 0.04903955715235497,
+    "conditions": 340,
+    "variant_passes": 512
+  },
+  "numerical_cost": {
+    "fp16-eager": {
+      "base_seconds_per_condition": 0.16598371332017423,
+      "seconds_per_variant": 0.03464000708177931,
+      "conditions": 528,
+      "variant_passes": 2912
+    },
+    "fp32-eager": {
+      "base_seconds_per_condition": 0.41400843576147134,
+      "seconds_per_variant": 0.16187425899852814,
+      "conditions": 528,
+      "variant_passes": 2912
+    }
+  },
+  "note": "Projection uses actual probe pass counts and previous matched-backend FP32 costs; not a guarantee for longer prompts/answers. Probe includes extra independent forwards for all coalition sizes."
+}

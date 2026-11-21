@@ -1,0 +1,14 @@
+{
+  "source": "qstat -fx 536201",
+  "job": "536201.hpc3-head1.unitn.it",
+  "job_state": "F",
+  "Exit_status": 0,
+  "queue": "shortGPUQ",
+  "exec_host": "hpc3-g05-n01/0*4",
+  "wall_seconds": 2927,
+  "started": "2026-11-16 17:18:28 Europe/Rome",
+  "finished": "2026-11-16 18:07:16 Europe/Rome",
+  "requested_wall_seconds": 7200,
+  "requested_ngpus": 1,
+  "place": "excl"
+}

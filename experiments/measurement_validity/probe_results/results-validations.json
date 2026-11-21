@@ -1,0 +1,1812 @@
+[
+  {
+    "question_id": 34661,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 6.663799285888672e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0005815029144287109,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0036914944648742676,
+        "strict_probability": false,
+        "probability_within_tolerance": false
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 4.291534423828125e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 5.716085433959961e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0001175999641418457,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.013671875,
+        "max_abs_target_probability_error": 5.02467155456543e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.00022858381271362305,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0036329030990600586,
+        "strict_probability": false,
+        "probability_within_tolerance": false
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.012939453125,
+        "max_abs_target_probability_error": 0.00015342235565185547,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.012939453125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34661,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 3.4332275390625e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 1.1920928955078125e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 5.1975250244140625e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 7.110834121704102e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0030516386032104492,
+        "strict_probability": false,
+        "probability_within_tolerance": false
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 2.205371856689453e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.0087890625,
+        "max_abs_target_probability_error": 3.0934810638427734e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 3.451108932495117e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 2.086162567138672e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.00048536062240600586,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34803,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0019133687019348145,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0005180984735488892,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.013671875,
+        "max_abs_target_probability_error": 6.435730028897524e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.01953125,
+        "max_abs_target_probability_error": 0.0010294914245605469,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.0234375,
+        "max_abs_target_probability_error": 3.1031668186187744e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 1.1626689229160547e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.00017189979553222656,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.01953125,
+        "max_abs_target_probability_error": 0.00031179189682006836,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 6.998889148235321e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0009322762489318848,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.01715087890625,
+        "max_abs_target_probability_error": 0.00038487836718559265,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.0166015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34803,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.001197516918182373,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.00015729665756225586,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.013671875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0001150369644165039,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.013671875,
+        "max_abs_target_probability_error": 0.0006098151206970215,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 1.1123484000563622e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0003725886344909668,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0015587806701660156,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 5.7247234508395195e-08,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0017886161804199219,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0007695555686950684,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 2.321030478924513e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0003040432929992676,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0015441179275512695,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35526,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 5.960464477539063e-08,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0013763904571533203,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0004934966564178467,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.00012367963790893555,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0005233362317085266,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 2.6404857635498047e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 5.170702934265137e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 1.0214745998382568e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35526,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 2.9802322387695312e-08,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0018407702445983887,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 4.941225051879883e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.0111083984375,
+        "max_abs_target_probability_error": 0.00032585859298706055,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.000591576099395752,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.00018042325973510742,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0005741715431213379,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0007180571556091309,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0010063648223876953,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 4.649162292480469e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 3.2782554626464844e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34836,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.02099609375,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.03125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.013671875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34836,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.03125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.01611328125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.01953125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35528,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0003701448440551758,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 3.159046173095703e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 6.556510925292969e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 1.7881393432617188e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 7.265806198120117e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 7.301568984985352e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 9.5367431640625e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.01953125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 35528,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.00024121999740600586,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size0_greedy_cached_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step1",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 1.4066696166992188e-05,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size1_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step1",
+        "max_abs_logit_error": 0.009765625,
+        "max_abs_target_probability_error": 1.8477439880371094e-06,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size2_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0002543330192565918,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size3_cached_teacher_step2",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 4.76837158203125e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.00021767616271972656,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_cached_teacher_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": false,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step0",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step1",
+        "max_abs_logit_error": 0.015625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "size4_greedy_cached_step2",
+        "max_abs_logit_error": 0.01171875,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  }
+]

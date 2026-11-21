@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "comparisons": [
+    {
+      "comparison": "FP16 eager minus FP16 FlashAttention",
+      "conditions": 68,
+      "metrics": {
+        "first_probability": {
+          "max_abs_difference": 0.002123930229212645,
+          "mean_difference": -5.870026626077624e-05
+        },
+        "reference_log_probability": {
+          "max_abs_difference": 0.02429521083831787,
+          "mean_difference": 0.0011463392635478692
+        },
+        "mean_reference_log_probability": {
+          "max_abs_difference": 0.006073802709579468,
+          "mean_difference": 0.0002693894456195402
+        },
+        "teacher_forced_mean_probability": {
+          "max_abs_difference": 0.0009245632932808889,
+          "mean_difference": -5.26759052837495e-06
+        }
+      }
+    },
+    {
+      "comparison": "FP32 eager minus FP16 eager",
+      "conditions": 68,
+      "metrics": {
+        "first_probability": {
+          "max_abs_difference": 0.011496710548238642,
+          "mean_difference": -0.00048731935586936886
+        },
+        "reference_log_probability": {
+          "max_abs_difference": 0.6989462077617645,
+          "mean_difference": 0.01816845205886399
+        },
+        "mean_reference_log_probability": {
+          "max_abs_difference": 0.17473655194044113,
+          "mean_difference": 0.004605969097739195
+        },
+        "teacher_forced_mean_probability": {
+          "max_abs_difference": 0.010681564103822483,
+          "mean_difference": 0.0007430462434134838
+        }
+      }
+    }
+  ],
+  "note": "Descriptive numerical sensitivity on two outcome-blind images and one quartet each at 0/24; does not establish a universal error bound."
+}

@@ -1,0 +1,59 @@
+{
+  "primary": {
+    "events": 1,
+    "images": 100,
+    "proportion": 0.01,
+    "wilson95": [
+      0.0017674320641406435,
+      0.054486196178705294
+    ]
+  },
+  "conditional": {
+    "events": 1,
+    "images": 8,
+    "proportion": 0.125,
+    "wilson95": [
+      0.02241749145005667,
+      0.47088818221285345
+    ]
+  },
+  "common_k0_groups": 35,
+  "restored_groups": 1,
+  "per_precision": {
+    "fp32": {
+      "conditions": 30894,
+      "truncated": 1,
+      "k0_measured": 30320,
+      "k0_family": 51030,
+      "max_logit_error": 3.2782554626464844e-05
+    },
+    "fp16": {
+      "conditions": 30890,
+      "truncated": 0,
+      "k0_measured": 30280,
+      "k0_family": 51030,
+      "max_logit_error": 0.0283203125
+    }
+  },
+  "jobs": [
+    "563549.hpc3-head1.unitn.it",
+    "563550.hpc3-head1.unitn.it",
+    "563551.hpc3-head1.unitn.it",
+    "563552.hpc3-head1.unitn.it",
+    "563553.hpc3-head1.unitn.it",
+    "563554.hpc3-head1.unitn.it",
+    "563555.hpc3-head1.unitn.it",
+    "563556.hpc3-head1.unitn.it"
+  ],
+  "method": {
+    "experiments/window_interactions/restoration_replica/cohort.json": "37f8a018cf88b61904e443228c360b414f72b61488b0b054b5c1d1fc81819157",
+    "experiments/window_interactions/restoration_replica/PROTOCOL.md": "2b9ef0e62826beb92eb01eae6cceaf7c93259242e7d29fc5af7a472d0051137f",
+    "experiments/window_interactions/restoration_replica/run_replica.py": "17c454b36705c939f02650ce9f762e78038eb97284c6e2dac1c6557c89c58564",
+    "experiments/window_interactions/restoration_replica/design_replica.py": "45f04e63a0ccd96c4e02977cd79d359d1a89da924eb1c322af58eb1456166da5",
+    "experiments/window_interactions/visual_access/routes.py": "52fbdf8af0226f9b66cd2a794802119c6390759442b2423b456b7977aeb4a8da",
+    "experiments/window_interactions/prompt_read/experiment.py": "e1c3a695a1425d625363c699e451285cfe2ec6578c5411264aab3dbf531cf319",
+    "experiments/measurement_validity/engine.py": "ee54ffbbd3fcaccc6d36b4be20337cf2df6621aec1fd0453ac14d59718c95277",
+    "experiments/window_interactions/design.py": "06e680fb1ce0f99e1f7ff647a0f5a8f4d06690a04848e1de33f9d11e27575bf2",
+    "third_party/information-horizon/llava/eval/m4c_evaluator.py": "aa1d450ac2717da6c41dd86cd5fdafb0b1f3fd49fbd7c4bb6482e857f4e479c2"
+  }
+}

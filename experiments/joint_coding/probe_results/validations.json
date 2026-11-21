@@ -1,0 +1,2434 @@
+[
+  {
+    "question_id": 34661,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.001953125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 1.1920928955078125e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 8.344650268554688e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34661,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 5.960464477539063e-08,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34803,
+    "layer": 0,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 8.731149137020111e-11,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 7.450580596923828e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 5.960464477539063e-08,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 5.960464477539063e-08,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 1.7136335372924805e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 6.92903995513916e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 7.8580342233181e-10,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 7.033348083496094e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 1.4551915228366852e-10,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 4.842877388000488e-08,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 1.1059455573558807e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 2.4437904357910156e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 1.979060471057892e-09,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  },
+  {
+    "question_id": 34803,
+    "layer": 24,
+    "checks": [
+      {
+        "check": "full_sequence_matches_unmodified",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 4.410743713378906e-06,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 2.384185791015625e-07,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0078125,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.00390625,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      },
+      {
+        "check": "variant_eos_parallel_vs_independent",
+        "max_abs_logit_error": 0.0,
+        "max_abs_target_probability_error": 0.0,
+        "strict_probability": true,
+        "probability_within_tolerance": true
+      }
+    ]
+  }
+]

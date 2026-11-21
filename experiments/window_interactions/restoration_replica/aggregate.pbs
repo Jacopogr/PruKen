@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N pruken-restats
+#PBS -q shortCPUQ
+#PBS -l select=1:ncpus=1:mem=4gb
+#PBS -l walltime=00:15:00
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0
+.venv/bin/python experiments/window_interactions/restoration_replica/analyze_replica.py

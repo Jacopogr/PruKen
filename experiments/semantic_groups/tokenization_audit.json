@@ -1,0 +1,2436 @@
+{
+  "method": "SentencePiece encoding of all frozen reference strings; event token IDs additionally verified in saved raw conditions.",
+  "questions": 200,
+  "initial_standalone_boundary": 41,
+  "first_piece_counts": {
+    "\u2581start": 1,
+    "\u2581st": 1,
+    "\u2581j": 2,
+    "\u2581se": 3,
+    "\u2581no": 3,
+    "\u2581global": 1,
+    "\u2581temper": 1,
+    "\u2581power": 1,
+    "\u2581": 41,
+    "\u2581ra": 1,
+    "\u2581sh": 4,
+    "\u2581bus": 1,
+    "\u2581k": 2,
+    "\u2581tab": 1,
+    "\u2581un": 4,
+    "\u2581flor": 1,
+    "\u2581with": 1,
+    "\u2581top": 1,
+    "\u2581id": 1,
+    "\u2581t": 2,
+    "\u2581or": 1,
+    "\u2581http": 1,
+    "\u2581fall": 1,
+    "\u2581ac": 1,
+    "\u2581ro": 2,
+    "\u2581tex": 2,
+    "\u2581ban": 1,
+    "\u2581n": 2,
+    "\u2581king": 2,
+    "\u2581h": 1,
+    "\u2581c": 3,
+    "\u2581blanc": 1,
+    "\u2581us": 1,
+    "\u2581gr": 1,
+    "\u2581al": 1,
+    "\u2581th": 1,
+    "\u2581met": 1,
+    "\u2581ar": 4,
+    "\u2581pan": 1,
+    "\u2581star": 1,
+    "\u2581vo": 1,
+    "\u2581clone": 1,
+    "\u2581ped": 1,
+    "\u2581den": 1,
+    "\u2581it": 1,
+    "\u2581sah": 1,
+    "\u2581tri": 1,
+    "\u2581z": 1,
+    "\u2581black": 1,
+    "\u2581service": 1,
+    "\u2581yes": 7,
+    "\u2581rise": 1,
+    "\u2581b": 2,
+    "\u2581daily": 1,
+    "\u2581horror": 1,
+    "\u2581sa": 2,
+    "\u2581i": 1,
+    "\u2581mes": 1,
+    "\u2581amb": 1,
+    "\u2581dem": 1,
+    "\u2581ray": 1,
+    "\u2581y": 1,
+    "\u2581new": 2,
+    "\u2581motor": 1,
+    "\u2581moon": 1,
+    "\u2581gentle": 1,
+    "\u2581q": 1,
+    "\u2581russ": 1,
+    "\u2581ed": 1,
+    "\u2581l": 2,
+    "\u2581pet": 1,
+    "\u2581rose": 1,
+    "\u2581music": 1,
+    "\u2581eg": 1,
+    "\u2581cro": 1,
+    "\u2581soul": 1,
+    "\u2581nova": 1,
+    "\u2581mac": 2,
+    "\u2581det": 1,
+    "\u2581kar": 1,
+    "\u2581integr": 1,
+    "\u2581w": 1,
+    "\u2581phil": 1,
+    "\u2581m": 2,
+    "\u2581s": 2,
+    "\u2581entr": 1,
+    "\u2581x": 2,
+    "\u2581clas": 1,
+    "\u2581sk": 1,
+    "\u2581work": 1,
+    "\u2581light": 1,
+    "\u2581exit": 1,
+    "\u2581p": 1,
+    "\u2581mess": 1,
+    "\u2581play": 1,
+    "\u2581fair": 1,
+    "\u2581process": 1,
+    "\u2581he": 1,
+    "\u2581owned": 1,
+    "\u2581her": 1,
+    "\u2581eye": 1,
+    "\u2581first": 1,
+    "\u2581slash": 1,
+    "\u2581dream": 1,
+    "\u2581team": 1,
+    "\u2581good": 1,
+    "\u2581big": 1,
+    "\u2581national": 1,
+    "\u2581android": 1,
+    "\u2581bonus": 1,
+    "\u2581apple": 1,
+    "\u2581v": 1,
+    "\u2581iphone": 1,
+    "\u2581dog": 1,
+    "\u2581ries": 1,
+    "\u2581general": 1,
+    "\u2581quadr": 1,
+    "\u2581bol": 1,
+    "\u2581stop": 1,
+    "\u2581res": 1,
+    "\u2581min": 1,
+    "\u2581sand": 1,
+    "\u2581ex": 1,
+    "\u2581double": 1
+  },
+  "examples": [
+    {
+      "question_id": 34698,
+      "target_answer": "startling stories",
+      "token_ids": [
+        1369,
+        1847,
+        15874
+      ],
+      "first_piece": "\u2581start",
+      "first_piece_decoded": "start"
+    },
+    {
+      "question_id": 34763,
+      "target_answer": "stix",
+      "token_ids": [
+        380,
+        861
+      ],
+      "first_piece": "\u2581st",
+      "first_piece_decoded": "st"
+    },
+    {
+      "question_id": 34803,
+      "target_answer": "jr highway bus",
+      "token_ids": [
+        432,
+        29878,
+        29469,
+        3593
+      ],
+      "first_piece": "\u2581j",
+      "first_piece_decoded": "j"
+    },
+    {
+      "question_id": 34833,
+      "target_answer": "seals",
+      "token_ids": [
+        409,
+        1338
+      ],
+      "first_piece": "\u2581se",
+      "first_piece_decoded": "se"
+    },
+    {
+      "question_id": 34836,
+      "target_answer": "no",
+      "token_ids": [
+        694
+      ],
+      "first_piece": "\u2581no",
+      "first_piece_decoded": "no"
+    },
+    {
+      "question_id": 34972,
+      "target_answer": "global warming",
+      "token_ids": [
+        5534,
+        1370,
+        4056
+      ],
+      "first_piece": "\u2581global",
+      "first_piece_decoded": "global"
+    },
+    {
+      "question_id": 35047,
+      "target_answer": "temper",
+      "token_ids": [
+        6238
+      ],
+      "first_piece": "\u2581temper",
+      "first_piece_decoded": "temper"
+    },
+    {
+      "question_id": 35062,
+      "target_answer": "power monger",
+      "token_ids": [
+        3081,
+        286,
+        549,
+        261
+      ],
+      "first_piece": "\u2581power",
+      "first_piece_decoded": "power"
+    },
+    {
+      "question_id": 35126,
+      "target_answer": "7 11",
+      "token_ids": [
+        29871,
+        29955,
+        29871,
+        29896,
+        29896
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 35209,
+      "target_answer": "rack",
+      "token_ids": [
+        1153,
+        384
+      ],
+      "first_piece": "\u2581ra",
+      "first_piece_decoded": "ra"
+    },
+    {
+      "question_id": 35479,
+      "target_answer": "shinya shimizu",
+      "token_ids": [
+        528,
+        262,
+        3761,
+        528,
+        326,
+        466,
+        29884
+      ],
+      "first_piece": "\u2581sh",
+      "first_piece_decoded": "sh"
+    },
+    {
+      "question_id": 35499,
+      "target_answer": "5",
+      "token_ids": [
+        29871,
+        29945
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 35526,
+      "target_answer": "8z62131",
+      "token_ids": [
+        29871,
+        29947,
+        29920,
+        29953,
+        29906,
+        29896,
+        29941,
+        29896
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 35528,
+      "target_answer": "2004",
+      "token_ids": [
+        29871,
+        29906,
+        29900,
+        29900,
+        29946
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 35612,
+      "target_answer": "bus and coach",
+      "token_ids": [
+        3593,
+        322,
+        11182
+      ],
+      "first_piece": "\u2581bus",
+      "first_piece_decoded": "bus"
+    },
+    {
+      "question_id": 35622,
+      "target_answer": "kc",
+      "token_ids": [
+        413,
+        29883
+      ],
+      "first_piece": "\u2581k",
+      "first_piece_decoded": "k"
+    },
+    {
+      "question_id": 35802,
+      "target_answer": "tab",
+      "token_ids": [
+        4434
+      ],
+      "first_piece": "\u2581tab",
+      "first_piece_decoded": "tab"
+    },
+    {
+      "question_id": 35811,
+      "target_answer": "19",
+      "token_ids": [
+        29871,
+        29896,
+        29929
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 35816,
+      "target_answer": "unanswerable",
+      "token_ids": [
+        443,
+        12011,
+        519
+      ],
+      "first_piece": "\u2581un",
+      "first_piece_decoded": "un"
+    },
+    {
+      "question_id": 35833,
+      "target_answer": "shanea wisler",
+      "token_ids": [
+        528,
+        1662,
+        29874,
+        22573,
+        1358
+      ],
+      "first_piece": "\u2581sh",
+      "first_piece_decoded": "sh"
+    },
+    {
+      "question_id": 35861,
+      "target_answer": "florida",
+      "token_ids": [
+        23729,
+        1458
+      ],
+      "first_piece": "\u2581flor",
+      "first_piece_decoded": "flor"
+    },
+    {
+      "question_id": 35909,
+      "target_answer": "with caution",
+      "token_ids": [
+        411,
+        5777,
+        918
+      ],
+      "first_piece": "\u2581with",
+      "first_piece_decoded": "with"
+    },
+    {
+      "question_id": 35987,
+      "target_answer": "top",
+      "token_ids": [
+        2246
+      ],
+      "first_piece": "\u2581top",
+      "first_piece_decoded": "top"
+    },
+    {
+      "question_id": 36037,
+      "target_answer": "idiot",
+      "token_ids": [
+        1178,
+        24414
+      ],
+      "first_piece": "\u2581id",
+      "first_piece_decoded": "id"
+    },
+    {
+      "question_id": 36047,
+      "target_answer": "tony & mary scandifio",
+      "token_ids": [
+        260,
+        2592,
+        669,
+        286,
+        653,
+        885,
+        392,
+        361,
+        601
+      ],
+      "first_piece": "\u2581t",
+      "first_piece_decoded": "t"
+    },
+    {
+      "question_id": 36075,
+      "target_answer": "orion",
+      "token_ids": [
+        470,
+        291
+      ],
+      "first_piece": "\u2581or",
+      "first_piece_decoded": "or"
+    },
+    {
+      "question_id": 36185,
+      "target_answer": "http: hiperbarrioorg",
+      "token_ids": [
+        1732,
+        29901,
+        7251,
+        546,
+        1646,
+        5378,
+        990
+      ],
+      "first_piece": "\u2581http",
+      "first_piece_decoded": "http"
+    },
+    {
+      "question_id": 36204,
+      "target_answer": "fallout new vegas",
+      "token_ids": [
+        6416,
+        449,
+        716,
+        12461,
+        294
+      ],
+      "first_piece": "\u2581fall",
+      "first_piece_decoded": "fall"
+    },
+    {
+      "question_id": 36278,
+      "target_answer": "acer",
+      "token_ids": [
+        1274,
+        261
+      ],
+      "first_piece": "\u2581ac",
+      "first_piece_decoded": "ac"
+    },
+    {
+      "question_id": 36285,
+      "target_answer": "roost",
+      "token_ids": [
+        696,
+        520
+      ],
+      "first_piece": "\u2581ro",
+      "first_piece_decoded": "ro"
+    },
+    {
+      "question_id": 36401,
+      "target_answer": "texas",
+      "token_ids": [
+        19696,
+        294
+      ],
+      "first_piece": "\u2581tex",
+      "first_piece_decoded": "tex"
+    },
+    {
+      "question_id": 36532,
+      "target_answer": "12:00",
+      "token_ids": [
+        29871,
+        29896,
+        29906,
+        29901,
+        29900,
+        29900
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36534,
+      "target_answer": "banca transilvania",
+      "token_ids": [
+        9892,
+        1113,
+        1301,
+        309,
+        3703,
+        423
+      ],
+      "first_piece": "\u2581ban",
+      "first_piece_decoded": "ban"
+    },
+    {
+      "question_id": 36558,
+      "target_answer": "nikos kazantzakis",
+      "token_ids": [
+        302,
+        638,
+        359,
+        413,
+        834,
+        424,
+        29114,
+        275
+      ],
+      "first_piece": "\u2581n",
+      "first_piece_decoded": "n"
+    },
+    {
+      "question_id": 36592,
+      "target_answer": "345 ml",
+      "token_ids": [
+        29871,
+        29941,
+        29946,
+        29945,
+        286,
+        29880
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36681,
+      "target_answer": "king",
+      "token_ids": [
+        6989
+      ],
+      "first_piece": "\u2581king",
+      "first_piece_decoded": "king"
+    },
+    {
+      "question_id": 36709,
+      "target_answer": "hamilton",
+      "token_ids": [
+        298,
+        11348
+      ],
+      "first_piece": "\u2581h",
+      "first_piece_decoded": "h"
+    },
+    {
+      "question_id": 36711,
+      "target_answer": "cingular",
+      "token_ids": [
+        274,
+        292,
+        1070
+      ],
+      "first_piece": "\u2581c",
+      "first_piece_decoded": "c"
+    },
+    {
+      "question_id": 36811,
+      "target_answer": "blancpain",
+      "token_ids": [
+        28099,
+        29886,
+        475
+      ],
+      "first_piece": "\u2581blanc",
+      "first_piece_decoded": "blanc"
+    },
+    {
+      "question_id": 36828,
+      "target_answer": "26th november",
+      "token_ids": [
+        29871,
+        29906,
+        29953,
+        386,
+        14530
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36836,
+      "target_answer": "1831",
+      "token_ids": [
+        29871,
+        29896,
+        29947,
+        29941,
+        29896
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36890,
+      "target_answer": "us out of vietnam",
+      "token_ids": [
+        502,
+        714,
+        310,
+        325,
+        16062
+      ],
+      "first_piece": "\u2581us",
+      "first_piece_decoded": "us"
+    },
+    {
+      "question_id": 36978,
+      "target_answer": "granger",
+      "token_ids": [
+        867,
+        4600
+      ],
+      "first_piece": "\u2581gr",
+      "first_piece_decoded": "gr"
+    },
+    {
+      "question_id": 36986,
+      "target_answer": "alan",
+      "token_ids": [
+        394,
+        273
+      ],
+      "first_piece": "\u2581al",
+      "first_piece_decoded": "al"
+    },
+    {
+      "question_id": 37023,
+      "target_answer": "no te ignoro estoy haciendo notas en evernote",
+      "token_ids": [
+        694,
+        734,
+        5330,
+        5801,
+        707,
+        12602,
+        447,
+        27182,
+        451,
+        294,
+        427,
+        321,
+        3228,
+        866
+      ],
+      "first_piece": "\u2581no",
+      "first_piece_decoded": "no"
+    },
+    {
+      "question_id": 37059,
+      "target_answer": "thursday december 18 2014",
+      "token_ids": [
+        266,
+        1295,
+        3250,
+        13034,
+        29871,
+        29896,
+        29947,
+        29871,
+        29906,
+        29900,
+        29896,
+        29946
+      ],
+      "first_piece": "\u2581th",
+      "first_piece_decoded": "th"
+    },
+    {
+      "question_id": 37083,
+      "target_answer": "mets",
+      "token_ids": [
+        1539,
+        29879
+      ],
+      "first_piece": "\u2581met",
+      "first_piece_decoded": "met"
+    },
+    {
+      "question_id": 37095,
+      "target_answer": "arsenalcom junior gunners",
+      "token_ids": [
+        564,
+        4881,
+        284,
+        510,
+        20183,
+        330,
+        5963,
+        414
+      ],
+      "first_piece": "\u2581ar",
+      "first_piece_decoded": "ar"
+    },
+    {
+      "question_id": 37106,
+      "target_answer": "panasonic",
+      "token_ids": [
+        7243,
+        1658,
+        293
+      ],
+      "first_piece": "\u2581pan",
+      "first_piece_decoded": "pan"
+    },
+    {
+      "question_id": 37250,
+      "target_answer": "kentucky",
+      "token_ids": [
+        413,
+        296,
+        14395
+      ],
+      "first_piece": "\u2581k",
+      "first_piece_decoded": "k"
+    },
+    {
+      "question_id": 37272,
+      "target_answer": "1199",
+      "token_ids": [
+        29871,
+        29896,
+        29896,
+        29929,
+        29929
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37326,
+      "target_answer": "6.5%",
+      "token_ids": [
+        29871,
+        29953,
+        29889,
+        29945,
+        29995
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37473,
+      "target_answer": "arkansas",
+      "token_ids": [
+        564,
+        29895,
+        13353
+      ],
+      "first_piece": "\u2581ar",
+      "first_piece_decoded": "ar"
+    },
+    {
+      "question_id": 37579,
+      "target_answer": "star wars",
+      "token_ids": [
+        5810,
+        29129
+      ],
+      "first_piece": "\u2581star",
+      "first_piece_decoded": "star"
+    },
+    {
+      "question_id": 37586,
+      "target_answer": "voodoo doughnut",
+      "token_ids": [
+        992,
+        397,
+        3634,
+        270,
+        820,
+        21305
+      ],
+      "first_piece": "\u2581vo",
+      "first_piece_decoded": "vo"
+    },
+    {
+      "question_id": 37611,
+      "target_answer": "clone wars",
+      "token_ids": [
+        17432,
+        29129
+      ],
+      "first_piece": "\u2581clone",
+      "first_piece_decoded": "clone"
+    },
+    {
+      "question_id": 37658,
+      "target_answer": "pedestrians",
+      "token_ids": [
+        8939,
+        342,
+        374,
+        550
+      ],
+      "first_piece": "\u2581ped",
+      "first_piece_decoded": "ped"
+    },
+    {
+      "question_id": 37681,
+      "target_answer": "denmark 's legoland",
+      "token_ids": [
+        972,
+        3502,
+        525,
+        29879,
+        2814,
+        324,
+        392
+      ],
+      "first_piece": "\u2581den",
+      "first_piece_decoded": "den"
+    },
+    {
+      "question_id": 37690,
+      "target_answer": "it is not enough to be compassionate you must act",
+      "token_ids": [
+        372,
+        338,
+        451,
+        3307,
+        304,
+        367,
+        752,
+        465,
+        291,
+        403,
+        366,
+        1818,
+        1044
+      ],
+      "first_piece": "\u2581it",
+      "first_piece_decoded": "it"
+    },
+    {
+      "question_id": 37747,
+      "target_answer": "sahara",
+      "token_ids": [
+        26024,
+        2518
+      ],
+      "first_piece": "\u2581sah",
+      "first_piece_decoded": "sah"
+    },
+    {
+      "question_id": 37826,
+      "target_answer": "triathlon",
+      "token_ids": [
+        3367,
+        493,
+        12957
+      ],
+      "first_piece": "\u2581tri",
+      "first_piece_decoded": "tri"
+    },
+    {
+      "question_id": 37905,
+      "target_answer": "zarzuelas famosas",
+      "token_ids": [
+        503,
+        11129,
+        2491,
+        294,
+        5216,
+        28903
+      ],
+      "first_piece": "\u2581z",
+      "first_piece_decoded": "z"
+    },
+    {
+      "question_id": 37927,
+      "target_answer": "7:18 pm",
+      "token_ids": [
+        29871,
+        29955,
+        29901,
+        29896,
+        29947,
+        26354
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38041,
+      "target_answer": "black",
+      "token_ids": [
+        4628
+      ],
+      "first_piece": "\u2581black",
+      "first_piece_decoded": "black"
+    },
+    {
+      "question_id": 38080,
+      "target_answer": "845 895 2525",
+      "token_ids": [
+        29871,
+        29947,
+        29946,
+        29945,
+        29871,
+        29947,
+        29929,
+        29945,
+        29871,
+        29906,
+        29945,
+        29906,
+        29945
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38123,
+      "target_answer": "service module",
+      "token_ids": [
+        2669,
+        3883
+      ],
+      "first_piece": "\u2581service",
+      "first_piece_decoded": "service"
+    },
+    {
+      "question_id": 38151,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 38327,
+      "target_answer": "2013",
+      "token_ids": [
+        29871,
+        29906,
+        29900,
+        29896,
+        29941
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38330,
+      "target_answer": "9",
+      "token_ids": [
+        29871,
+        29929
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38372,
+      "target_answer": "rolando pieteo",
+      "token_ids": [
+        696,
+        28514,
+        282,
+        2035,
+        29872,
+        29877
+      ],
+      "first_piece": "\u2581ro",
+      "first_piece_decoded": "ro"
+    },
+    {
+      "question_id": 38512,
+      "target_answer": "unanswerable",
+      "token_ids": [
+        443,
+        12011,
+        519
+      ],
+      "first_piece": "\u2581un",
+      "first_piece_decoded": "un"
+    },
+    {
+      "question_id": 38543,
+      "target_answer": "rise of asia",
+      "token_ids": [
+        14451,
+        310,
+        408,
+        423
+      ],
+      "first_piece": "\u2581rise",
+      "first_piece_decoded": "rise"
+    },
+    {
+      "question_id": 38595,
+      "target_answer": "bossa nova piano show",
+      "token_ids": [
+        289,
+        20634,
+        26121,
+        11914,
+        1510
+      ],
+      "first_piece": "\u2581b",
+      "first_piece_decoded": "b"
+    },
+    {
+      "question_id": 38642,
+      "target_answer": "daily camera",
+      "token_ids": [
+        14218,
+        10656
+      ],
+      "first_piece": "\u2581daily",
+      "first_piece_decoded": "daily"
+    },
+    {
+      "question_id": 38656,
+      "target_answer": "un like",
+      "token_ids": [
+        443,
+        763
+      ],
+      "first_piece": "\u2581un",
+      "first_piece_decoded": "un"
+    },
+    {
+      "question_id": 38674,
+      "target_answer": "horror",
+      "token_ids": [
+        23026
+      ],
+      "first_piece": "\u2581horror",
+      "first_piece_decoded": "horror"
+    },
+    {
+      "question_id": 38700,
+      "target_answer": "sapporo",
+      "token_ids": [
+        872,
+        407,
+        5801
+      ],
+      "first_piece": "\u2581sa",
+      "first_piece_decoded": "sa"
+    },
+    {
+      "question_id": 38717,
+      "target_answer": "ixtlan del rio",
+      "token_ids": [
+        474,
+        486,
+        6468,
+        628,
+        364,
+        601
+      ],
+      "first_piece": "\u2581i",
+      "first_piece_decoded": "i"
+    },
+    {
+      "question_id": 38739,
+      "target_answer": "brian w aldiss",
+      "token_ids": [
+        289,
+        6392,
+        281,
+        394,
+        29881,
+        790
+      ],
+      "first_piece": "\u2581b",
+      "first_piece_decoded": "b"
+    },
+    {
+      "question_id": 38742,
+      "target_answer": "messecenter",
+      "token_ids": [
+        4883,
+        344,
+        5064
+      ],
+      "first_piece": "\u2581mes",
+      "first_piece_decoded": "mes"
+    },
+    {
+      "question_id": 38848,
+      "target_answer": "ambulance",
+      "token_ids": [
+        3181,
+        352,
+        749
+      ],
+      "first_piece": "\u2581amb",
+      "first_piece_decoded": "amb"
+    },
+    {
+      "question_id": 38851,
+      "target_answer": "demystifying",
+      "token_ids": [
+        1261,
+        858,
+        9215
+      ],
+      "first_piece": "\u2581dem",
+      "first_piece_decoded": "dem"
+    },
+    {
+      "question_id": 38914,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 39219,
+      "target_answer": "no",
+      "token_ids": [
+        694
+      ],
+      "first_piece": "\u2581no",
+      "first_piece_decoded": "no"
+    },
+    {
+      "question_id": 39241,
+      "target_answer": "ray kroc",
+      "token_ids": [
+        15570,
+        413,
+        10198
+      ],
+      "first_piece": "\u2581ray",
+      "first_piece_decoded": "ray"
+    },
+    {
+      "question_id": 39246,
+      "target_answer": "tiger",
+      "token_ids": [
+        260,
+        4087
+      ],
+      "first_piece": "\u2581t",
+      "first_piece_decoded": "t"
+    },
+    {
+      "question_id": 39315,
+      "target_answer": "2nd",
+      "token_ids": [
+        29871,
+        29906,
+        299
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 39550,
+      "target_answer": "jesse russell ronald cohn",
+      "token_ids": [
+        432,
+        5340,
+        17626,
+        514,
+        364,
+        265,
+        2741,
+        274,
+        6547
+      ],
+      "first_piece": "\u2581j",
+      "first_piece_decoded": "j"
+    },
+    {
+      "question_id": 39562,
+      "target_answer": "yebisu",
+      "token_ids": [
+        343,
+        774,
+        28311
+      ],
+      "first_piece": "\u2581y",
+      "first_piece_decoded": "y"
+    },
+    {
+      "question_id": 34661,
+      "target_answer": "1984",
+      "token_ids": [
+        29871,
+        29896,
+        29929,
+        29947,
+        29946
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 34819,
+      "target_answer": "4:34",
+      "token_ids": [
+        29871,
+        29946,
+        29901,
+        29941,
+        29946
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 34851,
+      "target_answer": "new york city",
+      "token_ids": [
+        716,
+        343,
+        548,
+        4272
+      ],
+      "first_piece": "\u2581new",
+      "first_piece_decoded": "new"
+    },
+    {
+      "question_id": 34883,
+      "target_answer": "motorola",
+      "token_ids": [
+        10992,
+        2963
+      ],
+      "first_piece": "\u2581motor",
+      "first_piece_decoded": "motor"
+    },
+    {
+      "question_id": 34912,
+      "target_answer": "shiraz",
+      "token_ids": [
+        528,
+        3055,
+        29920
+      ],
+      "first_piece": "\u2581sh",
+      "first_piece_decoded": "sh"
+    },
+    {
+      "question_id": 34924,
+      "target_answer": "moon bar",
+      "token_ids": [
+        18786,
+        2594
+      ],
+      "first_piece": "\u2581moon",
+      "first_piece_decoded": "moon"
+    },
+    {
+      "question_id": 35073,
+      "target_answer": "gentle",
+      "token_ids": [
+        9914
+      ],
+      "first_piece": "\u2581gentle",
+      "first_piece_decoded": "gentle"
+    },
+    {
+      "question_id": 35100,
+      "target_answer": "qantas",
+      "token_ids": [
+        3855,
+        424,
+        294
+      ],
+      "first_piece": "\u2581q",
+      "first_piece_decoded": "q"
+    },
+    {
+      "question_id": 35199,
+      "target_answer": "russia",
+      "token_ids": [
+        17626,
+        423
+      ],
+      "first_piece": "\u2581russ",
+      "first_piece_decoded": "russ"
+    },
+    {
+      "question_id": 35328,
+      "target_answer": "edible arrangements",
+      "token_ids": [
+        1226,
+        1821,
+        15196,
+        4110
+      ],
+      "first_piece": "\u2581ed",
+      "first_piece_decoded": "ed"
+    },
+    {
+      "question_id": 35441,
+      "target_answer": "1605",
+      "token_ids": [
+        29871,
+        29896,
+        29953,
+        29900,
+        29945
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 35559,
+      "target_answer": "lff 880",
+      "token_ids": [
+        301,
+        600,
+        29871,
+        29947,
+        29947,
+        29900
+      ],
+      "first_piece": "\u2581l",
+      "first_piece_decoded": "l"
+    },
+    {
+      "question_id": 35625,
+      "target_answer": "petrobras",
+      "token_ids": [
+        5697,
+        307,
+        15863
+      ],
+      "first_piece": "\u2581pet",
+      "first_piece_decoded": "pet"
+    },
+    {
+      "question_id": 35658,
+      "target_answer": "rose marie",
+      "token_ids": [
+        11492,
+        1766,
+        347
+      ],
+      "first_piece": "\u2581rose",
+      "first_piece_decoded": "rose"
+    },
+    {
+      "question_id": 35749,
+      "target_answer": "music player",
+      "token_ids": [
+        4696,
+        4847
+      ],
+      "first_piece": "\u2581music",
+      "first_piece_decoded": "music"
+    },
+    {
+      "question_id": 35757,
+      "target_answer": "eggo",
+      "token_ids": [
+        8087,
+        1484
+      ],
+      "first_piece": "\u2581eg",
+      "first_piece_decoded": "eg"
+    },
+    {
+      "question_id": 35763,
+      "target_answer": "texas",
+      "token_ids": [
+        19696,
+        294
+      ],
+      "first_piece": "\u2581tex",
+      "first_piece_decoded": "tex"
+    },
+    {
+      "question_id": 35823,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 35827,
+      "target_answer": "croft",
+      "token_ids": [
+        8182,
+        615
+      ],
+      "first_piece": "\u2581cro",
+      "first_piece_decoded": "cro"
+    },
+    {
+      "question_id": 35835,
+      "target_answer": "soul mates",
+      "token_ids": [
+        10752,
+        286,
+        1078
+      ],
+      "first_piece": "\u2581soul",
+      "first_piece_decoded": "soul"
+    },
+    {
+      "question_id": 35866,
+      "target_answer": "shiner",
+      "token_ids": [
+        528,
+        4983
+      ],
+      "first_piece": "\u2581sh",
+      "first_piece_decoded": "sh"
+    },
+    {
+      "question_id": 35942,
+      "target_answer": "nova nanosem 430",
+      "token_ids": [
+        26121,
+        302,
+        16469,
+        331,
+        29871,
+        29946,
+        29941,
+        29900
+      ],
+      "first_piece": "\u2581nova",
+      "first_piece_decoded": "nova"
+    },
+    {
+      "question_id": 35985,
+      "target_answer": "macbook air",
+      "token_ids": [
+        5825,
+        2909,
+        4799
+      ],
+      "first_piece": "\u2581mac",
+      "first_piece_decoded": "mac"
+    },
+    {
+      "question_id": 36012,
+      "target_answer": "37",
+      "token_ids": [
+        29871,
+        29941,
+        29955
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36043,
+      "target_answer": "60",
+      "token_ids": [
+        29871,
+        29953,
+        29900
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36045,
+      "target_answer": "saigon",
+      "token_ids": [
+        872,
+        335,
+        265
+      ],
+      "first_piece": "\u2581sa",
+      "first_piece_decoded": "sa"
+    },
+    {
+      "question_id": 36055,
+      "target_answer": "45",
+      "token_ids": [
+        29871,
+        29946,
+        29945
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36065,
+      "target_answer": "detroit",
+      "token_ids": [
+        1439,
+        15164
+      ],
+      "first_piece": "\u2581det",
+      "first_piece_decoded": "det"
+    },
+    {
+      "question_id": 36104,
+      "target_answer": "arnold",
+      "token_ids": [
+        564,
+        29876,
+        1025
+      ],
+      "first_piece": "\u2581ar",
+      "first_piece_decoded": "ar"
+    },
+    {
+      "question_id": 36105,
+      "target_answer": "karat",
+      "token_ids": [
+        10856,
+        271
+      ],
+      "first_piece": "\u2581kar",
+      "first_piece_decoded": "kar"
+    },
+    {
+      "question_id": 36113,
+      "target_answer": "12:50",
+      "token_ids": [
+        29871,
+        29896,
+        29906,
+        29901,
+        29945,
+        29900
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36166,
+      "target_answer": "seal of dinwiddie county virginia",
+      "token_ids": [
+        409,
+        284,
+        310,
+        4538,
+        29893,
+        2205,
+        347,
+        15178,
+        10636,
+        5359,
+        423
+      ],
+      "first_piece": "\u2581se",
+      "first_piece_decoded": "se"
+    },
+    {
+      "question_id": 36228,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 36268,
+      "target_answer": "integrative nutrition",
+      "token_ids": [
+        3990,
+        1230,
+        18254,
+        29878,
+        654
+      ],
+      "first_piece": "\u2581integr",
+      "first_piece_decoded": "integr"
+    },
+    {
+      "question_id": 36290,
+      "target_answer": "wii",
+      "token_ids": [
+        281,
+        2236
+      ],
+      "first_piece": "\u2581w",
+      "first_piece_decoded": "w"
+    },
+    {
+      "question_id": 36330,
+      "target_answer": "9",
+      "token_ids": [
+        29871,
+        29929
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36406,
+      "target_answer": "philadelphia",
+      "token_ids": [
+        8578,
+        11165,
+        16271
+      ],
+      "first_piece": "\u2581phil",
+      "first_piece_decoded": "phil"
+    },
+    {
+      "question_id": 36451,
+      "target_answer": "m & i",
+      "token_ids": [
+        286,
+        669,
+        474
+      ],
+      "first_piece": "\u2581m",
+      "first_piece_decoded": "m"
+    },
+    {
+      "question_id": 36538,
+      "target_answer": "samsung",
+      "token_ids": [
+        269,
+        28935
+      ],
+      "first_piece": "\u2581s",
+      "first_piece_decoded": "s"
+    },
+    {
+      "question_id": 36575,
+      "target_answer": "entrada",
+      "token_ids": [
+        9953,
+        1114
+      ],
+      "first_piece": "\u2581entr",
+      "first_piece_decoded": "entr"
+    },
+    {
+      "question_id": 36659,
+      "target_answer": "13",
+      "token_ids": [
+        29871,
+        29896,
+        29941
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36674,
+      "target_answer": "250",
+      "token_ids": [
+        29871,
+        29906,
+        29945,
+        29900
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36685,
+      "target_answer": "macbook",
+      "token_ids": [
+        5825,
+        2909
+      ],
+      "first_piece": "\u2581mac",
+      "first_piece_decoded": "mac"
+    },
+    {
+      "question_id": 36771,
+      "target_answer": "x",
+      "token_ids": [
+        921
+      ],
+      "first_piece": "\u2581x",
+      "first_piece_decoded": "x"
+    },
+    {
+      "question_id": 36778,
+      "target_answer": "clas mild",
+      "token_ids": [
+        22215,
+        286,
+        789
+      ],
+      "first_piece": "\u2581clas",
+      "first_piece_decoded": "clas"
+    },
+    {
+      "question_id": 36823,
+      "target_answer": "94043",
+      "token_ids": [
+        29871,
+        29929,
+        29946,
+        29900,
+        29946,
+        29941
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36851,
+      "target_answer": "skol",
+      "token_ids": [
+        2071,
+        324
+      ],
+      "first_piece": "\u2581sk",
+      "first_piece_decoded": "sk"
+    },
+    {
+      "question_id": 36909,
+      "target_answer": "2014",
+      "token_ids": [
+        29871,
+        29906,
+        29900,
+        29896,
+        29946
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 36998,
+      "target_answer": "workshop",
+      "token_ids": [
+        664,
+        19032
+      ],
+      "first_piece": "\u2581work",
+      "first_piece_decoded": "work"
+    },
+    {
+      "question_id": 37008,
+      "target_answer": "coca cola",
+      "token_ids": [
+        274,
+        6400,
+        784,
+        29874
+      ],
+      "first_piece": "\u2581c",
+      "first_piece_decoded": "c"
+    },
+    {
+      "question_id": 37055,
+      "target_answer": "lightfoots",
+      "token_ids": [
+        3578,
+        1181,
+        1862
+      ],
+      "first_piece": "\u2581light",
+      "first_piece_decoded": "light"
+    },
+    {
+      "question_id": 37236,
+      "target_answer": "exit 324",
+      "token_ids": [
+        6876,
+        29871,
+        29941,
+        29906,
+        29946
+      ],
+      "first_piece": "\u2581exit",
+      "first_piece_decoded": "exit"
+    },
+    {
+      "question_id": 37338,
+      "target_answer": "snd",
+      "token_ids": [
+        269,
+        299
+      ],
+      "first_piece": "\u2581s",
+      "first_piece_decoded": "s"
+    },
+    {
+      "question_id": 37497,
+      "target_answer": "pizza",
+      "token_ids": [
+        282,
+        24990
+      ],
+      "first_piece": "\u2581p",
+      "first_piece_decoded": "p"
+    },
+    {
+      "question_id": 37523,
+      "target_answer": "messenger",
+      "token_ids": [
+        4473,
+        15109
+      ],
+      "first_piece": "\u2581mess",
+      "first_piece_decoded": "mess"
+    },
+    {
+      "question_id": 37528,
+      "target_answer": "12 august 2012",
+      "token_ids": [
+        29871,
+        29896,
+        29906,
+        15251,
+        29871,
+        29906,
+        29900,
+        29896,
+        29906
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37569,
+      "target_answer": "66",
+      "token_ids": [
+        29871,
+        29953,
+        29953
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37600,
+      "target_answer": "play money",
+      "token_ids": [
+        1708,
+        6909
+      ],
+      "first_piece": "\u2581play",
+      "first_piece_decoded": "play"
+    },
+    {
+      "question_id": 37636,
+      "target_answer": "coca cola pepsi rc",
+      "token_ids": [
+        274,
+        6400,
+        784,
+        29874,
+        1236,
+        6134,
+        364,
+        29883
+      ],
+      "first_piece": "\u2581c",
+      "first_piece_decoded": "c"
+    },
+    {
+      "question_id": 37639,
+      "target_answer": "fairbanks",
+      "token_ids": [
+        6534,
+        29890,
+        1331
+      ],
+      "first_piece": "\u2581fair",
+      "first_piece_decoded": "fair"
+    },
+    {
+      "question_id": 37645,
+      "target_answer": "process",
+      "token_ids": [
+        1889
+      ],
+      "first_piece": "\u2581process",
+      "first_piece_decoded": "process"
+    },
+    {
+      "question_id": 37657,
+      "target_answer": "heineken",
+      "token_ids": [
+        540,
+        457,
+        1717
+      ],
+      "first_piece": "\u2581he",
+      "first_piece_decoded": "he"
+    },
+    {
+      "question_id": 37663,
+      "target_answer": "owned",
+      "token_ids": [
+        15205
+      ],
+      "first_piece": "\u2581owned",
+      "first_piece_decoded": "owned"
+    },
+    {
+      "question_id": 37706,
+      "target_answer": "herbert von karajan",
+      "token_ids": [
+        902,
+        2151,
+        1005,
+        10856,
+        1175,
+        273
+      ],
+      "first_piece": "\u2581her",
+      "first_piece_decoded": "her"
+    },
+    {
+      "question_id": 37802,
+      "target_answer": "seiko",
+      "token_ids": [
+        409,
+        10349
+      ],
+      "first_piece": "\u2581se",
+      "first_piece_decoded": "se"
+    },
+    {
+      "question_id": 37816,
+      "target_answer": "1:20",
+      "token_ids": [
+        29871,
+        29896,
+        29901,
+        29906,
+        29900
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37835,
+      "target_answer": "4",
+      "token_ids": [
+        29871,
+        29946
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37854,
+      "target_answer": "eye",
+      "token_ids": [
+        10977
+      ],
+      "first_piece": "\u2581eye",
+      "first_piece_decoded": "eye"
+    },
+    {
+      "question_id": 37921,
+      "target_answer": "1611",
+      "token_ids": [
+        29871,
+        29896,
+        29953,
+        29896,
+        29896
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 37966,
+      "target_answer": "first",
+      "token_ids": [
+        937
+      ],
+      "first_piece": "\u2581first",
+      "first_piece_decoded": "first"
+    },
+    {
+      "question_id": 38048,
+      "target_answer": "88 89",
+      "token_ids": [
+        29871,
+        29947,
+        29947,
+        29871,
+        29947,
+        29929
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38063,
+      "target_answer": "navy",
+      "token_ids": [
+        302,
+        5301
+      ],
+      "first_piece": "\u2581n",
+      "first_piece_decoded": "n"
+    },
+    {
+      "question_id": 38081,
+      "target_answer": "slashdot",
+      "token_ids": [
+        24765,
+        6333
+      ],
+      "first_piece": "\u2581slash",
+      "first_piece_decoded": "slash"
+    },
+    {
+      "question_id": 38142,
+      "target_answer": "dream angels",
+      "token_ids": [
+        12561,
+        2614,
+        1379
+      ],
+      "first_piece": "\u2581dream",
+      "first_piece_decoded": "dream"
+    },
+    {
+      "question_id": 38146,
+      "target_answer": "23",
+      "token_ids": [
+        29871,
+        29906,
+        29941
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38149,
+      "target_answer": "1",
+      "token_ids": [
+        29871,
+        29896
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38186,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 38187,
+      "target_answer": "team dolmix",
+      "token_ids": [
+        3815,
+        8828,
+        28084
+      ],
+      "first_piece": "\u2581team",
+      "first_piece_decoded": "team"
+    },
+    {
+      "question_id": 38191,
+      "target_answer": "21",
+      "token_ids": [
+        29871,
+        29906,
+        29896
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38197,
+      "target_answer": "good bye",
+      "token_ids": [
+        1781,
+        491,
+        29872
+      ],
+      "first_piece": "\u2581good",
+      "first_piece_decoded": "good"
+    },
+    {
+      "question_id": 38208,
+      "target_answer": "xp 52 hh",
+      "token_ids": [
+        921,
+        29886,
+        29871,
+        29945,
+        29906,
+        298,
+        29882
+      ],
+      "first_piece": "\u2581x",
+      "first_piece_decoded": "x"
+    },
+    {
+      "question_id": 38237,
+      "target_answer": "big mac",
+      "token_ids": [
+        4802,
+        5825
+      ],
+      "first_piece": "\u2581big",
+      "first_piece_decoded": "big"
+    },
+    {
+      "question_id": 38286,
+      "target_answer": "new yorker festival",
+      "token_ids": [
+        716,
+        343,
+        548,
+        261,
+        16005
+      ],
+      "first_piece": "\u2581new",
+      "first_piece_decoded": "new"
+    },
+    {
+      "question_id": 38310,
+      "target_answer": "national severe storms laboratory",
+      "token_ids": [
+        4797,
+        22261,
+        14280,
+        29879,
+        10212,
+        7606
+      ],
+      "first_piece": "\u2581national",
+      "first_piece_decoded": "national"
+    },
+    {
+      "question_id": 38348,
+      "target_answer": "android",
+      "token_ids": [
+        1442
+      ],
+      "first_piece": "\u2581android",
+      "first_piece_decoded": "android"
+    },
+    {
+      "question_id": 38426,
+      "target_answer": "arto",
+      "token_ids": [
+        564,
+        517
+      ],
+      "first_piece": "\u2581ar",
+      "first_piece_decoded": "ar"
+    },
+    {
+      "question_id": 38541,
+      "target_answer": "king size",
+      "token_ids": [
+        6989,
+        2159
+      ],
+      "first_piece": "\u2581king",
+      "first_piece_decoded": "king"
+    },
+    {
+      "question_id": 38555,
+      "target_answer": "bonus",
+      "token_ids": [
+        28920
+      ],
+      "first_piece": "\u2581bonus",
+      "first_piece_decoded": "bonus"
+    },
+    {
+      "question_id": 38569,
+      "target_answer": "lg",
+      "token_ids": [
+        301,
+        29887
+      ],
+      "first_piece": "\u2581l",
+      "first_piece_decoded": "l"
+    },
+    {
+      "question_id": 38591,
+      "target_answer": "5r96672",
+      "token_ids": [
+        29871,
+        29945,
+        29878,
+        29929,
+        29953,
+        29953,
+        29955,
+        29906
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38639,
+      "target_answer": "apple",
+      "token_ids": [
+        26163
+      ],
+      "first_piece": "\u2581apple",
+      "first_piece_decoded": "apple"
+    },
+    {
+      "question_id": 38762,
+      "target_answer": "vodka",
+      "token_ids": [
+        325,
+        397,
+        1335
+      ],
+      "first_piece": "\u2581v",
+      "first_piece_decoded": "v"
+    },
+    {
+      "question_id": 38789,
+      "target_answer": "20%",
+      "token_ids": [
+        29871,
+        29906,
+        29900,
+        29995
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 38799,
+      "target_answer": "iphone",
+      "token_ids": [
+        21814
+      ],
+      "first_piece": "\u2581iphone",
+      "first_piece_decoded": "iphone"
+    },
+    {
+      "question_id": 38878,
+      "target_answer": "dog box",
+      "token_ids": [
+        11203,
+        3800
+      ],
+      "first_piece": "\u2581dog",
+      "first_piece_decoded": "dog"
+    },
+    {
+      "question_id": 38883,
+      "target_answer": "riesling trocken",
+      "token_ids": [
+        28201,
+        1847,
+        3147,
+        8916
+      ],
+      "first_piece": "\u2581ries",
+      "first_piece_decoded": "ries"
+    },
+    {
+      "question_id": 38915,
+      "target_answer": "general litter",
+      "token_ids": [
+        2498,
+        301,
+        5171
+      ],
+      "first_piece": "\u2581general",
+      "first_piece_decoded": "general"
+    },
+    {
+      "question_id": 38937,
+      "target_answer": "quadrille",
+      "token_ids": [
+        15448,
+        1924
+      ],
+      "first_piece": "\u2581quadr",
+      "first_piece_decoded": "quadr"
+    },
+    {
+      "question_id": 38985,
+      "target_answer": "bolton",
+      "token_ids": [
+        15772,
+        880
+      ],
+      "first_piece": "\u2581bol",
+      "first_piece_decoded": "bol"
+    },
+    {
+      "question_id": 39026,
+      "target_answer": "moma",
+      "token_ids": [
+        286,
+        4125
+      ],
+      "first_piece": "\u2581m",
+      "first_piece_decoded": "m"
+    },
+    {
+      "question_id": 39136,
+      "target_answer": "stop",
+      "token_ids": [
+        5040
+      ],
+      "first_piece": "\u2581stop",
+      "first_piece_decoded": "stop"
+    },
+    {
+      "question_id": 39157,
+      "target_answer": "resurrect",
+      "token_ids": [
+        620,
+        332,
+        1621
+      ],
+      "first_piece": "\u2581res",
+      "first_piece_decoded": "res"
+    },
+    {
+      "question_id": 39163,
+      "target_answer": "2006",
+      "token_ids": [
+        29871,
+        29906,
+        29900,
+        29900,
+        29953
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 39233,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 39334,
+      "target_answer": "yes",
+      "token_ids": [
+        4874
+      ],
+      "first_piece": "\u2581yes",
+      "first_piece_decoded": "yes"
+    },
+    {
+      "question_id": 39365,
+      "target_answer": "8.0",
+      "token_ids": [
+        29871,
+        29947,
+        29889,
+        29900
+      ],
+      "first_piece": "\u2581",
+      "first_piece_decoded": ""
+    },
+    {
+      "question_id": 39410,
+      "target_answer": "minced",
+      "token_ids": [
+        1375,
+        1133
+      ],
+      "first_piece": "\u2581min",
+      "first_piece_decoded": "min"
+    },
+    {
+      "question_id": 39487,
+      "target_answer": "sandiliano",
+      "token_ids": [
+        11982,
+        309,
+        3328
+      ],
+      "first_piece": "\u2581sand",
+      "first_piece_decoded": "sand"
+    },
+    {
+      "question_id": 39501,
+      "target_answer": "exorcism",
+      "token_ids": [
+        429,
+        272,
+        29883,
+        1608
+      ],
+      "first_piece": "\u2581ex",
+      "first_piece_decoded": "ex"
+    },
+    {
+      "question_id": 39579,
+      "target_answer": "double love",
+      "token_ids": [
+        3765,
+        5360
+      ],
+      "first_piece": "\u2581double",
+      "first_piece_decoded": "double"
+    },
+    {
+      "question_id": 39598,
+      "target_answer": "unanswerable",
+      "token_ids": [
+        443,
+        12011,
+        519
+      ],
+      "first_piece": "\u2581un",
+      "first_piece_decoded": "un"
+    }
+  ],
+  "tokenizer_sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+  "upstream_rule": "llava/eval/llava_tokenizer.py: tokenizer.encode(gt_label, add_special_tokens=False)[0]",
+  "upstream_rule_sha256": "1eb2648b29f3d3c7bd000172b516cef79e2b15a08015755b096679f9cc20cf3f"
+}

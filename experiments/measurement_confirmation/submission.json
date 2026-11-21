@@ -1,0 +1,46 @@
+{
+  "long_attempt": {
+    "job": "538448.hpc3-head1.unitn.it",
+    "state": "Q",
+    "queue": "commonGPUQ",
+    "comment": "Not Running: Insufficient amount of resource: queuelist ",
+    "resources": {
+      "mem": "64gb",
+      "ncpus": 4,
+      "ngpus": 1,
+      "nodect": 1,
+      "place": "excl",
+      "select": "1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100",
+      "walltime": "20:00:00"
+    }
+  },
+  "long_last_queued_check": {
+    "job": "538448.hpc3-head1.unitn.it",
+    "state": "Q",
+    "ctime": "Mon Nov 16 23:41:53 2026",
+    "comment": "Not Running: Insufficient amount of resource: queuelist ",
+    "queue": "commonGPUQ"
+  },
+  "long_cancelled_before_start": true,
+  "long_cancellation_time": "2026-11-16 23:43:33 Europe/Rome",
+  "selected_sample": 200,
+  "main_job": {
+    "job": "538449.hpc3-head1.unitn.it",
+    "state": "R",
+    "queue": "shortGPUQ",
+    "ctime": "Mon Nov 16 23:43:52 2026",
+    "start": "Mon Nov 16 23:43:52 2026",
+    "host": "hpc3-g05-n01/0*4",
+    "comment": "Job run at Mon Nov 16 at 23:43 on (hpc3-g05-n01:ncpus=4:mem=67108864kb:ngpus=1)",
+    "resources": {
+      "mem": "64gb",
+      "ncpus": 4,
+      "ngpus": 1,
+      "nodect": 1,
+      "place": "excl",
+      "select": "1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100",
+      "walltime": "07:55:00"
+    }
+  },
+  "decision": "500-image job remained queued beyond 60 seconds; cancelled before submitting fixed nested 200-image sample; no new-image outcomes consulted."
+}

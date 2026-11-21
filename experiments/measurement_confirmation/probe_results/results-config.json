@@ -1,0 +1,51 @@
+{
+  "mode": "probe",
+  "dtype": "fp16",
+  "backend": "flash_attention_2",
+  "models": {
+    "liuhaotian/llava-v1.5-7b": {
+      "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+      "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+    },
+    "openai/clip-vit-large-patch14-336": {
+      "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+      "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+    }
+  },
+  "manifest_sha256": "f50fa6ea3675d0ba8a603c4221d5cf913054f1333ef926bd5e75283c8c62a87d",
+  "pbs_job": "538444.hpc3-head1.unitn.it",
+  "host": "hpc3-g05-n01.unitn.it",
+  "gpu": "NVIDIA H100 NVL",
+  "cuda": "12.1",
+  "versions": {
+    "torch": "2.1.2",
+    "transformers": "4.37.2",
+    "flash-attn": "2.5.9.post1"
+  },
+  "load_seconds": 2.752487648278475,
+  "ocr": true,
+  "quantization": false,
+  "layers": [
+    0,
+    24
+  ],
+  "variants": true,
+  "variant_scope": "Empty, full and six complete quartets; original metrics/generation on every subset",
+  "question_ids": [
+    34661,
+    34803,
+    35526,
+    34836,
+    35528
+  ],
+  "max_new_tokens": 128,
+  "primary": "Official first target token",
+  "appendix12_exact_replication": false,
+  "free_running_metric": "Reference-token probability along generated prefix, averaged only over covered reference positions; coverage reported. Not claimed as exact Appendix 12 replication.",
+  "teacher_forcing": "Prompt + reference[:-1], causal intervention at boundary; no unpruned answer-prefix cache; EOS excluded from likelihood",
+  "tolerances": {
+    "max_abs_logit": 0.0625,
+    "max_abs_target_probability": 0.002
+  },
+  "numerical_policy": "FP16 cache-vs-parallel probability differences are recorded as sensitivity diagnostics, not required <=0.002; logit bound retained. FP32 cache-vs-parallel requires both strict bounds. Primary uses prompt-prefill logits, not parallel teacher first position."
+}

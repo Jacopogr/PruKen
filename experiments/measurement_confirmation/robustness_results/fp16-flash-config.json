@@ -1,0 +1,79 @@
+{
+  "mode": "calibration",
+  "dtype": "fp16",
+  "backend": "flash_attention_2",
+  "models": {
+    "liuhaotian/llava-v1.5-7b": {
+      "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+      "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/llava-v1.5-7b/4481d270cc22fd5c4d1bb5df129622006ccd9234"
+    },
+    "openai/clip-vit-large-patch14-336": {
+      "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+      "path": "/home/jacopo.grassi/advCV/PruKen/artifacts/models/clip-vit-large-patch14-336/ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+    }
+  },
+  "manifest_sha256": "dfbd727e534e9ff1210d0e7ab6fac67f9a885f99b1a4c9618ee9aa459d148730",
+  "pbs_job": "539989.hpc3-head1.unitn.it",
+  "host": "hpc3-g05-n01.unitn.it",
+  "gpu": "NVIDIA H100 NVL",
+  "cuda": "12.1",
+  "versions": {
+    "torch": "2.1.2",
+    "transformers": "4.37.2",
+    "flash-attn": "2.5.9.post1"
+  },
+  "load_seconds": 3.367612182162702,
+  "ocr": true,
+  "quantization": false,
+  "layers": [
+    0,
+    24
+  ],
+  "variants": true,
+  "variant_scope": "Empty, full and six complete quartets; numerical check only",
+  "question_ids": [
+    37951,
+    37939,
+    38367,
+    37953,
+    34918,
+    35158,
+    35715,
+    35508,
+    37607,
+    34781,
+    35044,
+    35890,
+    38902,
+    39322,
+    39283,
+    38506,
+    34890,
+    36805,
+    37009,
+    39400,
+    38308,
+    35949,
+    35081,
+    38401,
+    34821,
+    35809,
+    37906,
+    37158,
+    36712,
+    35858,
+    37716,
+    38095,
+    39279
+  ],
+  "max_new_tokens": 128,
+  "primary": "Official first target token",
+  "appendix12_exact_replication": false,
+  "free_running_metric": "Reference-token probability along generated prefix, averaged only over covered reference positions; coverage reported. Not claimed as exact Appendix 12 replication.",
+  "teacher_forcing": "Prompt + reference[:-1], causal intervention at boundary; no unpruned answer-prefix cache; EOS excluded from likelihood",
+  "tolerances": {
+    "max_abs_logit": 0.0625,
+    "max_abs_target_probability": 0.002
+  },
+  "numerical_policy": "FP16 cache-vs-parallel probability differences are recorded as sensitivity diagnostics, not required <=0.002; logit bound retained. FP32 cache-vs-parallel requires both strict bounds. Primary uses prompt-prefill logits, not parallel teacher first position."
+}

@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-11-16",
+  "scope": "Consolidation only, no new inference or hypothesis tests",
+  "runs": [
+    {
+      "run": "interactions-explore-530759.hpc3-head1.unitn.it",
+      "conditions": 50000,
+      "records": 16000,
+      "full_checks": 1000,
+      "walltime_seconds": 872
+    },
+    {
+      "run": "groups-noocr-explore-530826.hpc3-head1.unitn.it",
+      "conditions": 122000,
+      "records": 8000,
+      "full_checks": 1000,
+      "walltime_seconds": 1888
+    },
+    {
+      "run": "representation-groups-explore-530920.hpc3-head1.unitn.it",
+      "conditions": 114830,
+      "records": 8000,
+      "full_checks": 1000,
+      "walltime_seconds": 1837
+    },
+    {
+      "run": "representation-groups-ocr-explore-531007.hpc3-head1.unitn.it",
+      "conditions": 114830,
+      "records": 8000,
+      "full_checks": 1000,
+      "walltime_seconds": 1816
+    },
+    {
+      "run": "semantic-groups-explore-533941.hpc3-head1.unitn.it",
+      "conditions": 181200,
+      "records": 12890,
+      "full_checks": 1000,
+      "walltime_seconds": 2654
+    }
+  ],
+  "totals": {
+    "conditions": 582860,
+    "records": 52890,
+    "full_checks": 5000,
+    "walltime_seconds": 9067
+  },
+  "answer_baselines": {
+    "generated_answers": 1080,
+    "walltime_seconds": 592
+  },
+  "all_listed_main_walltime_seconds": 9659,
+  "statistical_population": "Repeated exploratory studies on 200 questions / 199 images; word-eligible subset 89 questions/images; not independent replication across runs",
+  "sources_sha256": {
+    "artifacts/interactions-explore-530759.hpc3-head1.unitn.it/results/complete.json": "412798cc68c6654fb9fb1e9a287209435074b46f3b63b9c18d6dfbb7f55098b9",
+    "artifacts/interactions-explore-530759.hpc3-head1.unitn.it/results/audit.json": "3bb203c6fa45ea4f94695d8c3f71900fd4c0eef8feedb921c7e18b1561633174",
+    "artifacts/interactions-explore-530759.hpc3-head1.unitn.it/results/validations.json": "bf57d7f8235d9f5e12dcb099bb1bb390bd7bfde311aca99edfdb7947fd118849",
+    "artifacts/groups-noocr-explore-530826.hpc3-head1.unitn.it/results/complete.json": "bf3d0dbf468cd6fba925cb9ea939e56c1164edbadb4efc3314a1cf31218cfa41",
+    "artifacts/groups-noocr-explore-530826.hpc3-head1.unitn.it/results/audit.json": "ffbb79bba62900148df77f6c5e135a47ab504bcd5897b002bc2f97376d547afa",
+    "artifacts/groups-noocr-explore-530826.hpc3-head1.unitn.it/results/validations.json": "bf57d7f8235d9f5e12dcb099bb1bb390bd7bfde311aca99edfdb7947fd118849",
+    "artifacts/representation-groups-explore-530920.hpc3-head1.unitn.it/results/complete.json": "15b03744e6c567ea2bfdac5525e495062613d8709406c2d22dc4ea2b4d808d44",
+    "artifacts/representation-groups-explore-530920.hpc3-head1.unitn.it/results/audit.json": "2815dcb84ec1dbc2248bacf6e148038dbd5fad6a90f90c38e31d126ea574590d",
+    "artifacts/representation-groups-explore-530920.hpc3-head1.unitn.it/results/validations.json": "bf57d7f8235d9f5e12dcb099bb1bb390bd7bfde311aca99edfdb7947fd118849",
+    "artifacts/representation-groups-ocr-explore-531007.hpc3-head1.unitn.it/results/complete.json": "15b03744e6c567ea2bfdac5525e495062613d8709406c2d22dc4ea2b4d808d44",
+    "artifacts/representation-groups-ocr-explore-531007.hpc3-head1.unitn.it/results/audit.json": "f88524c1adfb3d23b9f09fcfcd4f893ff72d7d7248d3a2005be69b2916b6fd4a",
+    "artifacts/representation-groups-ocr-explore-531007.hpc3-head1.unitn.it/results/validations.json": "bf57d7f8235d9f5e12dcb099bb1bb390bd7bfde311aca99edfdb7947fd118849",
+    "artifacts/semantic-groups-explore-533941.hpc3-head1.unitn.it/results/complete.json": "77c21c6b1957e0ce7e27cdeb54a479204cb8554770ecd38a3d6c71358db36533",
+    "artifacts/semantic-groups-explore-533941.hpc3-head1.unitn.it/results/audit.json": "00d976426168924cc82be74d601bba7c7bd1606ae12789391e8a212955207f55",
+    "artifacts/semantic-groups-explore-533941.hpc3-head1.unitn.it/results/validations.json": "849140c9a6279c1b19d420865a812293e80b8bca4ab88634b9f6e97d9d60921e",
+    "experiments/textvqa20/RESULTS.md": "1568d133d47e92c424e9bf5d762e5e0e11655984cdf744b9128ea17c9320d8a0",
+    "experiments/textvqa200/RESULTS.md": "71b8c375e7905c65c0d32bfaa3ba510a90a76b6ecc0ae509557bf79a16f30579",
+    "experiments/token_interactions/RESULTS.md": "c195a17867cf3c8b663c023ea6a58aebb575bcfdfd81af53e6ac7b243fe1bd06",
+    "experiments/group_interactions/RESULTS.md": "deeecd9090c8b84aa78c8ee39c6254fe0730c79de3afae2d8032cdf784c17366",
+    "experiments/group_interactions/analysis/README.md": "f96b82ace7f3e4a09a0efe52f4c82d1f82130ba08f827d7619c5372440334483",
+    "experiments/representation_groups/RESULTS.md": "a8f955afe8f759d8d1b5f277ba4761ace49a01ab6d4c5291f9a83c3e905f0aba",
+    "experiments/representation_groups_ocr/RESULTS.md": "e264b7e9a8d9ec05b66d25f0ef32e8f4606b62174800614f0c301e00dac25f7f",
+    "experiments/semantic_groups/RESULTS.md": "fed328340e47107c974994ee98e6f518df6d56381e4a037c9b09426b7e21a268",
+    "experiments/semantic_groups/tokenization_audit.json": "78cd50a163f779025e24b358695883e2efc29c1a7b85a0883a493c8eb4e0fe11",
+    "experiments/semantic_groups/analysis.json": "65650c44079d63b5bb1c5423b689ed430dde12f86cee52726769cbd112b5a23c"
+  },
+  "report_sha256": "ac9f0c0e92673ff5c9801db4fc80a2e77b7d2917d18627c859ff65fecea69985",
+  "external_source": {
+    "url": "https://arxiv.org/html/2512.07580v2#S12",
+    "accessed": "2026-11-16",
+    "note": "Appendix 12 already includes marginal and sequence-level comparisons; not experimentally reproduced here."
+  }
+}

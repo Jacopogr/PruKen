@@ -1,0 +1,7 @@
+{
+  "raw_conditions_sha256": "f407d91bf89ab59eebe2de1df922d4a7f8cb81a2a240f6e57fadf3456d2939c3",
+  "script_sha256": "4fdd07fe4f7f1ece228f690818a193109fb3467104bc8d7afb3a0877555f785a",
+  "mean_sum_ranks_identical": true,
+  "repeated_original_selections_verified": 3000,
+  "analysis_status": "exploratory"
+}

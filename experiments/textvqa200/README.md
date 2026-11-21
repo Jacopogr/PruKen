@@ -4,8 +4,9 @@ This pilot extends the verified [20-question baseline](../textvqa20/README.md)
 without modifying its scripts or archived evidence. Its purpose is to estimate
 accuracy changes on a larger sample and separate the two pruning stages.
 
-The first pilot completed successfully on 2026-11-15.
-See [RESULTS.md](RESULTS.md) for verified measurements and allocation details.
+The first pilot completed successfully on 2026-11-15; see
+[RESULTS.md](RESULTS.md) for the verified measurements and
+[STATUS.md](STATUS.md) for job/allocation history.
 
 ## Fixed protocol
 
@@ -74,7 +75,25 @@ and runs a tiny FP16 FlashAttention smoke test. Reports are saved in
 `gpu-assignment.json` and `gpu.env`. An idle GPU by itself is never accepted as
 proof of assignment. The model uses logical `cuda:0` inside the selected visibility.
 
-Run the allocation guard's CPU tests:
+On 2026-11-14 a shared-node single-GPU diagnostic on `hpc3-g05-n02` started
+promptly but exposed a GPU already running a process in another PBS job's cgroup.
+PBS advertised two GPUs; PCI enumeration, the driver and CUDA each saw only one.
+No CUDA visibility variable was supplied. This is evidence of an inconsistent
+scheduler/hardware view, not merely a CUDA index selection problem. The exact
+administrator-side cause is unconfirmed; hook configuration and system kernel
+logs are not readable by this user. Exclusive placement is the current workaround.
+See [GPU_DIAGNOSIS.md](GPU_DIAGNOSIS.md) for evidence and limits.
+
+To repeat read-only inspection under a short single-GPU allocation:
+
+```bash
+qsub experiments/textvqa200/gpu_diagnose.pbs
+```
+
+The deep diagnostic does not launch GPU kernels; CUDA only enumerates devices.
+It writes `artifacts/gpu-probes/<JOBID>-deep.log`. `gpu_probe.pbs` provides a
+smaller visibility report. Neither diagnostic starts the model. Only the pilot,
+after its exclusive-ownership guard, runs CUDA kernels. CPU guard tests:
 
 ```bash
 python3 experiments/textvqa200/test_gpu_guard.py

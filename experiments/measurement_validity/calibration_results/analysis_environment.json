@@ -1,0 +1,9 @@
+{
+  "python": "3.11.3",
+  "numpy": "1.26.4",
+  "matplotlib": "3.10.3",
+  "cpu_only": true,
+  "threads": 1,
+  "numeric_reexecution": "passed",
+  "source_sha256": "179772774d350a9cd25a3bc2946956deac832168ea97c0908ea9d6899f81bb87"
+}

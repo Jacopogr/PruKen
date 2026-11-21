@@ -1,0 +1,9 @@
+{
+  "probe_job": "535843.hpc3-head1.unitn.it",
+  "conditions": 458,
+  "measured_teacher_generation_seconds": 77.46745787002146,
+  "generation_max_tokens": 9,
+  "truncated": 0,
+  "source_conditions_sha256": "6f375a8565ccb8cd18f601832246ad071ea38af8de69001b27134292e3756953",
+  "caveat": "Technical calibration, no semantic hypothesis finding inferred. FP32 controls cast already-loaded weights to float; this does not recover precision previously lost when loading/casting weights."
+}

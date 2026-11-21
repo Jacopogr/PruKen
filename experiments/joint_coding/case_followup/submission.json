@@ -1,0 +1,11 @@
+{
+  "job": "543173.hpc3-head1.unitn.it",
+  "last_observed_state": "Q",
+  "requested_wall_seconds": 3600,
+  "outcome_selected": true,
+  "profiles": [
+    "fp16-eager",
+    "fp32-eager"
+  ],
+  "no_new_image_confirmation": true
+}

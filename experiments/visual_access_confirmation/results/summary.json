@@ -5,6 +5,37 @@
   "bootstrap_draws": 20000,
   "seed": 2026112102,
   "individual_CI": 0.975,
+  "textvqa400_post_hoc": {
+    "shared_images": 7,
+    "shared_baseline_questions": [
+      35309,
+      37789,
+      38431,
+      38876
+    ],
+    "excluded_replica_questions": [
+      35286,
+      37186,
+      38876,
+      35309,
+      38431,
+      37789,
+      35598
+    ],
+    "remaining": 93,
+    "fp32": {
+      "score": {
+        "mean": 0.009677419354838712,
+        "lo": -0.07634408602150539,
+        "hi": 0.09354838709677418
+      },
+      "mass": {
+        "mean": 0.08298071898912272,
+        "lo": 0.04166182052422258,
+        "hi": 0.12761154463466812
+      }
+    }
+  },
   "confirmed": false,
   "profiles": {
     "fp32": {

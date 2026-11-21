@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "outcome_selected": true,
+  "images": 4,
+  "groups": 24,
+  "conditions_per_profile": 351,
+  "variant_passes_per_profile": 1414,
+  "work_seconds": {
+    "fp16-eager": 108.38797104664403,
+    "fp32-eager": 345.5895093953649
+  },
+  "total_work_seconds": 453.977480442009,
+  "with_headroom_seconds": 1280.9662206630135,
+  "requested_wall_seconds": 3600,
+  "measured_rates": {
+    "fp16-eager": {
+      "base_seconds_per_condition": 0.17247698038938158,
+      "seconds_per_variant": 0.03383914492925819,
+      "conditions": 704,
+      "variant_passes": 6522
+    },
+    "fp32-eager": {
+      "base_seconds_per_condition": 0.39649742616695055,
+      "seconds_per_variant": 0.14598225799912679,
+      "conditions": 704,
+      "variant_passes": 6522
+    }
+  },
+  "manifest_sha256": "d5b43fbd13c12c91e7dc9ce70641c4d139e6b6365997b85fd658759f79241d6a"
+}

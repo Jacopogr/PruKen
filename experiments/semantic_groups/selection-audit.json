@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "questions": 200,
+  "candidate_groups": 2578,
+  "word_eligible_questions": 89,
+  "note": "Controls/targets/prompts unchanged; word selection independently recomputed from official boxes; question top ranks/pool/counts verified. Greedy cosine selection has synthetic CPU tests; no independent model feature recomputation in this audit."
+}

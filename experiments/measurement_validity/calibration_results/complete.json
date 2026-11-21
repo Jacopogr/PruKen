@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "conditions": 17770,
+  "examples": 41,
+  "layers": [
+    0,
+    8,
+    16,
+    24,
+    28
+  ],
+  "mode": "calibration"
+}
