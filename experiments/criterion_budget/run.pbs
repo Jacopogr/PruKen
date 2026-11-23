@@ -1,0 +1,41 @@
+#!/bin/bash
+#PBS -N pruken-budget
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=01:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+study=experiments/criterion_budget
+base=artifacts/criterion-budget
+stage="${STAGE:-pilot}"
+run="$base/$PBS_JOBID"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+if [[ "$stage" = pilot ]]; then
+  manifest="$study/pilot.json"
+else
+  manifest="$base/main-manifest.json"
+  if [[ ! -e "$manifest" ]]; then
+    .venv/bin/python experiments/semantic_groups/build_manifest.py --confirmation --mode explore --input "$study/input.json" --output "$run/manifest.json"
+    ln "$run/manifest.json" "$manifest"
+  fi
+  .venv/bin/python - "$manifest" "$study/input.json" <<'PYTHON'
+import hashlib, json, sys
+from pathlib import Path
+manifest, source = map(Path, sys.argv[1:])
+m = json.loads(manifest.read_text())
+assert m['semantic_selection']['input_manifest_sha256'] == hashlib.sha256(source.read_bytes()).hexdigest()
+assert all(len(e['groups']) == 6 for e in m['examples'])
+PYTHON
+fi
+.venv/bin/python -m pip freeze > "$run/environment.txt"
+sha256sum "$manifest" "$study"/{PROTOCOL.md,design.py,run.py,run.pbs} > "$run/source.sha256"
+.venv/bin/python "$study/run.py" "$manifest" "$base/$stage" --start "${START:-0}" --stop "${STOP:-9999}"

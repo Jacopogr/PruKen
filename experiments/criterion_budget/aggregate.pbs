@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N pruken-budstats
+#PBS -q shortCPUQ
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=00:20:00
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+study=experiments/criterion_budget
+base=artifacts/criterion-budget
+mkdir -p "$base/$PBS_JOBID"
+exec > "$base/$PBS_JOBID/job.log" 2>&1
+export MPLCONFIGDIR="$base/$PBS_JOBID/matplotlib"
+.venv/bin/python "$study/analyze.py" "$base/main-manifest.json" "$base/main" "$study/results"
+artifacts/analysis-env/bin/python "$study/report.py" "$study/results"
+tar -czf "$base/$PBS_JOBID/run-data.tar.gz" -C "$base" main-manifest.json main pilot
+mv "$base/$PBS_JOBID/run-data.tar.gz" "$study/results/"

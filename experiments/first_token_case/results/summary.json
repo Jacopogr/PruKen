@@ -1,0 +1,49 @@
+{
+  "job": "568363.hpc3-head1.unitn.it",
+  "images": 384,
+  "checks": 8,
+  "single_initial_id": 87,
+  "conditions": 996,
+  "truncated": 0,
+  "scores_pct": {
+    "A": 60.130208333333336,
+    "B": 61.24999999999999,
+    "C": 65.390625
+  },
+  "contrasts": {
+    "BA": {
+      "mean_pp": 1.119791666666667,
+      "ci95_pp": [
+        -1.432942708333333,
+        3.7760416666666665
+      ],
+      "improved": 18,
+      "tied": 352,
+      "worse": 14,
+      "changed_sets": 297
+    },
+    "CB": {
+      "mean_pp": 4.140625,
+      "ci95_pp": [
+        2.135416666666667,
+        6.302083333333335
+      ],
+      "improved": 21,
+      "tied": 361,
+      "worse": 2,
+      "changed_sets": 315
+    },
+    "CA": {
+      "mean_pp": 5.260416666666668,
+      "ci95_pp": [
+        2.630208333333334,
+        8.020833333333334
+      ],
+      "improved": 30,
+      "tied": 346,
+      "worse": 8,
+      "changed_sets": 384
+    }
+  },
+  "primary_confirmed": false
+}

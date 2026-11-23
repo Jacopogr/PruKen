@@ -1,0 +1,114 @@
+{
+  "n": 336,
+  "scope": "post hoc, K0, six quartets; pointwise paired 95% percentile bootstrap",
+  "mean_pct": {
+    "first": 40.11904761904761,
+    "teacher_first": 40.11904761904761,
+    "sequence": 41.63690476190475,
+    "sequence_eos": 41.9345238095238,
+    "sequence_case": 45.50595238095238,
+    "sequence_case_eos": 45.714285714285715,
+    "first_case": 45.29761904761904
+  },
+  "contrasts": {
+    "sequence minus first": {
+      "pp": 1.5178571428571426,
+      "ci95_pp": [
+        -0.20833333333333323,
+        3.3928571428571432
+      ],
+      "improved": 10,
+      "worse": 3
+    },
+    "sequence minus teacher_first": {
+      "pp": 1.5178571428571426,
+      "ci95_pp": [
+        -0.20833333333333323,
+        3.3928571428571432
+      ],
+      "improved": 10,
+      "worse": 3
+    },
+    "teacher_first minus first": {
+      "pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0
+    },
+    "sequence_eos minus sequence": {
+      "pp": 0.2976190476190476,
+      "ci95_pp": [
+        0.0,
+        0.8928571428571428
+      ],
+      "improved": 1,
+      "worse": 0
+    },
+    "sequence_case_eos minus sequence_eos": {
+      "pp": 3.779761904761905,
+      "ci95_pp": [
+        1.3690476190476188,
+        6.369047619047619
+      ],
+      "improved": 17,
+      "worse": 5
+    },
+    "sequence_case minus sequence": {
+      "pp": 3.869047619047619,
+      "ci95_pp": [
+        1.3690476190476188,
+        6.547619047619048
+      ],
+      "improved": 18,
+      "worse": 6
+    },
+    "sequence_case_eos minus sequence_case": {
+      "pp": 0.20833333333333334,
+      "ci95_pp": [
+        0.0,
+        0.6249999999999999
+      ],
+      "improved": 1,
+      "worse": 0
+    },
+    "sequence_case_eos minus first": {
+      "pp": 5.595238095238094,
+      "ci95_pp": [
+        2.946428571428571,
+        8.392857142857144
+      ],
+      "improved": 23,
+      "worse": 3
+    },
+    "first_case minus teacher_first": {
+      "pp": 5.178571428571428,
+      "ci95_pp": [
+        2.5297619047619047,
+        8.035714285714286
+      ],
+      "improved": 23,
+      "worse": 5
+    },
+    "sequence_case_eos minus first_case": {
+      "pp": 0.41666666666666646,
+      "ci95_pp": [
+        -1.4285714285714286,
+        2.261904761904762
+      ],
+      "improved": 7,
+      "worse": 5
+    }
+  },
+  "eos_case_interaction": {
+    "pp": -0.08928571428571429,
+    "ci95_pp": [
+      -0.8928571428571428,
+      0.6249999999999999
+    ],
+    "improved": 1,
+    "worse": 1
+  }
+}

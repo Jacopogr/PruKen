@@ -1,0 +1,1061 @@
+{
+  "stage": "checks",
+  "examples": [
+    {
+      "source_index": 670,
+      "image_id": "a31228a5fc665e08",
+      "question_id": 35272,
+      "prompt": "What time is displayed on the clock in the bottom row, second from the right?\nReference OCR token: RIO, MR, ma, DEOEEES\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/a31228a5fc665e08.jpg",
+      "image_sha256": "6118c9b5537a0dda6a60eef84e3240b303931cc9ad0cd44d006c44efe75fb46e",
+      "target_answer": "10:50",
+      "reference_token_ids": [
+        29871,
+        29896,
+        29900,
+        29901,
+        29945,
+        29900
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "3",
+        "1:00",
+        "january, 2014",
+        "9:55",
+        "3;00",
+        "3:00",
+        "10:50",
+        "answering does not require reading text in the image",
+        "3:01",
+        "3:00 pm"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "10:50",
+          "aliases": [
+            "10:50"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29900,
+            29901,
+            29945,
+            29900,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "1:00",
+          "aliases": [
+            "1:00"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29901,
+            29900,
+            29900,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "3",
+          "aliases": [
+            "3"
+          ],
+          "token_ids": [
+            29871,
+            29941,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "3 00",
+          "aliases": [
+            "3 00"
+          ],
+          "token_ids": [
+            29871,
+            29941,
+            29871,
+            29900,
+            29900,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "3:00",
+          "aliases": [
+            "3:00"
+          ],
+          "token_ids": [
+            29871,
+            29941,
+            29901,
+            29900,
+            29900,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "3:00 pm",
+          "aliases": [
+            "3:00 pm"
+          ],
+          "token_ids": [
+            29871,
+            29941,
+            29901,
+            29900,
+            29900,
+            26354,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "3:01",
+          "aliases": [
+            "3:01"
+          ],
+          "token_ids": [
+            29871,
+            29941,
+            29901,
+            29900,
+            29896,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "3;00",
+          "aliases": [
+            "3;00"
+          ],
+          "token_ids": [
+            29871,
+            29941,
+            29936,
+            29900,
+            29900,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "9:55",
+          "aliases": [
+            "9:55"
+          ],
+          "token_ids": [
+            29871,
+            29929,
+            29901,
+            29945,
+            29945,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Answering does not require reading text in image",
+          "aliases": [
+            "Answering does not require reading text in image"
+          ],
+          "token_ids": [
+            673,
+            292,
+            947,
+            451,
+            1996,
+            5183,
+            1426,
+            297,
+            1967,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "January 2014",
+          "aliases": [
+            "January 2014"
+          ],
+          "token_ids": [
+            5490,
+            29871,
+            29906,
+            29900,
+            29896,
+            29946,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "answering does not require reading text in image",
+          "aliases": [
+            "answering does not require reading text in image"
+          ],
+          "token_ids": [
+            22862,
+            947,
+            451,
+            1996,
+            5183,
+            1426,
+            297,
+            1967,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "answering does not require reading text in the image",
+          "aliases": [
+            "answering does not require reading text in the image"
+          ],
+          "token_ids": [
+            22862,
+            947,
+            451,
+            1996,
+            5183,
+            1426,
+            297,
+            278,
+            1967,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "january 2014",
+          "aliases": [
+            "january 2014"
+          ],
+          "token_ids": [
+            10111,
+            653,
+            29871,
+            29906,
+            29900,
+            29896,
+            29946,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "january, 2014",
+          "aliases": [
+            "january, 2014"
+          ],
+          "token_ids": [
+            10111,
+            653,
+            29892,
+            29871,
+            29906,
+            29900,
+            29896,
+            29946,
+            2
+          ],
+          "textvqa_weight": 0.3
+        }
+      ]
+    },
+    {
+      "source_index": 4135,
+      "image_id": "b513db9e5610a9cc",
+      "question_id": 38737,
+      "prompt": "What year was this bottle made?\nReference OCR token: BAMLL, mive, rand, Sis, Grand, fhgpoy, Sirs, HATEAU, CHATEAU, URDES, ORMES, FLEUR, DES, ORMES, MEROL, POMEROL, EROL\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/b513db9e5610a9cc.jpg",
+      "image_sha256": "57b37a6186607b69a07f681d9690fb88450c5f1980dae78a300f0c062b5da0ae",
+      "target_answer": "1998",
+      "reference_token_ids": [
+        29871,
+        29896,
+        29929,
+        29929,
+        29947
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1998",
+        "1998",
+        "1998",
+        "1998",
+        "1994",
+        "1998",
+        "1998 ",
+        "1998",
+        "1998",
+        "1998"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "1994",
+          "aliases": [
+            "1994"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29929,
+            29929,
+            29946,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "1998",
+          "aliases": [
+            "1998"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29929,
+            29929,
+            29947,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "source_index": 1476,
+      "image_id": "4eb8430da76cd5ea",
+      "question_id": 36078,
+      "prompt": "When was guinness established?\nReference OCR token: FOREIGN, EXTRA, GRUINE, QUALITY, STOUE, ESTP, 1759, GUINNESS, ST, AMES'S, EXTRA, FOREIGN, DUgI, GAT, Lithoo\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/4eb8430da76cd5ea.jpg",
+      "image_sha256": "692c1fae1293109318b3b9235cf05dab50d1ab93bd12b881eed68f45a32f0ecb",
+      "target_answer": "1759",
+      "reference_token_ids": [
+        29871,
+        29896,
+        29955,
+        29945,
+        29929
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "1759",
+        "1759",
+        "1759",
+        "1259",
+        "1759",
+        "1759",
+        "1759",
+        "1759",
+        "1759",
+        "1759"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "1259",
+          "aliases": [
+            "1259"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29906,
+            29945,
+            29929,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "1759",
+          "aliases": [
+            "1759"
+          ],
+          "token_ids": [
+            29871,
+            29896,
+            29955,
+            29945,
+            29929,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "source_index": 2495,
+      "image_id": "266eae2b02331a87",
+      "question_id": 37097,
+      "prompt": "What number is the next exit?\nReference OCR token: EXIT, 225, 100, 100N, Nort, North, 1/2, Mile\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/266eae2b02331a87.jpg",
+      "image_sha256": "ac8b327545e9426351b6962d77d9f4757d66d2d003f60875d2a1f0b168bbf3a2",
+      "target_answer": "225",
+      "reference_token_ids": [
+        29871,
+        29906,
+        29906,
+        29945
+      ],
+      "initial_boundary": true,
+      "reference_answers": [
+        "225",
+        "225",
+        "225",
+        "225",
+        "225",
+        "225",
+        "225",
+        "225",
+        "225",
+        "225"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "225",
+          "aliases": [
+            "225"
+          ],
+          "token_ids": [
+            29871,
+            29906,
+            29906,
+            29945,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "source_index": 879,
+      "image_id": "9be4968923a9ae89",
+      "question_id": 35481,
+      "prompt": "What brand of phone is this?\nReference OCR token: Eriesson, Sony, W\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/9be4968923a9ae89.jpg",
+      "image_sha256": "7f603feb27a52ed80f606d0018e500659b3789ce2beb2949148d056ecc5526e1",
+      "target_answer": "sony ericsson",
+      "reference_token_ids": [
+        1487,
+        29891,
+        604,
+        293,
+        12371
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "sony ericsson",
+        "sony ericsson",
+        "sony ericsson",
+        "sony ericsson",
+        "sony ericcson",
+        "sony ericcson",
+        "sony ericsson",
+        "sony ericsson",
+        "sony ericsson",
+        "sony ericsson"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "Sony ericcson",
+          "aliases": [
+            "Sony ericcson"
+          ],
+          "token_ids": [
+            28465,
+            604,
+            293,
+            29883,
+            1100,
+            2
+          ],
+          "textvqa_weight": 0.6000000000000001
+        },
+        {
+          "text": "Sony ericsson",
+          "aliases": [
+            "Sony ericsson"
+          ],
+          "token_ids": [
+            28465,
+            604,
+            293,
+            12371,
+            2
+          ],
+          "textvqa_weight": 1.0
+        },
+        {
+          "text": "sony ericcson",
+          "aliases": [
+            "sony ericcson"
+          ],
+          "token_ids": [
+            1487,
+            29891,
+            604,
+            293,
+            29883,
+            1100,
+            2
+          ],
+          "textvqa_weight": 0.6000000000000001
+        },
+        {
+          "text": "sony ericsson",
+          "aliases": [
+            "sony ericsson"
+          ],
+          "token_ids": [
+            1487,
+            29891,
+            604,
+            293,
+            12371,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "source_index": 1979,
+      "image_id": "f6c612d3cfa76fe2",
+      "question_id": 36581,
+      "prompt": "What team name is on the front of the jerseys?\nReference OCR token: Marne, Laninel\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/f6c612d3cfa76fe2.jpg",
+      "image_sha256": "799a074be7178805596bfd8679ec9261e0a1c59ae099faa74a2d1381371125d5",
+      "target_answer": "mariners",
+      "reference_token_ids": [
+        1766,
+        262,
+        414
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "mariners",
+        "mariners",
+        "maiden",
+        "mariners",
+        "mariner",
+        "mariners",
+        "mariners",
+        "mariners",
+        "mariners",
+        "mainens"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "Maiden",
+          "aliases": [
+            "Maiden"
+          ],
+          "token_ids": [
+            3219,
+            3615,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Mainens",
+          "aliases": [
+            "Mainens"
+          ],
+          "token_ids": [
+            4241,
+            575,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Mariner",
+          "aliases": [
+            "Mariner"
+          ],
+          "token_ids": [
+            1085,
+            4983,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Mariners",
+          "aliases": [
+            "Mariners"
+          ],
+          "token_ids": [
+            1085,
+            262,
+            414,
+            2
+          ],
+          "textvqa_weight": 1.0
+        },
+        {
+          "text": "maiden",
+          "aliases": [
+            "maiden"
+          ],
+          "token_ids": [
+            611,
+            3615,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "mainens",
+          "aliases": [
+            "mainens"
+          ],
+          "token_ids": [
+            1667,
+            575,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "mariner",
+          "aliases": [
+            "mariner"
+          ],
+          "token_ids": [
+            1766,
+            4983,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "mariners",
+          "aliases": [
+            "mariners"
+          ],
+          "token_ids": [
+            1766,
+            262,
+            414,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    },
+    {
+      "source_index": 1433,
+      "image_id": "cacd6de8b48499f7",
+      "question_id": 36035,
+      "prompt": "What does the shirt say?\nReference OCR token: K, DESKTOP, amarC, KDE, marlc, Free, Innovative, -quality, amee\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/cacd6de8b48499f7.jpg",
+      "image_sha256": "c175a9c4574fbbc2eebc9b19a4f56eecb66a41872ec9fd49f0496d4d2a584db3",
+      "target_answer": "amar",
+      "reference_token_ids": [
+        626,
+        279
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "unanswerable",
+        "marec",
+        "amaroic",
+        "it is advertising a brand called amar inc",
+        "amar inc",
+        "amar",
+        "amar",
+        "amar",
+        "amar kc",
+        "unanswerable"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "Amar",
+          "aliases": [
+            "Amar"
+          ],
+          "token_ids": [
+            1913,
+            279,
+            2
+          ],
+          "textvqa_weight": 0.9
+        },
+        {
+          "text": "Amar inc",
+          "aliases": [
+            "Amar inc"
+          ],
+          "token_ids": [
+            1913,
+            279,
+            5528,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Amar kc",
+          "aliases": [
+            "Amar kc"
+          ],
+          "token_ids": [
+            1913,
+            279,
+            413,
+            29883,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Amaroic",
+          "aliases": [
+            "Amaroic"
+          ],
+          "token_ids": [
+            1913,
+            8854,
+            293,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "It is advertising brand called amar inc",
+          "aliases": [
+            "It is advertising brand called amar inc"
+          ],
+          "token_ids": [
+            739,
+            338,
+            18811,
+            5921,
+            14982,
+            2000,
+            626,
+            279,
+            5528,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Marec",
+          "aliases": [
+            "Marec"
+          ],
+          "token_ids": [
+            21678,
+            29883,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Unanswerable",
+          "aliases": [
+            "Unanswerable"
+          ],
+          "token_ids": [
+            853,
+            12011,
+            519,
+            2
+          ],
+          "textvqa_weight": 0.6
+        },
+        {
+          "text": "amar",
+          "aliases": [
+            "amar"
+          ],
+          "token_ids": [
+            626,
+            279,
+            2
+          ],
+          "textvqa_weight": 0.9
+        },
+        {
+          "text": "amar inc",
+          "aliases": [
+            "amar inc"
+          ],
+          "token_ids": [
+            626,
+            279,
+            5528,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "amar kc",
+          "aliases": [
+            "amar kc"
+          ],
+          "token_ids": [
+            626,
+            279,
+            413,
+            29883,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "amaroic",
+          "aliases": [
+            "amaroic"
+          ],
+          "token_ids": [
+            626,
+            8854,
+            293,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "it is advertising a brand called amar inc",
+          "aliases": [
+            "it is advertising a brand called amar inc"
+          ],
+          "token_ids": [
+            372,
+            338,
+            18811,
+            5921,
+            263,
+            14982,
+            2000,
+            626,
+            279,
+            5528,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "it is advertising brand called amar inc",
+          "aliases": [
+            "it is advertising brand called amar inc"
+          ],
+          "token_ids": [
+            372,
+            338,
+            18811,
+            5921,
+            14982,
+            2000,
+            626,
+            279,
+            5528,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "marec",
+          "aliases": [
+            "marec"
+          ],
+          "token_ids": [
+            19287,
+            29883,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "unanswerable",
+          "aliases": [
+            "unanswerable"
+          ],
+          "token_ids": [
+            443,
+            12011,
+            519,
+            2
+          ],
+          "textvqa_weight": 0.6
+        }
+      ]
+    },
+    {
+      "source_index": 3798,
+      "image_id": "0328f10a8d351b24",
+      "question_id": 38400,
+      "prompt": "What bottle is on the left?\nReference OCR token: Raspuli, Ramian, Imperials, Handeraf, Beer, =:, CORNUS, NIGORA, WEST, COASTS, only, looksas, accomplashed, VICTOR, BATCH, FRANCENSTEN, BOTTLED6Z, LLAGASH, BREWING, COMPANT, 78m075ml\nAnswer the question using a single word or phrase.",
+      "groups": [],
+      "image_path": "artifacts/criterion-budget/images/0328f10a8d351b24.jpg",
+      "image_sha256": "63f87eb2c96a68f5967f8e17d8088d3951911229de72f71139105776fdd31831",
+      "target_answer": "victor frankenstein",
+      "reference_token_ids": [
+        6879,
+        272,
+        2524,
+        1717,
+        5465
+      ],
+      "initial_boundary": false,
+      "reference_answers": [
+        "victor frankenstein",
+        "victor frankenstein",
+        "victor frankenstein",
+        "victor francenstein",
+        "victor francenstein ",
+        "victor fracenstein",
+        "victor",
+        "victor fracenstein",
+        "victor francenstein",
+        "victor frankenstein"
+      ],
+      "diagnostic_only": false,
+      "answer_variants": [
+        {
+          "text": "Victor",
+          "aliases": [
+            "Victor"
+          ],
+          "token_ids": [
+            12684,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "Victor fracenstein",
+          "aliases": [
+            "Victor fracenstein"
+          ],
+          "token_ids": [
+            12684,
+            285,
+            945,
+            264,
+            5465,
+            2
+          ],
+          "textvqa_weight": 0.6
+        },
+        {
+          "text": "Victor francenstein",
+          "aliases": [
+            "Victor francenstein"
+          ],
+          "token_ids": [
+            12684,
+            2524,
+            10278,
+            5465,
+            2
+          ],
+          "textvqa_weight": 0.9
+        },
+        {
+          "text": "Victor frankenstein",
+          "aliases": [
+            "Victor frankenstein"
+          ],
+          "token_ids": [
+            12684,
+            2524,
+            1717,
+            5465,
+            2
+          ],
+          "textvqa_weight": 1.0
+        },
+        {
+          "text": "victor",
+          "aliases": [
+            "victor"
+          ],
+          "token_ids": [
+            6879,
+            272,
+            2
+          ],
+          "textvqa_weight": 0.3
+        },
+        {
+          "text": "victor fracenstein",
+          "aliases": [
+            "victor fracenstein"
+          ],
+          "token_ids": [
+            6879,
+            272,
+            285,
+            945,
+            264,
+            5465,
+            2
+          ],
+          "textvqa_weight": 0.6
+        },
+        {
+          "text": "victor francenstein",
+          "aliases": [
+            "victor francenstein"
+          ],
+          "token_ids": [
+            6879,
+            272,
+            2524,
+            10278,
+            5465,
+            2
+          ],
+          "textvqa_weight": 0.9
+        },
+        {
+          "text": "victor frankenstein",
+          "aliases": [
+            "victor frankenstein"
+          ],
+          "token_ids": [
+            6879,
+            272,
+            2524,
+            1717,
+            5465,
+            2
+          ],
+          "textvqa_weight": 1.0
+        }
+      ]
+    }
+  ]
+}
