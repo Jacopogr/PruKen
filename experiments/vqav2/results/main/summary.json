@@ -1,0 +1,36 @@
+{
+  "n": 400,
+  "stage": "main",
+  "manifest": "fafc5871efbb72c88b0bf22e0f1a4679690326d5e8344ce68574ef5f827a10b1",
+  "generated": 2141,
+  "truncated": 0,
+  "mean_pct": {
+    "B": 79.75,
+    "C": 81.575,
+    "random_mean": 65.375,
+    "full": 77.675
+  },
+  "difference_pp": 1.825,
+  "ci95_pp": [
+    0.475,
+    3.3000000000000003
+  ],
+  "improved": 11,
+  "tied": 387,
+  "worse": 2,
+  "changed_sets": 141,
+  "answer_type": {
+    "yes/no": {
+      "n": 151,
+      "difference_pp": 0.0
+    },
+    "number": {
+      "n": 47,
+      "difference_pp": 10.851063829787236
+    },
+    "other": {
+      "n": 202,
+      "difference_pp": 1.0891089108910892
+    }
+  }
+}

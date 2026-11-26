@@ -27,6 +27,9 @@ the individual windows?
 | Capitalization, first token and sequence | [Exploratory K0 breakdown](experiments/simple_criterion/components/summary.json) · [Prospective K3/72 results on 384 new images](experiments/first_token_case/results/RESULTS.md) |
 | OCR and the sequence advantage at K3/72 | [Paired results on 384 images](experiments/criterion_ocr/results/RESULTS.md) · [Protocol](experiments/criterion_ocr/PROTOCOL.md) |
 | Predicting pruning harm at a fixed patch budget | [CPU pilot protocol](experiments/pruning_risk/PROTOCOL.md) · [Holdout results](experiments/pruning_risk/summary.json) |
+| How selector utility changes with depth | [TextVQA results from K3 to K24](experiments/criterion_depth/results/RESULTS.md) |
+| Transfer of the sequence criterion to VQAv2 | [400-image confirmation](experiments/vqav2/results/main/RESULTS.md) · [50-image pilot](experiments/vqav2/results/pilot/RESULTS.md) |
+| Digit and EOS contributions on VQAv2 | [Paired comparison on 36 single-digit answers](experiments/vqav2/digit_prefix/results/RESULTS.md) |
 | Complementarity in generated answers | [Pilot design](experiments/joint_coding/PROTOCOL.md) · [Minimal successful subsets](experiments/joint_coding/case_followup/ORIGINAL_FINDINGS.md) · [FP32 comparison](experiments/joint_coding/case_followup/results/comparison.json) |
 | Deleting quartets with visual context | [V100 pilot outcomes](experiments/contextual_removal/RESULTS.md) · [Frozen protocol](experiments/contextual_removal/PROTOCOL.md) |
 

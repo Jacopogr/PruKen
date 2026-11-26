@@ -1,0 +1,3 @@
+45dda20085f4b228010a70de213878ffb416977e046c599aec99667ccd56c59e  experiments/vqav2/digit_prefix/digit.py
+5d667b9391006b03f4a39db6598a62b8fd1a577ed737c9f821f91d4aba4949e9  experiments/vqav2/digit_prefix/PROTOCOL.md
+133a9c713d19e0d8ddab549f854e28e167d47dcab7e9c81454ff9521f1fed725  experiments/vqav2/digit_prefix/run.pbs

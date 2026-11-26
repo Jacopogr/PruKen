@@ -1,0 +1,23 @@
+{
+  "job": "643284.hpc3-head1.unitn.it",
+  "host": "hpc3-g06-n01.unitn.it",
+  "inherited_cuda_visible_devices": null,
+  "pbs_resources": {
+    "mem": "64gb",
+    "ncpus": 4,
+    "ngpus": 1,
+    "nodect": 1,
+    "place": "excl",
+    "select": "1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100",
+    "walltime": "01:30:00"
+  },
+  "exec_vnode": "(hpc3-g06-n01:ncpus=4:mem=67108864kb:ngpus=1)",
+  "visible_gpus": "GPU-74e70828-f9d5-ca51-c7f1-5d56fe922f5b, NVIDIA H100 NVL, 95830\nGPU-8a018594-2a7c-746a-6221-9f6445a0e62f, NVIDIA H100 NVL, 95830",
+  "existing_compute_processes": "",
+  "tested_backend": "flash_attention_2",
+  "status": "passed",
+  "cuda_gpu": "NVIDIA H100 NVL",
+  "torch": "2.1.2+cu121",
+  "cuda": "12.1",
+  "selected_cuda_visible_devices": "GPU-74e70828-f9d5-ca51-c7f1-5d56fe922f5b"
+}

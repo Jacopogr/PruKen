@@ -1,0 +1,36 @@
+{
+  "n": 50,
+  "stage": "pilot",
+  "manifest": "fafc5871efbb72c88b0bf22e0f1a4679690326d5e8344ce68574ef5f827a10b1",
+  "generated": 268,
+  "truncated": 0,
+  "mean_pct": {
+    "B": 83.39999999999999,
+    "C": 86.19999999999999,
+    "random_mean": 66.53333333333335,
+    "full": 82.0
+  },
+  "difference_pp": 2.8,
+  "ci95_pp": [
+    0.0,
+    8.0
+  ],
+  "improved": 2,
+  "tied": 48,
+  "worse": 0,
+  "changed_sets": 18,
+  "answer_type": {
+    "yes/no": {
+      "n": 16,
+      "difference_pp": 0.0
+    },
+    "number": {
+      "n": 5,
+      "difference_pp": 20.0
+    },
+    "other": {
+      "n": 29,
+      "difference_pp": 1.3793103448275863
+    }
+  }
+}

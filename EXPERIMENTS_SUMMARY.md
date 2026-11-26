@@ -1,10 +1,10 @@
 # PruKen — Riepilogo degli esperimenti
 
-Aggiornato al 23 novembre 2026.
+Aggiornato al 26 novembre 2026.
 
 **Domanda di ricerca.** Quando più token visivi, ciascuno poco utile da solo, cambiano la risposta se usati insieme? Il progetto studia come l'effetto dipenda dal layer del decoder, dal contesto visivo mantenuto e dalla metrica usata per valutarlo.
 
-Gli esperimenti usano LLaVA-1.5-7B su TextVQA. Un *quartetto* è un gruppo di quattro patch visive. L'intervento al layer `K` avviene prima del blocco `K`. I punti percentuali (pp) di probabilità misurano l'effetto sulla probabilità assegnata al riferimento. I pp di score TextVQA misurano la variazione del credito ufficiale della risposta generata. Nei confronti con OCR, il testo OCR ufficiale resta nel prompt.
+Gli esperimenti usano LLaVA-1.5-7B su TextVQA e, nelle righe 33–34, su VQAv2 validation. Un *quartetto* è un gruppo di quattro patch visive. L'intervento al layer `K` avviene prima del blocco `K`. I punti percentuali (pp) di probabilità misurano l'effetto sulla probabilità assegnata al riferimento. I pp di score TextVQA misurano la variazione del credito ufficiale della risposta generata. Nei confronti con OCR, il testo OCR ufficiale resta nel prompt.
 
 | # | Esperimento | Motivazione | In cosa consisteva | Esito |
 |---|---|---|---|---|
@@ -39,6 +39,9 @@ Gli esperimenti usano LLaVA-1.5-7B su TextVQA. Un *quartetto* è un gruppo di qu
 | 29 | **Grafia del primo token a K3/72** | Verificare se ammettere due iniziali migliori il ranking al primo passo. | 384 immagini nuove, stessi logits di prefill per primo token canonico e due grafie, sequenza con EOS come terzo criterio. | Contrasto primario **+1,12 pp** [−1,43, 3,78], criterio di conferma insoddisfatto. A grafie identiche, sequenza ed EOS aggiungono **+4,14 pp** [2,14, 6,30] nel confronto secondario. [Run 568363, protocollo e dati](experiments/first_token_case/results/RESULTS.md) |
 | 30 | **OCR e sequenza a K3/72** | Misurare quanto la riga OCR modifichi il vantaggio della sequenza sul primo token, a parità di grafie. | 384 immagini appaiate, quattro controlli con OCR riprodotti. | Vantaggio della sequenza con OCR **+4,14 pp**, senza OCR **+3,10 pp**. Interazione primaria senza meno con OCR **−1,04 pp** (IC 95% [−4,19, +2,03]). [Run 568420](experiments/criterion_ocr/results/RESULTS.md) |
 | 31 | **Predire il danno da pruning** | Scegliere quando conservare tutte le patch usando la lunghezza della domanda e del testo OCR. | Pilota CPU retrospettivo su K3/72 casuale, tre seed, 216 immagini di addestramento e 120 di valutazione. Budget di 24 inferenze complete su 120. | Score **48,56%** contro **49,02%** atteso per assegnazione casuale, differenza **−0,46 pp** (IC 95% [−2,49, +2,22]). [Protocollo](experiments/pruning_risk/PROTOCOL.md) · [Risultati](experiments/pruning_risk/summary.json) |
+| 32 | **Profondità del vantaggio della sequenza su TextVQA** | Misurare quanto cambi il vantaggio sequenza meno primo token tra K3 e K24. | 400 immagini nuove con OCR, 72 patch, quattro profondità, 24 controlli storici. | Contrasto primario **−0,20 pp** (IC 95% [−2,23, +1,80]). La perdita media dopo rimozione totale scende da 17,65 pp a K3 a 0,72 pp a K24. A K24 il limite superiore (2,20 pp) supera il margine prespecificato di 2 pp. [Run 642347](experiments/criterion_depth/results/RESULTS.md) |
+| 33 | **Trasferimento a VQAv2** | Verificare se il criterio di sequenza migliori lo score anche su VQA generale. | 50 immagini pilota e 400 distinte di conferma, K3/72, due grafie per entrambi i criteri, una domanda per immagine. | Sequenza con EOS meno primo token **+1,825 pp** (IC 95% [+0,475, +3,300]). Migliori/pari/peggiori: 11/387/2. Entrambi i criteri usano la risposta annotata. [Run 643284](experiments/vqav2/results/main/summary.json) |
+| 34 | **Contributo della cifra e di EOS** | Distinguere il guadagno aggiungendo la cifra da quello aggiungendo EOS. | Ablation post hoc sui 36 riferimenti numerici a una cifra della riga 33. Stesse immagini e K3/72. | Includendo la cifra lo score sale da 57,78% a 71,94% (**+14,17 pp**). Con EOS cambia la selezione su 13 immagini e lo score individuale resta uguale su tutte e 36. [Run 658620](experiments/vqav2/digit_prefix/results/RESULTS.md) |
 
 ## Riferimenti nel checkout di ricerca
 
