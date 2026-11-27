@@ -1,0 +1,9 @@
+# Conferma prospettica della rimozione a K24 su VQAv2
+
+Metrica primaria binaria per coppia, pieno credito ufficiale su entrambe le immagini. Confronto appaiato completo meno rimozione totale prima del blocco 24, stessi prompt senza OCR, checkpoint, generazione greedy, posizioni e valutatore del pilota 669500. Le generazioni troncate sono incluse. Nessuna esclusione per correttezza del completo. Una perdita netta inferiore a due coppie ogni cento definisce la non inferiorità. Si riportano anche perdite e guadagni separati e lo score medio per immagine.
+
+U è un limite superiore unilaterale conservativo al 95%. Se d è la frequenza di discordanza e t la probabilità condizionale che un discordante sia una perdita, la perdita netta vale d(2t−1). U = U_d max(0,2 U_t−1), con due limiti binomiali esatti superiori al 97,5% e correzione Bonferroni. Con zero discordanti si pone U_t=1. Il successo richiede U < 0,02. Il parametro riguarda coppie indipendenti della popolazione eleggibile. Il controllo è conservativo sotto il modello di campionamento per coppia.
+
+Dimensionamento prima delle nuove predizioni. Simulazione con perdita netta vera nulla, discordanza 2/80 oppure limite superiore del pilota (8,74%), 20.000 estrazioni per scenario, seme 2026112702. Prima N nella griglia 400–4000 per passi di 200 con potenza simulata almeno 90,5% in entrambi gli scenari. L'esito è in sizing.json. Nessun aumento successivo di N. Le nuove coppie sono disgiunte per immagine dalle 650 immagini storiche, dalle 160 del pilota e tra loro. Stessi filtri sulle annotazioni del pilota, nuovo ordine pseudocasuale. La conferma vale per coppie a risposte disgiunte con consenso sufficiente sul riferimento.
+
+Dalla radice eseguire design_ni.py, cohort.py freeze, cohort.py images e inviare run.pbs. Il report si rigenera con confirm.py report seguito dalla directory della run. Le foto sono verificate per SHA256 a ogni inferenza.

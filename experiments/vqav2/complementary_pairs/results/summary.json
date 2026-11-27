@@ -1,0 +1,69 @@
+{
+  "manifest": "b6a6d5c5cd4b41757c7cb760e2b0dc0518287fe0e5a3e8990ef737dfc1819c38",
+  "arms": {
+    "full": {
+      "both": 54,
+      "pairs": 80,
+      "mean_vqa_pct": 86.74999999999999,
+      "lost": 0,
+      "gained": 0,
+      "solved_to_identical": 0,
+      "truncated": 0
+    },
+    "K0": {
+      "both": 0,
+      "pairs": 80,
+      "mean_vqa_pct": 24.000000000000004,
+      "lost": 54,
+      "gained": 0,
+      "solved_to_identical": 54,
+      "truncated": 0
+    },
+    "K3": {
+      "both": 1,
+      "pairs": 80,
+      "mean_vqa_pct": 33.06250000000001,
+      "lost": 53,
+      "gained": 0,
+      "solved_to_identical": 52,
+      "truncated": 0
+    },
+    "K12": {
+      "both": 26,
+      "pairs": 80,
+      "mean_vqa_pct": 57.687499999999986,
+      "lost": 29,
+      "gained": 1,
+      "solved_to_identical": 20,
+      "truncated": 0
+    },
+    "K20": {
+      "both": 53,
+      "pairs": 80,
+      "mean_vqa_pct": 84.3125,
+      "lost": 3,
+      "gained": 2,
+      "solved_to_identical": 1,
+      "truncated": 0
+    },
+    "K24": {
+      "both": 54,
+      "pairs": 80,
+      "mean_vqa_pct": 86.25,
+      "lost": 1,
+      "gained": 1,
+      "solved_to_identical": 1,
+      "truncated": 0
+    }
+  },
+  "full_minus_k24_pp": 0.0,
+  "paired_ci95_pp": [
+    -7.6973959660625075,
+    7.6973959660625075
+  ],
+  "discordant": 2,
+  "discordance_ci95": [
+    0.0030420861648094988,
+    0.0874071559305923
+  ]
+}

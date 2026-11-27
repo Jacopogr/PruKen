@@ -1,0 +1,23 @@
+#!/bin/bash
+#PBS -N pruken-cfk24
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=02:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+study=experiments/vqav2/complementary_pairs/confirmation
+run="artifacts/vqav2-k24-confirm/$PBS_JOBID"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+.venv/bin/python -m pip freeze > "$run/environment.txt"
+sha256sum "$study"/*.py "$study"/{input.json,PROTOCOL.md,run.pbs} experiments/vqav2/{prepare,metrics}.py artifacts/vqav2/sources/* "$study"/../{freeze,analyze_pairs,measure_pairs}.py "$study"/sizing.json experiments/criterion_budget/{design,run}.py experiments/measurement_validity/engine.py experiments/window_groups/model.py third_party/information-horizon/llava/eval/m4c_evaluator.py > "$run/source.sha256"
+.venv/bin/python "$study/confirm.py" measure "$run"
+.venv/bin/python "$study/confirm.py" report "$run"

@@ -1,0 +1,23 @@
+#!/bin/bash
+#PBS -N pruken-learn
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=01:45:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+study=experiments/learned_selector
+run="artifacts/learned-selector/$PBS_JOBID"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+.venv/bin/python -m pip freeze > "$run/environment.txt"
+sha256sum "$study"/*.py "$study"/{PROTOCOL.md,input.json,run.pbs} experiments/{criterion_depth,first_token_case}/{input.json,results/records.tar.gz} experiments/criterion_budget/{design,run,analyze}.py experiments/measurement_validity/engine.py experiments/window_groups/model.py artifacts/models.json > "$run/source.sha256"
+.venv/bin/python "$study/learn.py" "$run"
+.venv/bin/python "$study/selector_report.py" "$run"
