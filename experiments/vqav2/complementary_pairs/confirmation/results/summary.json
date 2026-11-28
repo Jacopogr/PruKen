@@ -1,0 +1,20 @@
+{
+  "n": 3000,
+  "full": 1869,
+  "k24": 1851,
+  "lost": 53,
+  "gained": 35,
+  "loss_pp": 0.6,
+  "upper95_pp": 1.4775406617971383,
+  "margin_pp": 2.0,
+  "noninferior": true,
+  "truncated": {
+    "full": 0,
+    "K24": 0
+  },
+  "image_vqa_pct": {
+    "full": 80.58833333333368,
+    "K24": 80.24166666666702
+  },
+  "manifest": "0354c9c44c66b5396900cab97df6ccdaa99fd7a296bbbe6c77df8b0b0b9fc33d"
+}
