@@ -1,0 +1,29 @@
+#!/bin/bash
+# Submit from the repository root, one job per chunk of the frozen manifest, e.g.
+#   for s in 0 250 500 750; do qsub -v START=$s,STOP=$((s+250)) experiments/fig6b_reproduction/run.pbs; done
+# Records are per question and atomic, so resubmitting a chunk resumes it.
+#PBS -N pruken-fig6b
+#PBS -q shortGPUQ
+#PBS -l select=1:ncpus=4:mem=64gb:ngpus=1:gpu_type=H100
+#PBS -l place=excl
+#PBS -l walltime=03:00:00
+#PBS -r n
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0 CUDA/12.1.1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONHASHSEED=0
+study=experiments/fig6b_reproduction
+base=artifacts/fig6b-reproduction
+run="$base/jobs/$PBS_JOBID"
+mkdir -p "$run"
+exec > "$run/job.log" 2>&1
+echo "START=${START:-0} STOP=${STOP:-1000}"
+.venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
+source "$run/gpu.env"
+.venv/bin/python -m pip freeze > "$run/environment.txt"
+sha256sum "$study"/{rules,freeze,measure,analyze}.py "$study"/{input.json,PROTOCOL.md,run.pbs} \
+  experiments/criterion_budget/{design,run}.py experiments/measurement_validity/engine.py \
+  experiments/window_groups/{model,protocol}.py > "$run/source.sha256"
+.venv/bin/python "$study/measure.py" "$base/records" --start "${START:-0}" --stop "${STOP:-1000}"

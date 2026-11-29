@@ -1,0 +1,21 @@
+#!/bin/bash
+# qsub [-v PARTIAL=1] experiments/fig6b_reproduction/analyze.pbs
+#PBS -N pruken-fig6b-stats
+#PBS -q shortCPUQ
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=00:30:00
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+study=experiments/fig6b_reproduction
+base=artifacts/fig6b-reproduction
+mkdir -p "$base/jobs/$PBS_JOBID"
+exec > "$base/jobs/$PBS_JOBID/job.log" 2>&1
+export MPLCONFIGDIR="$base/jobs/$PBS_JOBID/matplotlib"
+.venv/bin/python "$study/analyze.py" "$base/records" "$study/results" ${PARTIAL:+--partial}
+if [[ -x artifacts/analysis-env/bin/python ]]; then
+  artifacts/analysis-env/bin/python "$study/analyze.py" "$base/records" "$study/results" --figure-only
+fi

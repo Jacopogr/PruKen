@@ -1,0 +1,16 @@
+#!/bin/bash
+#PBS -N pruken-fig6b-freeze
+#PBS -q shortCPUQ
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=00:20:00
+#PBS -j oe
+set -eo pipefail
+cd "$PBS_O_WORKDIR"
+source /etc/profile.d/modules.sh
+module load Python/3.11.3-GCCcore-12.3.0
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+base=artifacts/fig6b-reproduction
+mkdir -p "$base"
+exec > "$base/freeze-$PBS_JOBID.log" 2>&1
+.venv/bin/python experiments/fig6b_reproduction/freeze.py
+sha256sum experiments/fig6b_reproduction/input.json
