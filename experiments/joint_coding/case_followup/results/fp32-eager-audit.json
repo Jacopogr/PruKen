@@ -1,8 +1,0 @@
-{
-  "status": "passed",
-  "conditions": 351,
-  "units": 4,
-  "generation_truncated": 0,
-  "numerical_probability_warnings": 0,
-  "note": "All coalitions, frozen targets/prompts, log/probability arithmetic, free-prefix coverage, official TextVQA per-condition scores and numerical checks verified; no GPU inference repeated."
-}

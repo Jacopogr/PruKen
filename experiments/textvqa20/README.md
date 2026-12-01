@@ -62,7 +62,7 @@ Outputs: `artifacts/run-<PBS_JOBID>/`, with answers, per-example score/timing,
 rendered prompts, kept indices, layer lengths, summaries, versions and job log.
 Output folders cannot overwrite previous runs. `artifacts/` and `.venv/` are
 ignored by Git. A lightweight export of the first run is available in the
-[versioned evidence bundle](results/2026-11-13/README.md), including all 80 answers.
+[versioned evidence bundle](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/textvqa20/results/2026-11-13/README.md), including all 80 answers.
 Keep the original artifacts with the presentation evidence.
 
 ## Data sources and licenses

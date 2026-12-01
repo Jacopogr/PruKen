@@ -72,7 +72,7 @@ La traccia ripete l'uso del §3.3 (ordinare e potare con l'oracolo) con una misu
   - **Risultati.** B−A (primario) **+1,12 [−1,43; 3,78]**, 18/352/14: criterio di conferma non soddisfatto. C−B (secondario) **+4,14 [2,14; 6,30]**, 21/361/2. C−A +5,26 [2,63; 8,02]. Fonte: [RESULTS.md](experiments/first_token_case/results/RESULTS.md) e [summary.json](experiments/first_token_case/results/summary.json).
 - *Dettagli E32 a K3.* 400 immagini diverse (0 in comune con E29, verificato da me), stesso disegno B/C a K3/72: C−B **+0,40 [−1,57; 2,45]**, 18/370/12 ([summary.json](experiments/criterion_depth/results/summary.json), `by_layer.3`).
   - **Confronto tra le due coorti (calcolo mio).** Differenza 3,74 pp, z = 2,52, p = 0,0116 (confronto post hoc). Stima combinata a effetto fisso **+2,24 [0,79; 3,69]**.
-  - **Controllo OCR.** E30, senza OCR sulle stesse 384 immagini di E29: C−B +3,10 [0,78; 5,52] ([RESULTS.md](experiments/criterion_ocr/results/RESULTS.md)).
+  - **Controllo OCR.** E30, senza OCR sulle stesse 384 immagini di E29: C−B +3,10 [0,78; 5,52] ([RESULTS.md](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/criterion_ocr/results/RESULTS.md)).
 - *Cosa aggiunge.* Al budget del paper il guadagno non viene solo dalla maiuscola: la parte di risposta oltre il primo token conta, ma con un effetto variabile, in media circa +2 pp. A K0 invece la maiuscola spiega quasi tutto (E28: +5,18 per la grafia e +0,42 per la sequenza, [components/summary.json](experiments/simple_criterion/components/summary.json)).
 
 **3. E33 — Secondo dataset a grafie fissate**
@@ -158,9 +158,9 @@ La traccia replica la tesi con intervalli di confidenza, la estende a un secondo
 - *Dettagli.*
   - **Dati.** TextVQA con OCR, 100 immagini (posizioni 401–500 di un manifest mescolato prima delle inferenze).
   - **Intervento.** Tutte le 576 patch vengono rimosse prima del blocco 1. Nel blocco 0 si incrocia l'accesso alle chiavi visive per prompt e risposta, più un braccio con rimozione fisica prima del blocco 0. FP32 e FP16.
-  - **Analisi.** Due esiti coprimari con IC al 97,5% (Bonferroni), bootstrap 20.000 (seed 2026112102) ([PROTOCOL.md](experiments/visual_access_confirmation/PROTOCOL.md)).
+  - **Analisi.** Due esiti coprimari con IC al 97,5% (Bonferroni), bootstrap 20.000 (seed 2026112102) ([PROTOCOL.md](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/visual_access_confirmation/PROTOCOL.md)).
   - **Sequenze (FP32).** Con il solo prompt bloccato la sequenza è identica alla rimozione fisica in **96/100** immagini. Con la sola risposta bloccata è identica a quella ordinaria in **95/100**.
-  - **Perdita differenziale (prompt bloccato meno risposta bloccata).** Massa delle risposte accettate **+8,54 [4,58; 13,01]** pp. Score +2,80 [−5,70; 11,60]. **Il criterio congiunto non è soddisfatto.** Fonte: [RESULTS.md](experiments/visual_access_confirmation/results/RESULTS.md).
+  - **Perdita differenziale (prompt bloccato meno risposta bloccata).** Massa delle risposte accettate **+8,54 [4,58; 13,01]** pp. Score +2,80 [−5,70; 11,60]. **Il criterio congiunto non è soddisfatto.** Fonte: [RESULTS.md](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/visual_access_confirmation/results/RESULTS.md).
 - *Cosa aggiunge.* Sostiene l'obiezione all'Eq. 5. Il "vuoto" a K>0 è un modello che ha già letto l'immagine attraverso il prompt, quindi l'orizzonte misura la fine dell'accesso diretto, non la scomparsa dell'informazione visiva.
 
 **Affidabilità: alta per il calo con la profondità, bassa per l'equivalenza e per i valori assoluti dell'ibrido.**
@@ -212,10 +212,10 @@ La traccia verifica se dietro i contributi isolati piccoli si nascondano contrib
 - *In breve.* In alcune immagini due patch che da sole non bastano fanno rispondere correttamente "Lufthansa". Il fenomeno resiste ricalcolando tutto in precisione doppia.
 - *Dettagli.*
   - **Dati.** 20 immagini già usate in E11, quindi **non nuove**.
-  - **Disegno.** 6 quartetti per immagine, tutti i sottoinsiemi, layer 0/8/16/24/28, score generato ([joint_coding/PROTOCOL.md](experiments/joint_coding/PROTOCOL.md)).
+  - **Disegno.** 6 quartetti per immagine, tutti i sottoinsiemi, layer 0/8/16/24/28, score generato ([joint_coding/PROTOCOL.md](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/joint_coding/PROTOCOL.md)).
   - **Eventi.** 8/120 quartetti a K0 su 4 immagini; 0 ai layer successivi.
-  - **Caso Lufthansa.** Coppia [549, 573] con guadagni singoli +1,87 e +10,06 pp di massa e guadagno congiunto **+55,72 pp**. La coppia corregge la risposta, i singoli no ([ORIGINAL_FINDINGS.md](experiments/joint_coding/case_followup/ORIGINAL_FINDINGS.md)).
-  - **E16 (precisione).** 8/8 eventi persistono in FP16 eager, 7/8 in FP32 ([comparison.json](experiments/joint_coding/case_followup/results/comparison.json)).
+  - **Caso Lufthansa.** Coppia [549, 573] con guadagni singoli +1,87 e +10,06 pp di massa e guadagno congiunto **+55,72 pp**. La coppia corregge la risposta, i singoli no ([ORIGINAL_FINDINGS.md](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/joint_coding/case_followup/ORIGINAL_FINDINGS.md)).
+  - **E16 (precisione).** 8/8 eventi persistono in FP16 eager, 7/8 in FP32 ([comparison.json](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/joint_coding/case_followup/results/comparison.json)).
 - *Cosa aggiunge.* Rende concreto il fenomeno e mostra che non è un artefatto numerico. Mostra anche perché "aiuto singolo nullo sullo score" non vuol dire "informazione nulla": il frammento da +10 pp di massa non bastava a cambiare la risposta.
 
 **4. E25 — Quanto è frequente su immagini nuove**
@@ -239,7 +239,7 @@ La traccia verifica se dietro i contributi isolati piccoli si nascondano contrib
 | Aspetto | Setup del paper (fonte) | Nostro setup (file) | Differenze | Impatto |
 |---|---|---|---|---|
 | Modello | LLaVA‑1.5‑7B (§3.1, Tab. 2); Qwen2.5‑VL‑7B (Tab. 1, §4.2); InternVL3.5‑8B (§14) | Solo LLaVA‑1.5‑7B rev. `4481d27`, CLIP rev. `ce19dc9` ([PROJECT_REVIEW §2](PROJECT_REVIEW_2026-11-16.md)) | Un modello su tre | Basso per la riproduzione, **alto** per la generalità |
-| Codice | Repository ufficiale (link nell'abstract) | Commit `75909b2`, unica modifica `K=None` ([UPSTREAM.md](UPSTREAM.md)); `p_first` verificato contro il percorso upstream in 75 controlli ([window_groups README](experiments/window_groups/results/2026-11-20/README.md)) | Nessuna sul calcolo verificato | Nessuno |
+| Codice | Repository ufficiale (link nell'abstract) | Commit `75909b2`, unica modifica `K=None` ([UPSTREAM.md](UPSTREAM.md)); `p_first` verificato contro il percorso upstream in 75 controlli ([window_groups README](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/window_groups/results/2026-11-20/README.md)) | Nessuna sul calcolo verificato | Nessuno |
 | Dataset e split | TextVQA, numero di campioni di Tab. 1–2 **non documentato**; §4.1: 200 campioni MME; §11: 1.000 per dataset | TextVQA validation, coorti di 200–400 immagini disgiunte. E2: domande uniformi su 5.000; dagli studi successivi una domanda per immagine (ID minimo) | Sottoinsiemi; regola di campionamento cambiata dopo E2 | **Alto** sui valori assoluti (il completo varia tra 56,10 e 64,05 nelle nostre coorti), basso sui contrasti appaiati |
 | Secondo dataset | VQAv2 assente (§7 elenca 10 benchmark) | VQAv2 validation (E33, E37) ([vqav2/PROTOCOL.md](experiments/vqav2/PROTOCOL.md)) | Estensione, nessun riferimento nel paper | Nessuno sulla riproduzione |
 | Prompt e OCR | **Non documentato** | Prompt OCR ufficiale dal question file upstream, `vicuna_v1` ([textvqa200/README](experiments/textvqa200/README.md)) | Ignota | Basso (completo −2,2 pp dal paper) |
