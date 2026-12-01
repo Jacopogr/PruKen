@@ -18,7 +18,7 @@ exec > "$run/job.log" 2>&1
 .venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
 source "$run/gpu.env"
 .venv/bin/python -m pip freeze > "$run/environment.txt"
-sha256sum "$study"/*.py "$study"/{PROTOCOL.md,input.json,checks.json,run.pbs} experiments/criterion_budget/{design,run}.py > "$run/source.sha256"
+sha256sum "$study"/*.py "$study"/{PROTOCOL.txt,input.json,checks.json,run.pbs} experiments/criterion_budget/{design,run}.py > "$run/source.sha256"
 for stage in checks main; do
   .venv/bin/python "$study/measure.py" "$stage" "$run/$stage"
 done

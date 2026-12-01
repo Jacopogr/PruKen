@@ -147,7 +147,7 @@ def analyze():
         lines.append(f"| {p} | {s['conditions']} | {s['k0_family']} | {s['k0_measured']} | {s['k0_family']-s['k0_measured']} | {s['truncated']} |")
     lines += ['', 'Le frequenze riguardano due gruppi casuali di otto finestre per immagine, il decoding greedy '
               'di LLaVA-1.5-7B e TextVQA con OCR. I conteggi dei gruppi comprendono più osservazioni sulla stessa immagine.',
-              '', '[Protocollo](../PROTOCOL.md) · [Esito per immagine](images.csv) · [Gruppi e risposte](contrasts.csv) · [Audit](summary.json)', '']
+              '', '[Protocollo](../PROTOCOL.txt) · [Esito per immagine](images.csv) · [Gruppi e risposte](contrasts.csv) · [Audit](summary.json)', '']
     (dest/'RESULTS.md').write_text('\n'.join(lines))
 
 

@@ -6,7 +6,8 @@ build-backend = "setuptools.build_meta"
 name = "llava"
 version = "1.2.2.post1"
 description = "Towards GPT-4 like large language and visual assistant."
-readme = "README.md"
+# PruKen keeps the project documentation at the repository root.
+readme = {text = "LLaVA with the Information Horizon visual token pruning implementation.", content-type = "text/plain"}
 requires-python = ">=3.10"
 classifiers = [
     "Programming Language :: Python :: 3",

@@ -9,7 +9,7 @@ run="artifacts/measurement-robustness-${PBS_JOBID}"
 mkdir "$run"
 exec > "$run/job.log" 2>&1
 mkdir "$run/source"
-cp experiments/measurement_confirmation/{robustness*,variants.py,ROBUSTNESS_PROTOCOL.md} "$run/source/"
+cp experiments/measurement_confirmation/{robustness*,variants.py,ROBUSTNESS_PROTOCOL.txt} "$run/source/"
 cp experiments/measurement_validity/{run.py,verify.py,engine.py,protocol.py} "$run/source/"
 cp experiments/measurement_confirmation/robustness_manifest.json "$run/manifest.json"
 sha256sum "$run/source/"* "$run/manifest.json" > "$run/SOURCE_SHA256SUMS"

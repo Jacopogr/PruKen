@@ -200,7 +200,7 @@ def report(s, out):
               f"max errors {json.dumps({k: round(v, 5) for k, v in s['check_max_errors'].items()})}. "
               f"Windows where free-running decoding emitted EOS before the reference ended: "
               f"{100 * s['s_early_eos_fraction']:.1f}%.", '',
-              '[Protocol](../PROTOCOL.md) · [Summary](summary.json) · [Per-question scores](per_question.csv) · '
+              '[Protocol](../PROTOCOL.txt) · [Summary](summary.json) · [Per-question scores](per_question.csv) · '
               '[Figure](fig6b_reproduction.pdf)']
     (out / 'RESULTS.md').write_text('\n'.join(lines) + '\n')
 

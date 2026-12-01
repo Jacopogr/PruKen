@@ -18,6 +18,6 @@ exec > "$run/job.log" 2>&1
 .venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
 source "$run/gpu.env"
 sha256sum -c artifacts/vqav2/643284.hpc3-head1.unitn.it/source.sha256
-sha256sum "$study"/{digit.py,PROTOCOL.md,run.pbs} > "$run/source.sha256"
+sha256sum "$study"/{digit.py,PROTOCOL.txt,run.pbs} > "$run/source.sha256"
 .venv/bin/python "$study/digit.py" measure "$run"
 .venv/bin/python "$study/digit.py" report "$run"

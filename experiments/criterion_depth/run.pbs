@@ -18,6 +18,6 @@ exec > "$run/job.log" 2>&1
 .venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
 source "$run/gpu.env"
 .venv/bin/python -m pip freeze > "$run/environment.txt"
-sha256sum "$study"/*.py "$study"/{input.json,PROTOCOL.md,run.pbs} experiments/criterion_budget/{design,run,analyze}.py experiments/criterion_ocr/cohort.py experiments/measurement_validity/engine.py experiments/window_groups/model.py experiments/first_token_case/{input.json,results/records.tar.gz} > "$run/source.sha256"
+sha256sum "$study"/*.py "$study"/{input.json,PROTOCOL.txt,run.pbs} experiments/criterion_budget/{design,run,analyze}.py experiments/criterion_ocr/cohort.py experiments/measurement_validity/engine.py experiments/window_groups/model.py experiments/first_token_case/{input.json,results/records.tar.gz} > "$run/source.sha256"
 .venv/bin/python "$study/measure.py" "$run"
 .venv/bin/python "$study/report.py" "$run"

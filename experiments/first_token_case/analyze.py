@@ -77,7 +77,7 @@ def analyze_results(run, out):
         d=contrasts[key];lo,hi=d['ci95_pp']
         lines.append(f"| {label} | {d['mean_pp']:+.2f} | [{lo:+.2f}, {hi:+.2f}] | {d['improved']} / {d['tied']} / {d['worse']} | {d['changed_sets']} |")
     lines+=['',f"Su {summary['single_initial_id']} immagini i due primi ID coincidono. Audit di {conditions} generazioni distinte, {truncated} troncate e incluse. Il protocollo lascia aperta l’equivalenza di B e C.",
-            '', '[Protocollo](../PROTOCOL.md) · [Dati per immagine](per_image.csv) · [Stime complete](summary.json)']
+            '', '[Protocollo](../PROTOCOL.txt) · [Dati per immagine](per_image.csv) · [Stime complete](summary.json)']
     (out/'RESULTS.md').write_text('\n'.join(lines)+'\n')
 
 

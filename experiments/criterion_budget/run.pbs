@@ -37,5 +37,5 @@ assert all(len(e['groups']) == 6 for e in m['examples'])
 PYTHON
 fi
 .venv/bin/python -m pip freeze > "$run/environment.txt"
-sha256sum "$manifest" "$study"/{PROTOCOL.md,design.py,run.py,run.pbs} > "$run/source.sha256"
+sha256sum "$manifest" "$study"/{PROTOCOL.txt,design.py,run.py,run.pbs} > "$run/source.sha256"
 .venv/bin/python "$study/run.py" "$manifest" "$base/$stage" --start "${START:-0}" --stop "${STOP:-9999}"

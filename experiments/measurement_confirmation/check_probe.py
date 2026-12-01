@@ -9,12 +9,15 @@ ROOT=HERE.parents[1]
 
 
 def sources():
-    paths=[HERE/'PROTOCOL.md',HERE/'variants.py',HERE/'analyze.py',
+    paths=[HERE/'PROTOCOL.txt',HERE/'variants.py',HERE/'analyze.py',
            ROOT/'experiments/measurement_validity/run.py',ROOT/'experiments/measurement_validity/engine.py',
            ROOT/'experiments/measurement_validity/protocol.py',ROOT/'experiments/measurement_validity/verify.py',
            ROOT/'experiments/semantic_groups/build_manifest.py',ROOT/'experiments/semantic_groups/policies.py',
            ROOT/'experiments/representation_groups/selection.py']
-    return {str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+    hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+    # Keep the identifier used in frozen probe manifests. The protocol bytes are identical.
+    hashes['experiments/measurement_confirmation/PROTOCOL.md'] = hashes.pop('experiments/measurement_confirmation/PROTOCOL.txt')
+    return hashes
 
 
 def main():

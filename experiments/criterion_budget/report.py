@@ -43,7 +43,7 @@ def write(folder):
     lines += ['',f"Ancora sui sei quartetti originali a K0: {estimate(s['anchor'])} pp. Cambio del contrasto passando alle finestre a K0/4: {estimate(s['candidate_change_at_4'])} pp.",
       '',f"Effetto del budget sul vantaggio del semplice (4 meno 72 patch): K0 {estimate(s['four_minus_72']['0'])} pp, K3 {estimate(s['four_minus_72']['3'])} pp.",
       '',f"Audit di {s['conditions']} condizioni distinte entro immagine e layer. {s['truncated']} generazioni al limite di 128 token, incluse. Gli intervalli secondari sono puntuali. Entrambi i criteri usano le annotazioni umane. La posizione delle patch viene selezionata ordinando 576 valori, come nel codice upstream.",
-      '', '[Protocollo](../PROTOCOL.md) · [Stime, confronti con Random e sovrapposizioni](summary.json) · [Score individuali](per_image.csv) · [Figura](budget_depth.pdf)']
+      '', '[Protocollo](../PROTOCOL.txt) · [Stime, confronti con Random e sovrapposizioni](summary.json) · [Score individuali](per_image.csv) · [Figura](budget_depth.pdf)']
     (folder/'RESULTS.md').write_text('\n'.join(lines)+'\n')
 
 

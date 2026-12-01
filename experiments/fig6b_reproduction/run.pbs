@@ -23,7 +23,7 @@ echo "START=${START:-0} STOP=${STOP:-1000}"
 .venv/bin/python experiments/textvqa200/gpu_guard.py --output "$run/gpu.json" --env-file "$run/gpu.env"
 source "$run/gpu.env"
 .venv/bin/python -m pip freeze > "$run/environment.txt"
-sha256sum "$study"/{rules,freeze,measure,analyze}.py "$study"/{input.json,PROTOCOL.md,run.pbs} \
+sha256sum "$study"/{rules,freeze,measure,analyze}.py "$study"/{input.json,PROTOCOL.txt,run.pbs} \
   experiments/criterion_budget/{design,run}.py experiments/measurement_validity/engine.py \
   experiments/window_groups/{model,protocol}.py > "$run/source.sha256"
 .venv/bin/python "$study/measure.py" "$base/records" --start "${START:-0}" --stop "${STOP:-1000}"

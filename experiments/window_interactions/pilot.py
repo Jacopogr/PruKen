@@ -7,7 +7,7 @@ from analyze import DELTA, digest, extract, load
 from prepare import DESIGN, HERE, ROOT
 
 def inputs():
-    files=list(HERE.glob('*.py'))+[HERE/'run.pbs',HERE/'PROTOCOL.md']
+    files=list(HERE.glob('*.py'))+[HERE/'run.pbs',HERE/'PROTOCOL.txt']
     files.extend(ROOT/'experiments/measurement_validity'/name for name in
                  ('protocol.py','run.py','verify.py','engine.py'))
     files.extend([ROOT/'experiments/measurement_confirmation/variants.py',

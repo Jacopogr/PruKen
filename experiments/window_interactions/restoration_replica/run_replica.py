@@ -16,7 +16,7 @@ COHORT_HASH = '37f8a018cf88b61904e443228c360b414f72b61488b0b054b5c1d1fc81819157'
 
 
 def method():
-    paths = [COHORT, HERE/'PROTOCOL.md', HERE/'run_replica.py', HERE/'design_replica.py',
+    paths = [COHORT, HERE/'PROTOCOL.txt', HERE/'run_replica.py', HERE/'design_replica.py',
              HERE.parent/'visual_access/routes.py', HERE.parent/'prompt_read/experiment.py',
              ROOT/'experiments/measurement_validity/engine.py', HERE.parent/'design.py',
              ROOT/'third_party/information-horizon/llava/eval/m4c_evaluator.py']
