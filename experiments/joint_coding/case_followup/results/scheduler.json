@@ -1,8 +1,0 @@
-{
-  "job": "543173.hpc3-head1.unitn.it",
-  "exit_status": 0,
-  "pbs_wall_seconds": 370,
-  "start": "2026-11-17 22:59:27 CET",
-  "finish": "2026-11-17 23:05:38 CET",
-  "host": "hpc3-g05-n02"
-}

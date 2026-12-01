@@ -76,7 +76,7 @@ pilot would motivate a separate frozen, image-disjoint confirmation.
 - [Ablation exports](ablations_results/analysis.json).
 - [Numerical follow-up exports](robustness_results/analysis.json), all profile
   audits/configurations and selections with checksums.
-- [Joint-contribution pilot protocol](../joint_coding/PROTOCOL.md).
+- [Joint-contribution pilot protocol](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/joint_coding/PROTOCOL.md).
 
 All numerical controls use the same loaded checkpoint weights; casting to FP32
 does not reconstruct weight precision absent from the checkpoint. Retain-only

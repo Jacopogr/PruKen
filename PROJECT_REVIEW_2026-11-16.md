@@ -123,7 +123,7 @@ first-20 sample illustrates why small execution tests should not support general
 method claims. Three random seeds measure selection variability, not three
 independent datasets.
 
-Sources: [20-question results](experiments/textvqa20/RESULTS.md),
+Sources: [20-question results](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/textvqa20/RESULTS.md),
 [200-question results](experiments/textvqa200/RESULTS.md).
 
 ## 5. What the interaction studies actually measure
@@ -202,7 +202,7 @@ limits; it did not change the original zero-event finding. The earlier pair
 and quartet runs changed both OCR and groups, so their differences do not
 isolate an OCR effect. That was addressed in the subsequent matched study.
 
-Sources: [pairs](experiments/token_interactions/RESULTS.md),
+Sources: [pairs](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/token_interactions/RESULTS.md),
 [quartets](experiments/group_interactions/RESULTS.md),
 [matched sizes and figures](experiments/group_interactions/analysis/README.md).
 

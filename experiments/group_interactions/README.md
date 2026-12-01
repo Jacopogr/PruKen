@@ -1,6 +1,6 @@
 # Quartet contributions without reference OCR
 
-New exploratory experiment following the completed [pair study](../token_interactions/RESULTS.md).
+New exploratory experiment following the completed [pair study](https://github.com/Jacopogr/PruKen/blob/27f44114e465fbf55805f08b412eee7330563003/experiments/token_interactions/RESULTS.md).
 It preserves that experiment's scripts, manifest and outputs.
 The exploration completed and passed its audit. See [RESULTS.md](RESULTS.md)
 for outcomes and limitations, and [STATUS.md](STATUS.md) for job history. The model receives
